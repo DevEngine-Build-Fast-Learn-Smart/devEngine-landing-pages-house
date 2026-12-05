@@ -1,0 +1,9 @@
+# Workspace packages.
+# - apps/*       deployable landing pages (the only folders build-pages.mjs publishes)
+# - packages/*   shared *tooling* config only (ESLint, TypeScript) — no shared visual components
+# - templates/*  copyable starters. They are workspace members so CI keeps them lint/type/build-clean,
+#                but they are never deployed: build-pages.mjs only discovers apps/*.
+packages:
+  - apps/*
+  - packages/*
+  - templates/*

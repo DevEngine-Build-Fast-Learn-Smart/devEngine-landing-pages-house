@@ -1,0 +1,22 @@
+{
+  "name": "dev-engine-landing-pages",
+  "private": true,
+  "description": "DevEngine landing-page design library: independent static Vite + React apps published together to GitHub Pages.",
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "check": "turbo run lint typecheck build",
+    "build:pages": "node scripts/build-pages.mjs",
+    "preview:pages": "node scripts/preview-pages.mjs",
+    "new:app": "node scripts/new-app.mjs"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13"
+  }
+}

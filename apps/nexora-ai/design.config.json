@@ -1,0 +1,10 @@
+{
+  "slug": "nexora-ai",
+  "title": "NEXORA AI",
+  "description": "Dark, futuristic landing page for a fictional AI workspace platform. Canvas neural-sphere hero, a fully interactive product dashboard mockup, agent console, runnable workflow demo, analytics with working range filters, illustrative pricing with billing toggle and an accessible FAQ.",
+  "category": "AI SaaS",
+  "tags": ["ai", "saas", "dashboard", "automation", "dark", "futuristic", "product"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS", "Canvas 2D"],
+  "status": "preview",
+  "order": 2
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@devengine/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared TypeScript compiler presets for DevEngine landing-page apps.",
+  "files": ["*.json"]
+}

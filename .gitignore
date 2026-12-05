@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output (never committed — Pages is deployed from a CI artifact)
+dist/
+dist-site/
+*.tsbuildinfo
+
+# Caches
+.turbo/
+.vite/
+.eslintcache
+.cache/
+coverage/
+
+# Environment files (keep only the example)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.local
+
+# Wrong-package-manager lockfiles (this repo uses one root pnpm-lock.yaml)
+package-lock.json
+yarn.lock

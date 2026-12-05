@@ -1,0 +1,10 @@
+{
+  "slug": "velora",
+  "title": "VELORA",
+  "description": "Editorial luxury fashion e-commerce concept for a fictional contemporary house: art-directed campaign hero, mega-menu, filterable 12-piece collection with quick view, persistent bag and wishlist, lookbook, journal and an honest frontend-only checkout notice.",
+  "category": "Luxury Fashion / E-commerce",
+  "tags": ["fashion", "e-commerce", "luxury", "editorial", "lookbook", "storefront"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "status": "preview",
+  "order": 3
+}

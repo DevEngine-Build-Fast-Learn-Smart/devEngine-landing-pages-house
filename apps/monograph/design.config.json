@@ -1,0 +1,10 @@
+{
+  "slug": "monograph",
+  "title": "MONOGRAPH",
+  "description": "A typography-led website concept for a fictional independent creative studio — filterable work archive, case studies, capabilities, interactive type experiments and an inquiry form.",
+  "category": "Creative Agency / Portfolio",
+  "tags": ["creative studio", "portfolio", "branding", "editorial", "typography"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "status": "preview",
+  "order": 4
+}

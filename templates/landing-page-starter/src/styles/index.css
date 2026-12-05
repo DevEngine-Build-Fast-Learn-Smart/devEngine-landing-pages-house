@@ -1,0 +1,115 @@
+@import 'tailwindcss';
+
+/*
+ * App-specific design tokens. Every landing page defines its OWN palette and type here —
+ * these neutral values exist only so the starter renders. Replace them per design.
+ * Tokens become Tailwind utilities: bg-surface, text-ink, text-muted, border-line, text-accent, font-display.
+ */
+@theme {
+  --color-surface: #0f1115;
+  --color-ink: #f4f1ea;
+  --color-muted: #a6a8ad;
+  --color-line: #262a31;
+  --color-accent: #f2c14e;
+  --color-accent-ink: #15130d;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  code {
+    @apply rounded bg-line px-1.5 py-0.5 text-[0.9em] text-ink;
+  }
+
+  /* Leave room for the sticky header when jumping to an anchor. */
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-medium tracking-[0.2em] text-muted uppercase;
+  }
+
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full px-5 text-sm font-medium transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-accent-ink hover:bg-ink;
+  }
+
+  .btn-ghost {
+    @apply border border-line text-ink hover:border-muted;
+  }
+
+  .skip-link {
+    @apply fixed top-3 left-3 z-50 -translate-y-20 rounded-full bg-accent px-4 py-2 text-sm font-medium text-accent-ink focus:translate-y-0;
+  }
+
+  .hero-glow {
+    position: absolute;
+    inset: -20% -10% auto auto;
+    width: min(70vw, 48rem);
+    aspect-ratio: 1;
+    background: radial-gradient(closest-side, color-mix(in oklab, var(--color-accent) 22%, transparent), transparent);
+    filter: blur(20px);
+    pointer-events: none;
+  }
+
+  .reveal {
+    animation: reveal 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .reveal-delay {
+    animation-delay: 120ms;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

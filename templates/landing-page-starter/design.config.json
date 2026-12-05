@@ -1,0 +1,9 @@
+{
+  "slug": "landing-page-starter",
+  "title": "Landing Page Starter",
+  "description": "Minimal responsive page shell used as the starting point for new DevEngine landing pages. Not deployed.",
+  "category": "Template",
+  "tags": ["starter"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "status": "template"
+}

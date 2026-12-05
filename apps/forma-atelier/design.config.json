@@ -1,0 +1,10 @@
+{
+  "slug": "forma-atelier",
+  "title": "FORMA Atelier",
+  "description": "Editorial landing page for a fictional luxury architecture and interior studio. Cinematic hero, asymmetric portfolio with project dialogs, case-study storytelling, interactive philosophy index, scroll-aware process timeline and a validated mailto consultation form.",
+  "category": "Architecture / Luxury",
+  "tags": ["architecture", "interior design", "portfolio", "luxury", "editorial", "studio"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "status": "preview",
+  "order": 1
+}

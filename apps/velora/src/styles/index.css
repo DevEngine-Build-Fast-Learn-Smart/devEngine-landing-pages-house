@@ -1,0 +1,721 @@
+@import 'tailwindcss';
+
+/* ==========================================================================
+   VELORA — design tokens
+   A fashion-magazine masthead on paper: high-contrast Didone display type,
+   paper white & ink black, ivory for editorial bands, oxblood as the signature.
+   Text colours tuned for WCAG AA on their intended surfaces.
+   ========================================================================== */
+@theme {
+  --color-paper: #ffffff;
+  --color-ivory: #f5f2ed;
+  --color-sand: #e7e0d5;
+  --color-stone: #d5d0c8;
+  --color-taupe: #a79b8b; /* decorative only */
+  --color-bronze: #9a826b; /* decorative / large text only */
+  --color-bronze-ink: #76604b; /* bronze text on paper/ivory (≥ 5:1) */
+  --color-oxblood: #71363f; /* signature accent (≥ 8:1 on paper) */
+  --color-oxblood-soft: #8a4a53;
+  --color-ink: #191816;
+  --color-charcoal: #282622;
+  --color-muted: #66625b; /* secondary text (≥ 5.5:1 on paper, ≥ 5:1 on ivory) */
+  --color-mist: #bdb6ab; /* secondary text on ink (≥ 8:1) */
+
+  --font-display: 'Bodoni Moda Variable', 'Bodoni Moda', 'Didot', 'Bodoni 72', Georgia, serif;
+  --font-sans: 'DM Sans Variable', 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-couture: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --ease-drape: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --breakpoint-xs: 26rem;
+}
+
+:root {
+  --gutter: clamp(1rem, 0.6rem + 2.2vw, 3.5rem);
+  --section-space: clamp(5rem, 3rem + 8vw, 11rem);
+  --header-height: 4rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-height) + 1rem);
+    scrollbar-gutter: stable;
+    background: var(--color-paper);
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--color-oxblood);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* -- Scrollbar: a hairline rule with an ink bar -------------------------- */
+@supports (-moz-appearance: none) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-ink) var(--color-paper);
+  }
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background:
+    linear-gradient(var(--color-stone), var(--color-stone)) center / 1px 100% no-repeat,
+    var(--color-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink) padding-box;
+  border: 4px solid transparent;
+  border-radius: 0;
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-oxblood);
+  border-width: 3px;
+}
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* ==========================================================================
+   Components
+   ========================================================================== */
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 100rem;
+    margin-inline: auto;
+    padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  }
+
+  .section {
+    padding-block: var(--section-space);
+  }
+
+  /* Didone display scale — light weights for elegance, optical sizing on. */
+  .display-hero {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: clamp(2.9rem, 1.2rem + 7.8vw, 10.5rem);
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+  }
+  .display-xl {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 1.3rem + 4.8vw, 7rem);
+    line-height: 0.98;
+    letter-spacing: -0.025em;
+  }
+  .display-lg {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: clamp(2rem, 1.35rem + 2.8vw, 4.5rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+  }
+  .display-md {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.4rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+
+  /* Fine uppercase label — navigation, metadata, buttons. */
+  .caps {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  .lede {
+    font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+    line-height: 1.6;
+  }
+
+  .price {
+    font-variant-numeric: tabular-nums lining-nums;
+    letter-spacing: 0.02em;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 100;
+    transform: translateY(-200%);
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 0.7rem 1.1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+
+  /* ---- Buttons: sharp, quiet, couture ------------------------------------ */
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 3rem;
+    padding: 0.85rem 1.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.2;
+    white-space: nowrap;
+    isolation: isolate;
+    overflow: hidden;
+    transition: color 0.45s var(--ease-couture);
+  }
+  /* Fill sweeps from the left, like a curtain drawn across a window. */
+  .btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.6s var(--ease-drape);
+  }
+  .btn:hover::before,
+  .btn:focus-visible::before {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  .btn:disabled::before {
+    display: none;
+  }
+  .btn-ink {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .btn-ink::before {
+    background: var(--color-oxblood);
+  }
+  .btn-paper {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .btn-paper::before {
+    background: var(--color-ivory);
+  }
+  .btn-line {
+    box-shadow: inset 0 0 0 1px currentColor;
+  }
+  .btn-line::before {
+    background: var(--color-ink);
+  }
+  .btn-line:hover,
+  .btn-line:focus-visible {
+    color: var(--color-paper);
+  }
+  .btn-line-light {
+    color: var(--color-paper);
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-paper) 70%, transparent);
+  }
+  .btn-line-light::before {
+    background: var(--color-paper);
+  }
+  .btn-line-light:hover,
+  .btn-line-light:focus-visible {
+    color: var(--color-ink);
+  }
+
+  /* Underline that draws in from the left. */
+  .link-line {
+    position: relative;
+    display: inline-block;
+  }
+  .link-line::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -0.15em;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s var(--ease-couture);
+  }
+  .link-line:hover::after,
+  .link-line:focus-visible::after,
+  .link-line[aria-current='true']::after,
+  .link-line[aria-expanded='true']::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  .link-under {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
+  }
+
+  .icon-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    transition: opacity 0.3s;
+  }
+  .icon-btn:hover {
+    opacity: 0.65;
+  }
+
+  .media {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-sand);
+  }
+  .media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  /* House grade: unifies photography from different sources. */
+  .grade img,
+  img.grade {
+    filter: saturate(0.82) contrast(1.03) sepia(0.04);
+  }
+
+  /* Form controls */
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 0;
+    border: 0;
+    border-bottom: 1px solid var(--color-stone);
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    border-radius: 0;
+    transition: border-color 0.3s;
+  }
+  .field:hover {
+    border-bottom-color: var(--color-muted);
+  }
+  .field:focus {
+    outline: none;
+    border-bottom-color: var(--color-ink);
+    box-shadow: 0 1px 0 0 var(--color-ink);
+  }
+  .field::placeholder {
+    color: var(--color-muted);
+  }
+  .field[aria-invalid='true'] {
+    border-bottom-color: var(--color-oxblood);
+  }
+  select.field {
+    appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+    background-position:
+      calc(100% - 10px) 50%,
+      calc(100% - 5px) 50%;
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
+    padding-right: 1.5rem;
+    cursor: pointer;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0.35rem 1rem;
+    border: 1px solid var(--color-stone);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition:
+      border-color 0.3s,
+      background-color 0.3s,
+      color 0.3s;
+  }
+  .chip:hover {
+    border-color: var(--color-ink);
+  }
+  .chip[aria-pressed='true'] {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .demo-tag {
+    font-size: 0.6875rem;
+    letter-spacing: 0.06em;
+    color: var(--color-muted);
+  }
+}
+
+/* ==========================================================================
+   Motion (progressive; static under reduced motion)
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 2rem, 0);
+    transition:
+      opacity 1.1s var(--ease-couture),
+      transform 1.2s var(--ease-couture);
+    transition-delay: calc(var(--reveal-delay, 0) * 100ms);
+  }
+  .js [data-reveal].is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+  /* Curtain: images are unveiled top-to-bottom like a runway screen lifting. */
+  .js [data-reveal='curtain'] {
+    opacity: 1;
+    transform: none;
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 1.4s var(--ease-drape);
+    transition-delay: calc(var(--reveal-delay, 0) * 100ms);
+  }
+  .js [data-reveal='curtain'] img {
+    transform: scale(1.12);
+    transition: transform 1.8s var(--ease-couture);
+  }
+  .js [data-reveal='curtain'].is-revealed {
+    clip-path: inset(0 0 0 0);
+  }
+  .js [data-reveal='curtain'].is-revealed img {
+    transform: scale(1);
+  }
+
+  .rise > span {
+    display: block;
+    animation: rise 1.3s var(--ease-couture) both;
+    animation-delay: calc(0.25s + var(--i, 0) * 0.12s);
+  }
+  .fade-late {
+    animation: fade-in 1.2s var(--ease-couture) both;
+    animation-delay: calc(0.7s + var(--i, 0) * 0.1s);
+  }
+  /* The photograph is never hidden (keeps LCP fast); a charcoal curtain lifts away above it, keeping the white headline legible throughout. */
+  .hero-image {
+    animation: hero-settle 2.2s var(--ease-couture) both;
+  }
+  .hero-curtain {
+    animation: curtain-lift 1.5s var(--ease-drape) 0.1s both;
+  }
+}
+.rise {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+@keyframes rise {
+  from {
+    transform: translate3d(0, 108%, 0);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 0.75rem, 0);
+  }
+}
+@keyframes hero-settle {
+  from {
+    transform: scale(1.1);
+  }
+  to {
+    transform: scale(1.02);
+  }
+}
+@keyframes curtain-lift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -101%, 0);
+  }
+}
+.hero-curtain {
+  transform: translate3d(0, -101%, 0);
+}
+
+/* Scroll-driven drift on campaign imagery (progressive enhancement). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .drift {
+      animation: drift linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+@keyframes drift {
+  from {
+    transform: translate3d(0, -6%, 0) scale(1.12);
+  }
+  to {
+    transform: translate3d(0, 6%, 0) scale(1.12);
+  }
+}
+
+/* Product card: alternate photograph crossfades in on hover (pointer devices). */
+.product-card .img-alt {
+  opacity: 0;
+  transition: opacity 0.7s var(--ease-couture);
+}
+.product-card .img-main,
+.product-card .img-alt {
+  transition:
+    opacity 0.7s var(--ease-couture),
+    transform 1.4s var(--ease-couture);
+}
+@media (hover: hover) {
+  .product-card:hover .img-alt {
+    opacity: 1;
+  }
+  .product-card:hover .img-main,
+  .product-card:hover .img-alt {
+    transform: scale(1.035);
+  }
+  .product-card .card-actions {
+    opacity: 0;
+    transform: translateY(0.5rem);
+    transition:
+      opacity 0.4s var(--ease-couture),
+      transform 0.5s var(--ease-couture);
+  }
+  .product-card:hover .card-actions,
+  .product-card:focus-within .card-actions {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Wishlist heart pop */
+@media (prefers-reduced-motion: no-preference) {
+  .heart-pop {
+    animation: heart-pop 0.45s var(--ease-couture);
+  }
+  .grid-fade > * {
+    animation: fade-in 0.6s var(--ease-couture) both;
+    animation-delay: calc(min(var(--i, 0), 8) * 40ms);
+  }
+  .toast-in {
+    animation: toast-in 0.45s var(--ease-couture) both;
+  }
+}
+@keyframes heart-pop {
+  40% {
+    transform: scale(1.25);
+  }
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1rem, 0);
+  }
+}
+
+/* Announcement crossfade */
+@media (prefers-reduced-motion: no-preference) {
+  .announce-msg {
+    animation: fade-in 0.6s var(--ease-couture) both;
+  }
+}
+
+/* ==========================================================================
+   Dialogs: centred modal, side drawer, bottom sheet
+   ========================================================================== */
+dialog.modal {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+dialog.modal::backdrop {
+  background: color-mix(in oklab, var(--color-ink) 45%, transparent);
+}
+dialog.modal.is-scroll {
+  overflow-y: auto;
+}
+
+.drawer {
+  position: absolute;
+  box-shadow: 0 0 60px rgba(25, 24, 22, 0.18);
+}
+.drawer-right {
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  max-width: 28rem;
+}
+.drawer-left {
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  max-width: 26rem;
+}
+.drawer-sheet {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-height: 88dvh;
+  border-radius: 1rem 1rem 0 0;
+}
+@media (min-width: 40rem) {
+  .drawer-sheet {
+    top: 0;
+    right: 0;
+    bottom: auto;
+    left: auto;
+    height: 100%;
+    max-height: none;
+    max-width: 28rem;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.modal[open]::backdrop {
+    animation: backdrop-in 0.5s ease both;
+  }
+  dialog.modal.is-closing::backdrop {
+    animation: backdrop-in 0.35s ease reverse both;
+  }
+  dialog.modal[open] .panel-center {
+    animation: panel-center-in 0.6s var(--ease-couture) both;
+  }
+  dialog.modal.is-closing .panel-center {
+    animation: panel-center-out 0.35s var(--ease-drape) both;
+  }
+  dialog.modal[open] .drawer-right,
+  dialog.modal[open] .drawer-sheet {
+    animation: panel-right-in 0.6s var(--ease-drape) both;
+  }
+  dialog.modal.is-closing .drawer-right,
+  dialog.modal.is-closing .drawer-sheet {
+    animation: panel-right-in 0.35s var(--ease-drape) reverse both;
+  }
+  dialog.modal[open] .drawer-left {
+    animation: panel-left-in 0.6s var(--ease-drape) both;
+  }
+  dialog.modal.is-closing .drawer-left {
+    animation: panel-left-in 0.35s var(--ease-drape) reverse both;
+  }
+  @media (max-width: 39.99rem) {
+    dialog.modal[open] .drawer-sheet {
+      animation-name: panel-sheet-in;
+    }
+    dialog.modal.is-closing .drawer-sheet {
+      animation-name: panel-sheet-in;
+    }
+  }
+  dialog.modal[open] .menu-item {
+    animation: fade-in 0.7s var(--ease-couture) both;
+    animation-delay: calc(0.15s + var(--i, 6) * 0.05s);
+  }
+}
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes panel-center-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1.5rem, 0);
+  }
+}
+@keyframes panel-center-out {
+  to {
+    opacity: 0;
+    transform: translate3d(0, 1rem, 0);
+  }
+}
+@keyframes panel-right-in {
+  from {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+@keyframes panel-left-in {
+  from {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+@keyframes panel-sheet-in {
+  from {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}

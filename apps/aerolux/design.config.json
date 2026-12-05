@@ -1,0 +1,10 @@
+{
+  "slug": "aerolux",
+  "title": "AEROLUX",
+  "description": "Cinematic luxury travel and hospitality concept for a fictional brand: six destinations, six conceptual properties with search, filters, sorting and detail panels, preference-based discovery and an honest reservation-inquiry demo.",
+  "category": "Luxury Travel / Hospitality",
+  "tags": ["travel", "hospitality", "hotel", "resort", "luxury", "booking inquiry", "editorial"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "status": "preview",
+  "order": 5
+}
