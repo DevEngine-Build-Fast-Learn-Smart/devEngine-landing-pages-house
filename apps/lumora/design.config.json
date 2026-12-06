@@ -1,0 +1,10 @@
+{
+  "slug": "lumora",
+  "title": "LUMORA",
+  "description": "A fictional online learning platform concept — 17 original courses across six categories with a client-side course search, filters and sorting, four sequential learning paths, detailed course previews with curricula, an interactive lesson reader, a scored knowledge check, a working sample-learner dashboard with locally stored demo progress, mastery states and demo achievements, instructor profiles, project-based learning and illustrative plans. All courses, instructors, progress and prices are illustrative.",
+  "category": "EdTech / Online Learning",
+  "tags": ["edtech", "online learning", "courses", "learning paths", "dashboard", "quiz"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 10,
+  "status": "preview"
+}

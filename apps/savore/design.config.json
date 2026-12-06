@@ -1,0 +1,10 @@
+{
+  "slug": "savore",
+  "title": "SAVORÉ",
+  "description": "A fictional contemporary fine-dining restaurant concept — an eight-course tasting journey selector, an HTML menu with category switching, dietary filters and dish details, beverage pairings with an equal non-alcoholic option, private dining, a gallery lightbox and a reservation preview. All menus, prices and imagery are illustrative.",
+  "category": "Fine Dining / Restaurant",
+  "tags": ["restaurant", "fine dining", "tasting menu", "hospitality", "reservations", "editorial"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 7,
+  "status": "preview"
+}

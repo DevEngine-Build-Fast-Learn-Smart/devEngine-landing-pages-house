@@ -485,6 +485,302 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
   - **Grid rhythm:** cycle spans `[4,2,2,4,3,3]` on a 6-column grid and stretch the last item to fill, so rows never end ragged.
   - **Overlays:** a closed sheet inside a section duplicates its controls for selectors; scope tests to `:visible`.
 
+### 006 — AURUM (built 2026-12-06)
+
+- **Design ID:** 006. **Folder:** `apps/aurum/` (`@devengine/aurum`). Research is in `docs/research/aurum.md`.
+- **Category:** Fintech / Digital Banking. A **fictional** digital banking and personal-finance product concept: not a bank, no licence, no financial service.
+- **Concept:** "a ledger, made calm".
+  - **Grid:** a faint ledger grid.
+  - **Surfaces:** navy and ivory.
+  - **Accent:** mint as the single accent.
+  - **Brand mark:** the "Au 79" element tile.
+  - **Imagery:** UI only, with no photography.
+- **Palette:**
+  - Base: navy `#101B2A`, deep `#172536`, ink `#29313D`, surface `#F5F7F5`, line `#E3E7E5`, mint `#B5F2D2`, gold `#C3A36A` (on navy only).
+  - Text-safe variants: muted `#56606C` (the brief's `#7D8793` failed AA), gold-ink `#7A5F2C`, pos-ink `#237250`, neg-ink `#A8423F`, mist `#A7B3C0` on navy.
+- **Typography:** Sora Variable for display; Public Sans Variable for the UI and all figures, with tabular lining numerals and `nowrap`.
+- **Data:**
+  - **Source:** one consistent sample set in `src/data/`, with 21 Nov-2026 transactions.
+  - **Balances:** spaces total $24,680.50. Available = total − pending expenses.
+  - **Cross-checks:** goals sum to the space balances; budgets use real category spend (Travel is over budget on purpose); the Jan–Oct series has internally consistent splits.
+- **Sections (18):**
+  1. announcement
+  2. header
+  3. hero
+  4. philosophy
+  5. interactive dashboard (`#overview`)
+  6. cards
+  7. insights
+  8. budgets
+  9. goals
+  10. money movement
+  11. history
+  12. features (`#banking`)
+  13. security concept
+  14. mobile showcase
+  15. how it works
+  16. FAQ
+  17. final CTA
+  18. footer
+- **Interactive features:**
+  - **Balance and dashboard:** a global hide-balance toggle; a 6-tab ARIA dashboard.
+  - **Cards:** card switch, freeze and masked details.
+  - **Insights:** Week / Month / Year ranges, an interactive bar chart and a donut with category focus.
+  - **Budgets and goals:** editable budget limits; a goal contribution preview.
+  - **Transfer:** a simulated transfer using the **exact** required wording.
+  - **History:** transaction search, filter, sort and details dialog.
+  - **Security and mobile:** the security concept (devices, alerts); phone screens that mirror live state.
+- **Dependencies:** react, react-dom, 2 Fontsource fonts. No chart, animation, UI or state library.
+- **Path:** `/<repo>/aurum/`.
+- **QA (2026-12-06, local preview build):**
+  - Lighthouse mobile 100/100/100/100 and desktop 100/100/100/100.
+  - axe: 0 violations.
+  - Interactions: 40/40.
+  - Viewports: 21 checked, no overflow.
+- **Known limitations:** frontend demo only; state resets on reload; `site.socials` unset.
+- **Reusable lessons:**
+  - **Implicit grid columns are `auto`,** so a `grid` with no `grid-cols-*` grows to its widest `nowrap` amount and clips at 320 px. AURUM sets `.grid { grid-template-columns: minmax(0, 1fr) }` in the base layer; any `grid-cols-*` utility still overrides it.
+  - **`.on-dark` descendant styles leak into white cards** placed inside a dark section. Scope `on-dark` to the dark column, not the section.
+  - **A panel rendered twice** (dashboard tab plus its own section) needs `useId()`-based ids, including SVG gradient ids (strip the non-alphanumeric characters `useId` returns).
+  - **`role="radio"` must not carry `aria-pressed`;** style segment controls from `aria-checked` as well.
+  - **A fixed axis step of 1/2/2.5/5/10 overshoots** (5,200 → 10,000). Use finer nice steps (…, 5, 6, 8, 10).
+  - **Overflow checks** must also compare each figure to its own parent box, not just to the viewport, because clipped containers hide overflow from a document-width check.
+
+### 007 — SAVORÉ (built 2026-12-06)
+
+- **Design ID:** 007. **Folder:** `apps/savore/` (`@devengine/savore`). Research is in `docs/research/savore.md`: 11 of 17 references were readable; Disfrutar (HTTP 523), Le Bernardin (JS-only), the OpenTable article (timeout), uiverse (403) and nicelydone (sign-in) were not.
+- **Category:** Fine Dining / Restaurant. A **fictional** contemporary fine-dining restaurant: no venue, address, chef, awards, booking system or beverage sales.
+- **Concept:** "an evening, in courses".
+  - **Grounds:** dark wine/burgundy evening sections alternate with ivory/cream daylight sections.
+  - **Motifs:** arched image frames, a circular "plate" frame in the journey, and a copper lozenge ornament.
+  - **Imagery:** low-key editorial food and interior photography.
+- **Palette:**
+  - Base: burgundy `#401D28`, wine `#281318`, charcoal `#191716`, ivory `#F4EFE6`, cream `#E8DDCE`, soft `#FFFDF9`, line `#D8CEC0`, ink `#2A2422`.
+  - Accents: copper `#AE8063` and grey `#837D75` are graphics only (~3:1 on ivory). Gold `#B49A71` and mist `#B8ACA0` are for text on dark.
+  - Text-safe on light: copper-ink `#7A4F33` (5.2:1 on cream) and muted `#655E56`.
+- **Typography:** Cormorant Garamond Variable (roman and italic) for display; Manrope Variable for the UI; IBM Plex Mono 400/500 for course numbers and prices.
+- **Data (`src/data/`):**
+  - `menu.ts`: 20 items in 8 categories, with dietary markers, allergens, featured/seasonal flags and illustrative prices.
+  - `dishes.ts`: the 8-course journey with cellar and non-alcoholic pairings, and the signature ids.
+  - `experiences.ts`, `journal.ts` (5 articles plus 9 FAQ), and `images.ts` (generated).
+- **Sections (19):**
+  1. announcement
+  2. header
+  3. hero (separate mobile crop)
+  4. philosophy
+  5. tasting journey
+  6. menu
+  7. signature
+  8. ingredients
+  9. kitchen
+  10. pairings
+  11. space
+  12. private dining (`#experiences`)
+  13. guest experience
+  14. gallery
+  15. reservation
+  16. journal
+  17. FAQ
+  18. final CTA
+  19. footer
+  
+  Plus a mobile bottom action bar.
+- **Interactive features:**
+  - **Journey:** ARIA tabs with prev/next and a "03 / 08" counter.
+  - **Menu:** category switch, 6 dietary filters, search, reset, empty state and live count.
+  - **Dialogs:** dish detail dialog with second photo and allergen note; journal reading dialog.
+  - **Private dining:** vertical tabs; "Make an Inquiry" presets the reservation form.
+  - **Gallery:** lightbox with keys, swipe and focus restore.
+  - **Reservation preview:** validation and a summary using the **exact** required wording. No reference numbers, no availability, no network request; mailto only if `site.reservationEmail` is set (empty by default).
+  - **FAQ:** native `<details>`.
+- **Images:**
+  - 35 Unsplash photos (licence verified, no Unsplash+) built by `scripts/build-images.sh`.
+  - Dishes get 320/640/1024/1600 widths; ~9.9 MB of AVIF+WebP in `public/images`.
+  - `vite.config.ts` preloads the art-directed hero AVIF (`media` per crop) and the latin Cormorant face.
+- **Dependencies:** react, react-dom, 3 Fontsource fonts. No animation, UI or state library.
+- **Path:** `/<repo>/savore/`.
+- **QA (2026-12-06, local preview build):**
+  - Lighthouse mobile 100/100/100/100 (LCP 1.9 s) and desktop 100/100/100/100.
+  - axe: 0 violations (desktop, mobile, dialog open).
+  - Interactions: 69/69.
+  - Viewports: 20 checked (320–2560 plus two landscapes), no overflow.
+- **Known limitations:** frontend demo only; state resets on reload; some stock photos are close matches rather than exact dishes, so the dish copy was written to match the photos.
+- **Reusable lessons:**
+  - **Section heading ids** (`menu-title`) can collide with overlay ids. Name overlay ids distinctly (`nav-title`).
+  - **Horizontal swipe via pointer events** is cancelled by the browser's pan (`pointercancel`). Use touch events or `touch-action: pan-y`.
+  - **A JS-rendered hero image is discovered late** (mobile LCP 3.9 s → 1.9 s). Inject `<link rel=preload as=image imagesrcset media>` per art-directed crop at build time.
+  - **Check eyebrow/accent text against every ground it sits on;** a colour that passes on ivory can fail on cream.
+  - **A tall lead card in an auto-row grid** stretches the row to the image's intrinsic height. Make the image absolute inside a `flex-1` frame so the neighbouring column sets the height.
+
+### 008 — PULSEFORM (built 2026-12-06)
+
+- **Design ID:** 008. **Folder:** `apps/pulseform/` (`@devengine/pulseform`). Research is in `docs/research/pulseform.md`: 15 of 18 references were readable; uiverse (403), nicelydone (sign-in) and the Finewright guide (404) were not.
+- **Category:** Fitness / Wellness. A **fictional** boutique fitness and performance studio: no address, real coaches, certifications, testimonials, member numbers, scheduling or membership system.
+- **Concept:** "a training system, not a gym template".
+  - **Grounds:** deep charcoal/carbon. Neutral light grounds only for the manifesto, first visit, community and FAQ; a warm stone ground for recovery.
+  - **Lime:** used only for CTAs, active/selected states, metrics and highlights.
+  - **Motifs:** a three-bar level meter (the wordmark echoes it) and one CSS geometric pattern per program (`.pat-form` … `.pat-restore`), so the six programs never look like identical cards.
+- **Palette:**
+  - Base: charcoal `#111311`, carbon `#090B09`, surface `#1C211C`, graphite `#303630`, line `#353C35`, white `#F7F8F4`, grey `#A2A9A0`, neutral `#EDEFE8`.
+  - Lime: `#C8F31D`, bright `#D8FF4E`, soft `#EAF5C5`.
+  - Lime is never text on light grounds. Lime-ink `#4D6200` (5.9:1 on neutral) and slate `#596057` (5.6:1) are the text-safe accents on light.
+  - Recovery uses stone `#ECE6DB` with warm-ink `#2B2823` and warm-muted `#4F564E`.
+- **Typography:** Barlow Condensed 500/700/800 (static, latin) for uppercase display; Manrope Variable for the UI; `.num` utility for tabular numerals on times, prices and counts.
+- **Data (`src/data/`):**
+  - `programs.ts`: 6 programs with tone, focus, expect and equipment.
+  - `classes.ts`: the brief's 27-entry sample week, plus `featured` (6 formats pointing at real timetable ids), `endTime`, `upcomingDates` and `formatDate`.
+  - `coaches.ts` (4 fictional, `conceptual: true`), `memberships.ts` (plans, comparison and intro packages), `journal.ts` (5 undated articles), and `site.ts` (disclosure, health note, nav and 10 FAQ).
+  - `images.ts` (generated).
+- **Sections (20):**
+  1. announcement (dismissible, rotating on mobile)
+  2. header
+  3. hero (separate mobile photo)
+  4. manifesto
+  5. training system
+  6. featured sessions
+  7. schedule
+  8. class detail dialog
+  9. coaches
+  10. studio
+  11. membership
+  12. first visit
+  13. personal training
+  14. community
+  15. recovery
+  16. gallery
+  17. journal
+  18. FAQ
+  19. final CTA
+  20. footer
+
+  Plus a mobile bottom action bar (First Visit / Book a Class).
+- **Interactive features:**
+  - **Training system:** bento grid of 6 distinct tiles → a detail panel with a program switcher, sample-schedule entries and "See X in the schedule" (presets the schedule filters). "All programs" returns focus to the tile.
+  - **Schedule:** day radiogroup (roving tabindex, arrows/Home/End, defaults to today, plus "Whole week"), program/level/coach selects, search, clear, live count and empty state. Stacked rows on mobile.
+  - **Filter presets:** program tiles, coach CTAs, recovery and footer links push filters through the store `scheduleKey` preset.
+  - **Class/session dialog** and **booking inquiry:** session select, 4 upcoming dates for that weekday, derived start time, validation, focus on the first error, and a summary using the **exact** required sentence. No mailto unless `site.studioEmail` is set (empty by default).
+  - **Membership:** plan radiogroup (Core default), detail view, intro-package selector, a comparison table highlighting the selected plan, and an inquiry dialog (no payment, account or sending). Personal training reuses the inquiry dialog as a consultation.
+  - **Coaches:** roster with hover/press selection.
+  - **Gallery:** lightbox with keys, swipe and focus restore. **Journal:** reading dialog. **FAQ:** native `<details>`.
+- **Billing selector:** omitted on purpose — there is no second honest set of values to switch to.
+- **Images:**
+  - 32 Unsplash photos (licence verified, no Unsplash+) built by `scripts/build-images.sh`; coach portraits use 480/800/1200 widths. ~10 MB AVIF+WebP.
+  - The desktop hero is mirrored with CSS so the athletes sit away from the headline.
+  - `vite.config.ts` preloads the hero AVIF per crop and the Barlow Condensed 800 face.
+- **Dependencies:** react, react-dom, 2 Fontsource fonts. No animation, UI or state library.
+- **Path:** `/<repo>/pulseform/`.
+- **QA (2026-12-06, local preview build):**
+  - Lighthouse mobile 100/100/100/100 (LCP 1.1 s) and desktop 100/100/100/100 (LCP 0.3 s).
+  - axe: 0 violations (desktop, mobile, booking dialog with errors, class dialog).
+  - Interactions: 91/91.
+  - Viewports: 20 checked (320–2560 plus two landscapes), no overflow or clipping.
+  - No third-party requests and no storage use.
+- **Known limitations:** frontend demo only; state resets on reload; the schedule has no real dates beyond the computed upcoming weekdays; four photos share one photographer and two come from one shoot.
+- **Reusable lessons:**
+  - **An `sr-only` (absolute) span inside a horizontally scrolling chip** escapes the scroller and widens the document if the chip is not `position: relative`.
+  - **A full-width highlight block behind display type with line-height < 1** covers the line above. Inset the background vertically (`background-size: 100% 84%`).
+  - **Decorative large numbers still need 3:1** for axe; a giant decorative wordmark is simplest as SVG `<text>`.
+  - **`text-transform: uppercase` changes `innerText`** in tests; compare case-insensitively.
+
+### 009 — VESTORA (built 2026-12-06)
+
+- **Design ID:** 009. **Project:** VESTORA. **Folder:** `apps/vestora/` (`@devengine/vestora`). **Category:** Real Estate / Property Development. Research is in `docs/research/vestora.md`. Readable: 21st.dev, uilora, forgegui, sceneai, kexsio, designspells, Compass, Knight Frank, Douglas Elliman and The Agency (via curl). Not readable: uiverse (403), nicelydone (sign-in), Sotheby's (WAF), Christie's (JS shell), Zillow (403) and the Zendesk article (403).
+- **Positioning:** a **fictional**, architecture-led property house. It has a small curated collection to buy and rent, two concept developments and a seller service. Real agencies, licences, addresses, agents, testimonials, transaction figures and contact details are never invented (`site.contact.email` is `''`, `socials` is `[]`).
+- **Concept:** "drawn with care". The visual language is architectural drawing: plan-mark logo, corner registration marks, blueprint grid fields, a schematic map and data-driven floor plans, all on ivory and limestone grounds.
+- **Palette:**
+  - Grounds: ivory `#F8F7F2`, limestone `#F2F0E9`, paper `#FFF`.
+  - Dark: ink `#222522`, slate `#344139`.
+  - Accents: sage `#A6B0A1`, sage-soft `#E3E7DF`, bronze `#9C8667` (decorative only).
+  - Text-safe secondary colours: muted `#5C5F58` (6.1:1), bronze-ink `#73603F` (5.6:1), taupe `#C6BAA8` (muted on dark).
+  - Decorative line `#DADBD3`; field stroke `#7D8579` (3.4:1); error text `#9B2C1F` on light and `#F0A595` on dark.
+- **Typography:** Instrument Serif 400 regular and italic (display; `<em>` in headings is italic) and Manrope Variable (UI). `vite.config.ts` preloads `instrument-serif-latin-400-normal` and the hero AVIF per crop (mobile `max-width: 639px`).
+- **Property catalogue (`properties.ts`):** 11 entries, all priced in USD with a disclosure sentence per listing type.
+  - Buy (6): Solis, Meridian, Alder, Verda, Rowan, Kora.
+  - Rent (3): Atelier, Nørre, Tembusu.
+  - Developments (2): Verdan Heights, Cove Residences.
+  - Locations (`locations.ts`): 8 cities in 3 regions (Europe, Gulf, Asia), each with schematic coordinates.
+- **Development catalogue (`developments.ts`):** stages Concept → Design Development → Planned → Proposed Completion. Verdan Heights is at Design Development and Cove Residences at Concept. Each has unit types with "from" prices. No construction, approval or completion is claimed.
+- **Search architecture (`lib/search.ts`, pure functions):**
+  - `filterProperties`, `sortProperties` (5 sorts), `activeLabels` (each removable chip carries its own clear transform), `withMode` (clears budget bounds when the mode changes) and `clearFilters` (keeps the mode).
+  - Modes: sale, rent and development. Keyword matching ignores accents and folds `ø`.
+  - Presets enter through the store's `presetKey` counter (state adjusted during render). Hero search, location cards, footer and mobile menu all use it.
+- **Map/list interactions:**
+  - The map is schematic SVG (grid, region ellipses, dashed route), transformed by a view `{x, y, w}`; region chips and zoom set that view.
+  - Markers are HTML buttons placed in %. Out-of-view markers get `tabIndex=-1` and `aria-hidden`.
+  - Selecting a marker shows a preview card and highlights the result; hovering a result highlights its marker.
+  - Marker names are visible count plus sr-only text ("1 property in Lisbon, Portugal"), so the accessible name contains the visible label.
+- **Comparison and saved:**
+  - Compare holds up to 3, in memory, with a desktop table, mobile stacked cards and a note when listing types are mixed.
+  - Saved persists in localStorage `vestora:saved`, checked against `propertyById` on load. A shortlist dock shows the counts.
+  - Announcements go through a polite live region; an alternating NBSP makes repeated messages re-announce.
+- **Floor-plan system (`floorplans.ts`, `ui/FloorPlan.tsx`):**
+  - One plan per property, with rooms in metres drawn at `U=10` units per metre.
+  - Wall hatching uses a `useId` pattern id. Labels fit or rotate, and each plan has a scale bar and north arrow.
+  - Internal room areas sum exactly to the stated area (checked by script). There is a zoom dialog.
+- **Inquiry interactions (`ui/InquiryForm.tsx`):**
+  - A declarative `FieldDef[]` engine covers viewing, property, development (unit values like `verdan-heights:3br`) and seller valuation inquiries.
+  - Validation: required, email, date (today to +1 year), number range and minimum length.
+  - Errors: a focused error summary (role=alert) with links to the fields, plus `aria-invalid` and `aria-describedby`.
+  - Success: a preview with the exact `DEMO_MESSAGE` and focus on its heading. Nothing is sent.
+- **Dialogs:** reuse the pulseform Modal (native `<dialog>`, mounted only while open, exit animation). A "last id" pattern keeps the content in place during the exit animation.
+- **Images:** 53 Unsplash photos (licence verified, no Unsplash+) built by `scripts/build-images.sh` (HERO widths 960/1600/2400, editorial 640/1024/1600). ~24 MB AVIF+WebP in `public/images`. `images.ts` is generated.
+- **Major dependencies:** react, react-dom, `@fontsource/instrument-serif`, `@fontsource-variable/manrope`. No UI, animation, map or state library, and no third-party requests.
+- **Deployment path:** `/<repo>/vestora/`.
+- **QA (2026-12-06, local preview build):**
+  - Lighthouse mobile 100/100/100/100 (LCP 1.1 s, CLS 0) and desktop 100/100/100/100 (LCP 0.3 s).
+  - Interactions plus axe: 134/134, with 0 axe violations on desktop, mobile and the dialogs.
+  - Viewports: 20 checked (320–2560 plus two landscapes), no overflow or clipping.
+- **Known limitations:**
+  - Frontend demo only. Inquiries are previews, and nothing is sent or scheduled.
+  - The map is not geographic.
+  - Only the saved list persists.
+  - Photo notes: cove-1 was shot in Miami Beach (used for a fictional Abu Dhabi development and never captioned as a real place); the seller photo may be virtually staged; several photographers appear more than once.
+- **Reusable lessons:**
+  - **A Tailwind grid with `md:grid-cols-12` needs an `md:col-span-*` on every child.** A child with only `lg:col-span-*` collapses to one column (about 36 px) at md. The viewport sweep caught it because a button overflowed its parent.
+  - **axe `label-content-name-mismatch`:** an `aria-label` must contain the visible text. Prefer visible text plus sr-only spans, or `aria-label="Explore Property, <name>"`.
+  - **Chrome inserts a space** between an absolutely positioned label span and a following sr-only span in the accessible name ("Lisbon , Portugal"). Match test locators loosely.
+  - **Map region views:** check that every marker in the region fits within the view's computed height (`w × 580/1000`), not just its width.
+
+### 010 — LUMORA (built 2026-12-06)
+
+- **Design ID:** 010. **Project:** LUMORA. **Folder:** `apps/lumora/` (`@devengine/lumora`). **Category:** EdTech / Online Learning. Research is in `docs/research/lumora.md` (15 of 24 reference URLs readable; the blocked sources are recorded there).
+- **Positioning:** a **fictional** online learning platform for curious adults. Learning is shown as a visible journey: categories → paths → courses → lessons → practice → projects → progress. No accreditation, certificate, placement or outcome claims; the brief's disclosure sentence is used verbatim (`site.disclosure`). No contact details are invented.
+- **Tagline flag:** "Learn Without Limits." (from the brief) matches a major learning platform's headline. It was kept as specified and flagged to the owner. The brief's alternative, "Your next chapter starts with learning.", can be swapped in via `site.ts`.
+- **Concept:** "light on paper". Paper grounds, ink navy, one cobalt, pastel category fields, and original SVG course covers, path diagrams and lesson visuals instead of UI screenshots.
+- **Palette:**
+  - Grounds: paper `#FAF9F6`, white; dark sections ink `#202746`.
+  - Accents: cobalt `#3156D8` (text-safe), electric `#4777F5` (decorative only), sky `#A9BDFF` (accent on dark).
+  - Text-safe secondary colours: muted `#5A6071`, violet-ink `#6447C4`, success-ink `#237A59`, error-ink `#B42318`, on-dark-muted `#C3C8DA`; field stroke `#8A8FA0`.
+  - Pastels: blue-soft, violet-soft, mint, orange-soft, yellow-soft, rose-soft.
+  - The brief's muted `#73798A` measured 4.13:1 on paper (fails AA) and was replaced with `#5A6071`.
+- **Typography:** Sora Variable (display) and Inter Variable (UI), via Fontsource. `vite.config.ts` preloads the Sora latin face (the hero headline is the LCP element).
+- **Catalogue (`courses.ts`, `lib/catalog.ts`):** 17 courses in 6 categories, each with a module/lesson curriculum. Duration and lesson counts are derived from the curriculum. Filters: category, level, duration bucket (lt2 / 2to5 / 5to10 / 10plus), price and instructor. Six sorts. Search covers title, short, category, instructor, topics and skills. Load more in steps of 9; mobile filter drawer.
+- **Paths (`learning-paths.ts`):** Frontend Developer, Product Designer, Creative Brand Builder, Data & AI Explorer. Steps reference existing courses; totals and progress are derived. Path dialog is sequential (prev/next).
+- **Lesson and quiz (`lessons.ts`, `quizzes.ts`):** the player opens course c03, module 3. Lessons 1–4 have full content, original example visuals and activities (choice tasks; lesson 2 is a spacing slider, 24–40 good). Notes persist in `lumora:lesson-notes`. Lesson 5 is a 5-question knowledge check with explanations, locked answers and retry.
+- **Progress state (`lib/store.tsx`, `lib/progress.ts`):**
+  - `ProgressProvider` is a reducer persisted to `localStorage` `lumora:demo-progress` (version 1), with a polite live region; achievements dispatch a `lumora:achievement` event for the toast.
+  - Pure derivations: course, path and category progress; mastery states not-started / exploring (<25%) / practicing (25–60%) / confident (60–<100%) / completed; six achievements (first-lesson, explorer, knowledge-check, first-course, first-project, weekly-goal at 180 min).
+  - Weekly activity is keyed by ISO day (last 7 days ending today), so the seed stays valid on later visits.
+  - Seed: Riley (sample learner) enrolled in c03/c01/c08 (~37/26/9%), c15 wishlisted, 120 min this week. "Reset demo progress" restores it.
+- **UI state (`lib/ui.tsx`):** catalogue filters plus a single `dialog` union (course / path / project / article / signin / plan / teams). Sign In, Start Learning, plans and teams open explanatory dialogs; nothing is submitted.
+- **Reused patterns:** VESTORA's Modal (native `<dialog>`, mounted only while open, exit animation), Picture, `useReveal`, `useActiveSection`. New `useLatest` hook keeps dialog content during the exit animation.
+- **Images:** 17 Unsplash photos via `scripts/build-images.sh` (imgix crops per slot; every source converted to sRGB with `sips -m` before `avifenc --ignore-icc`, because one source embeds a custom monitor ICC profile). ~4.3 MB AVIF+WebP. `images.ts` is generated.
+- **Major dependencies:** react, react-dom, `@fontsource-variable/sora`, `@fontsource-variable/inter`. No UI, chart, animation or state library, and no third-party requests.
+- **Deployment path:** `/<repo>/lumora/`.
+- **QA (2026-12-06, local build):**
+  - Lighthouse mobile 100/100/100/100 (LCP 1.1 s, TBT 10 ms, CLS 0) and desktop 100/100/100/100 (LCP 0.3 s).
+  - Interactions: 61/61 (catalogue, paths, lesson, quiz, dashboard tabs, persistence, dialogs, focus, mobile menu and drawer), no console errors.
+  - axe: 0 violations at 1440 and 375, on every dashboard tab, the course and path dialogs and quiz feedback.
+  - Viewports: 20 checked (320–2560 plus landscapes), no overflow.
+- **Known limitations:** frontend demo only (no accounts, enrolment, payments, video or certificates). Instructors are fictional people shown with stock portraits. Only demo progress, notes and the announcement dismissal persist.
+- **Reusable lessons:**
+  - **Scope `.on-dark` tightly.** Putting a dark-surface utility scope on a whole dashboard turned the light-panel chart bars pale; scope it to the dark sidebar only.
+  - **Flex bar charts need an inner `flex-1` container** with explicit height; percentage heights on bars in an auto-height flex row collapse.
+  - **Outlined (stroke-only) numerals fail axe contrast.** Use solid colour for numbered markers.
+  - **Scrollable tables need `tabIndex={0}` and `role="region"` with a label** (axe `scrollable-region-focusable`).
+  - **`.btn` labels must be allowed to wrap below ~22.5 rem**, or long CTA labels overflow at 320 px.
+  - **Strip custom ICC profiles before encoding.** A source with a custom monitor profile can render posterised; convert to sRGB first.
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

@@ -1,0 +1,10 @@
+{
+  "slug": "vestora",
+  "title": "VESTORA",
+  "description": "A fictional real estate and property development concept — curated residences with varied editorial cards, new developments with illustrative stages and unit configurations, a client-side property search with filters, sorting and an illustrative schematic map, property details with gallery and lightbox, original SVG floor plans, comparison of up to three residences, locally saved favourites and validated inquiry previews. All properties, prices and plans are illustrative.",
+  "category": "Real Estate / Property Development",
+  "tags": ["real estate", "property", "architecture", "developments", "search", "floor plans"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 9,
+  "status": "preview"
+}

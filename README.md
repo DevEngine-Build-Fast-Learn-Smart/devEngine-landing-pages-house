@@ -17,6 +17,11 @@ Published with GitHub Pages from [DevEngine-Build-Fast-Learn-Smart/devEngine-lan
 | 003 | **VELORA** | Luxury Fashion / E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/velora/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/velora/) |
 | 004 | **MONOGRAPH** | Creative Agency / Portfolio | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/monograph/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/monograph/) |
 | 005 | **AEROLUX** | Luxury Travel / Hospitality | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/aerolux/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/aerolux/) |
+| 006 | **AURUM** | Fintech / Digital Banking | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/aurum/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/aurum/) |
+| 007 | **SAVORÉ** | Fine Dining / Restaurant | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/savore/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/savore/) |
+| 008 | **PULSEFORM** | Fitness / Wellness | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/pulseform/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/pulseform/) |
+| 009 | **VESTORA** | Real Estate / Property Development | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/vestora/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/vestora/) |
+| 010 | **LUMORA** | EdTech / Online Learning | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/lumora/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/lumora/) |
 
 - **Catalog of all designs:** [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/)
 - **Purchase a design:** [devenginehq.com/landing-page-designs](https://www.devenginehq.com/landing-page-designs)
@@ -80,7 +85,7 @@ Locally, `pnpm preview:pages` uses the fallback path `/dev-engine-landing-pages/
 ## Repository layout
 
 ```text
-apps/                     deployable landing pages (5 designs)
+apps/                     deployable landing pages (10 designs)
 packages/eslint-config    shared ESLint flat config
 packages/typescript-config shared tsconfig presets
 templates/landing-page-starter  copyable starter (never deployed)

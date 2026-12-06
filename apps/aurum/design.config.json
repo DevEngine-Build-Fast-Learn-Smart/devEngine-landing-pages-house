@@ -1,0 +1,10 @@
+{
+  "slug": "aurum",
+  "title": "AURUM",
+  "description": "A fictional digital banking product concept with a fully interactive demo dashboard — balances, cards, spending insights, budgets, goals, a simulated transfer flow and searchable transaction history — built on illustrative sample data. Not a bank or financial service.",
+  "category": "Fintech / Digital Banking",
+  "tags": ["fintech", "digital banking", "dashboard", "personal finance", "data visualisation", "interactive demo"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 6,
+  "status": "preview"
+}

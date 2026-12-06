@@ -1,0 +1,10 @@
+{
+  "slug": "pulseform",
+  "title": "PULSEFORM",
+  "description": "A fictional boutique fitness and performance studio concept — six distinct training programs, an interactive sample class schedule with day, program, level, coach and search filters, class details and a validated booking inquiry preview, fictional coach profiles, illustrative memberships with plan comparison, a first-visit guide, a gallery lightbox and a journal. All schedules, prices and bookings are illustrative.",
+  "category": "Fitness / Wellness",
+  "tags": ["fitness", "gym", "wellness", "class schedule", "booking", "membership"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 8,
+  "status": "preview"
+}

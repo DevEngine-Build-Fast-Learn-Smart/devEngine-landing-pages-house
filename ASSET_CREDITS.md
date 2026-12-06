@@ -184,6 +184,246 @@ All 33 photos are from **Unsplash**. Each photo page was opened and showed "Free
 - **Religious imagery:** Sereia Cove 3 shows stone hands with a flower garland, and is captioned neutrally.
 - **Sale:** the commercial-distribution caveat below applies. Don't bundle these photos unaltered in a paid download.
 
+## aurum
+
+AURUM uses **no photography and no third-party imagery**.
+
+| Asset | Source | License |
+|---|---|---|
+| Sora (variable) | [@fontsource-variable/sora](https://fontsource.org/fonts/sora) 5.3.0 | SIL Open Font License 1.1 |
+| Public Sans (variable) | [@fontsource-variable/public-sans](https://fontsource.org/fonts/public-sans) 5.3.0 | SIL Open Font License 1.1 |
+| "Au 79" tile and wordmark, line icons, card artwork, SVG charts, CSS phone frame, favicon, OG image | Original work (the OG image is a screenshot of the page's own hero) | Original work |
+
+**AURUM notes:**
+- **Cards:** card designs show only masked sample digits. No payment-network logos, chips copied from real designs, valid card numbers, CVVs or PINs are used.
+- **Names:** merchant, contact and profile names ("Alex Morgan", "Northline Market", etc.) are invented for the demo.
+- **Disclosures:** no regulator names, badges, certifications or real disclosure wording appear anywhere.
+
+## savore
+
+All 35 photos are from **Unsplash**. Each photo page was opened and showed "Free to use under the Unsplash License" on **2026-12-06**. None are Unsplash+ images. Every image was also viewed, to confirm it shows no recognisable faces, logos, readable signage or real restaurant names.
+
+Files are produced by `apps/savore/scripts/build-images.sh` from `images.unsplash.com/<image id>`. Page URLs are `unsplash.com/photos/<photo id>`. The photos illustrate a **fictional restaurant concept**, not a real venue, kitchen or menu.
+
+| Used as (key) | Photo ID | Photographer |
+|---|---|---|
+| Hero desktop (hero) | 3B_Vlmcd-dY | Ethan Smith |
+| Hero mobile (heroMobile) | -g5jWce3HUQ | Duane Mendes |
+| Philosophy (philosophy) | Bq44jpoeFf4 | Alfonso Betancourt |
+| Final CTA (finalCta) | 1kCJYMKROiU | Mike Marrah |
+| Dish — Garden in Bloom | kOf7vMR86kw | Pascale Faivre |
+| Dish — Smoked Tomato Consommé | 97V1-OJcIdc | Benson Low |
+| Dish — Forest Mushroom Tartlet | taJdXpjULy0 | Culinarissimo |
+| Dish — Cured Citrus Crudo | 0uBCJPlGKVM | Lucas Law |
+| Dish — Coastal Shellfish Composition | hItzuDWSlGM | Oskar Kadaksoo |
+| Dish — Butter-Poached Lobster | cVNTVHKgb6c | T (@tanyabarrow) |
+| Dish — Charred Octopus | wcLryNjfOR4 | Tommaso Ubezio |
+| Dish — Seabass, Fennel & Citrus | O3s4UnrUVUE | Inc inductgroup |
+| Dish — Heritage Poultry | kFJ8tL53qcg | Sebastian Coman Photography |
+| Dish — Wild Mushroom & Woodland Grain | MT_aSIwT-wU | Corryn Burtenshaw |
+| Dish — Aged Beef | 62XLglIrTJc | Justus Menke |
+| Dish — Seasonal Vegetable Composition | Sj8rgEu7jcM | Louis Hansel |
+| Dish — Dark Chocolate & Hazelnut | 7W0-y7sL1vM | Tai's Captures |
+| Dish — White Peach, Vanilla & Thyme | CPnF2u9fytA | Madeline Liu |
+| Dish — Citrus Blossom | lD0JFJDXBfQ | Frosty Ilze |
+| Dish — The Last Impression | JnqwC6dDL8c | Massimo Adami |
+| Ingredients — herbs / spice | ETuUnNDr7AQ / nBAKDW9kELg | Danielle Suijkerbuijk |
+| Ingredients — citrus | LPdiDSA4k4c | Anastasiia Polishchuk |
+| Kitchen — flame | F8xZFOXw0m4 | Ali Olfian |
+| Kitchen — pass | Nrh0jTejTII | Alexandr Popadin |
+| Beverage — cellar pairing | etWlaoFnTl4 | Lefteris Kallergis |
+| Beverage — garden pairing | sdgwRcL13q4 | Konstantin Evdokimov |
+| Space — dining room | OGtDgKzMwJU | Janay Peters |
+| Space — table for two | zUQeFiobRYs | Nikita Tikhomirov |
+| Space — private dining table | BCkLxilDvJU | Nils Stahl |
+| Gallery — table detail | DtfzqdgC7AQ | Alexandr Popadin |
+| Gallery — flowers & candles | PuvD62QVxrc | Mike Marrah |
+| Gallery — plated fish | ai3vWZtGFgw | Sung Jin Cho |
+| Journal — plating | MaWMfm-HCqQ | Urban Gyllström |
+| Journal — pour | ZbtfkoJyNmA | Monaz Hastam |
+
+| Asset | Source | License |
+|---|---|---|
+| Cormorant Garamond (variable, roman + italic) | [@fontsource-variable/cormorant-garamond](https://fontsource.org/fonts/cormorant-garamond) 5.3.0 | SIL Open Font License 1.1 |
+| Manrope (variable) | [@fontsource-variable/manrope](https://fontsource.org/fonts/manrope) 5.3.0 | SIL Open Font License 1.1 |
+| IBM Plex Mono (400, 500) | [@fontsource/ibm-plex-mono](https://fontsource.org/fonts/ibm-plex-mono) 5.3.0 | SIL Open Font License 1.1 |
+| Wordmark, lozenge ornament, line icons, favicon, OG image | Original work (the OG image is a screenshot of the page's own hero) | Original work |
+
+**SAVORÉ notes:**
+- **Content:** dish names, descriptions, prices, pairings, journal articles and FAQ answers are original copy for a fictional restaurant. Dish copy was adjusted to describe what each licensed photo actually shows.
+- **No real claims:** no real restaurant, chef, award, Michelin reference, address or supplier is named.
+- **Interior 3** (private dining table) has a tiny, unrecognisable blurred figure in a far window.
+
+## pulseform
+
+All 32 photos are from **Unsplash**. Each photo page was opened and showed "Free to use under the Unsplash License" on **2026-12-06**. None are Unsplash+ images. Every image was also viewed, to reject prominent brand logos and signage, before/after framing, sexualised framing and physique posing.
+
+Two photos by Centre for Ageing Better are dual-licensed (public domain and Unsplash License).
+
+Files are produced by `apps/pulseform/scripts/build-images.sh` from `images.unsplash.com/<image id>`. Page URLs are `unsplash.com/photos/<photo id>`. The photos illustrate a **fictional fitness studio**. The people shown are not PULSEFORM coaches, members or staff, and the coach portraits are labelled on the page as illustrative stock photography.
+
+| Used as (key) | Photo ID | Photographer |
+|---|---|---|
+| Hero desktop (hero), mirrored horizontally on ≥768px | buWcS7G1_28 | Meghan Holmes |
+| Hero mobile (heroMobile) | t9DxAo7VOCg | Redd Francisco |
+| Manifesto (manifesto) | 78E-sY8mVsM | Rodrigo Rodrigues \| WOLF Λ R T |
+| Program — FORM | H6wTktsFxik | Jonathan Borba |
+| Program — DRIVE | 0dUkfS8KOxg | Vitaly Gariev |
+| Program — BASE | 0tQLfwcr5-M | Ambitious Studio* \| Rick Barrett |
+| Program — RIDE | A_ftsTh53lM | Trust "Tru" Katsande |
+| Program — FLOW (also journal) | QNyG1Xa70As | Vitaly Gariev |
+| Program — RESTORE (also journal) | F2vHthxp2dE | Sergio Kian |
+| Coach — Alex Morgan (illustrative) | J1z_duF7WQg | Mina Rad |
+| Coach — Maya Reed (illustrative) | xd6nyLdNHAk | Sukha Yogashala |
+| Coach — Jordan Lee (illustrative; also gallery) | chXrzX3WjEw | Vitaly Gariev |
+| Coach — Sam Taylor (illustrative) | Ld1ji2KkyWY | Gard Pro |
+| Studio — Strength Zone | gzeTjGu3b_k | Jelmer Assink |
+| Studio — Functional Training Floor | gWZkRF0azUI | Ambitious Studio* \| Rick Barrett |
+| Studio — Cycling Studio | F_lns58a_ec | David Marioni |
+| Studio — Movement Studio | 2G2nlUR9VrU | eran design |
+| Studio — Recovery Space | dwka5DDrnY0 | Olga Pukhalskaya |
+| Personal training | 7XhgGF5e1xE | Sergio Kian |
+| Community — group bands | 3RnkZpDqsEI | Geert Pieters |
+| Community — seated bands | kB4FXX1KXhQ | Centre for Ageing Better |
+| Recovery | vpVE1Xk1eR4 | Jaspinder Singh |
+| Gallery — chalk hands | Cc7JMGUNxok | Daniel Romero |
+| Gallery — rope | -lNdKu2OeP4 | Carson Greenhalgh |
+| Gallery — dumbbell rack | MXTLJI4lTT0 | Andrew Valdivia |
+| Gallery — kettlebells | CPSjcuuV8E8 | Heidi Erickson |
+| Gallery — balance class | JDKIVw_eiL4 | Centre for Ageing Better |
+| Gallery — mobility class | pdBgczqe16c | Vitaly Gariev |
+| Journal — strength | Lx_GDv7VA9M | Sven Mieke |
+| Journal — rhythm | 1J6oEUhEWU4 | Jorge Alberto Vega Barrera |
+| Journal — functional | 5ai6kpW4NOw | Jessica Streser |
+| Final CTA (finalCta) | wZlsHihO2g4 | Ambitious Studio* \| Rick Barrett |
+
+| Asset | Source | License |
+|---|---|---|
+| Barlow Condensed (500, 700, 800, latin) | [@fontsource/barlow-condensed](https://fontsource.org/fonts/barlow-condensed) 5.3.0 | SIL Open Font License 1.1 |
+| Manrope (variable) | [@fontsource-variable/manrope](https://fontsource.org/fonts/manrope) 5.3.0 | SIL Open Font License 1.1 |
+| Wordmark, level meter, program patterns, line icons, favicon, OG image | Original work (the OG image is a screenshot of the page's own hero) | Original work |
+
+**PULSEFORM notes:**
+- **Content:** program, class, coach, membership, journal and FAQ copy is original, written for a fictional studio. Studio-area captions were written to describe what each licensed photo actually shows.
+- **No real claims:** no real gym, brand, certification, competition result, testimonial, member statistic, health outcome or medical/rehabilitation service is named or implied.
+- **Small marks, none prominent or legible as a brand:** maker marks on cycling bike frames, unreadable text on bumper plates (manifesto, final CTA), a small emblem on the trainer's polo (personal training), and a small shoe logo in the background of the journal "functional" photo.
+- **Coach — Sam Taylor:** the photo shows an upright exercise bike, not a studio spin bike.
+
+## vestora
+
+All 53 photos are from **Unsplash**. Each photo page was opened and showed "Free to use under the Unsplash License" with a "Download free" button on **2026-12-06**. None are Unsplash+ images. Every image was also viewed, to reject 3D renders, prominent brand logos or legible signage, recognisable landmarks (for example Burj Khalifa, Burj Al Arab, Bosco Verticale, Fira and Casa Lleó Morera) and reproductions of famous artworks.
+
+Files are produced by `apps/vestora/scripts/build-images.sh` from `images.unsplash.com/<image id>`. Page URLs are `unsplash.com/photos/<photo id>`. The photos illustrate a **fictional real-estate brand**: they are not VESTORA listings, and no photo shows a property that is for sale or rent. City photos illustrate the location only.
+
+| Used as (key) | Photo ID | Photographer |
+|---|---|---|
+| Hero desktop (hero) | Id7u0EkTjBE | John Fornander (@johnfo) |
+| Hero mobile (heroMobile) | RFDP7_80v5A | Joel Filipe (@joelfilip) |
+| Solis House, photo 1 (solis1) | _TPTXZd9mOo | Ярослав Алексеенко (@webaliser) |
+| Solis House, photo 2 (solis2) | 12WFO8yWrsw | Caroline Badran (@___atmos) |
+| Solis House, photo 3 (solis3) | VgyN_CWXQVM | Cat Han (@figmentprints) |
+| Meridian Penthouse, photo 1 (meridian1) | ORv8iLhv908 | Dynamic Hong Kong (@dynamic_hk) |
+| Meridian Penthouse, photo 2 (meridian2) | xQWLtlQb7L0 | garrett parker (@garrettpsystems) |
+| Meridian Penthouse, photo 3 (meridian3) | xCAMk7wFZC4 | Franco Debartolo (@francotheshooter) |
+| The Alder Residence, photo 1 (alder1) | POycdKPE8KQ | Oliur (@ultralinx) |
+| The Alder Residence, photo 2 (alder2) | UTWRDWMMaag | Clay Banks (@claybanks) |
+| The Alder Residence, photo 3 (alder3) | wJ7yGwz2-00 | Denys Striyeshyn (@denysstriyeshyn) |
+| Casa Verda, photo 1 (verda1) | BP1Ze0qcp-c | VJ Von Art (@vjvonart) |
+| Casa Verda, photo 2 (verda2) | tr3DOiV8H-k | Babi Kacharava (@babikacharava) |
+| Casa Verda, photo 3 (verda3) | mw0F8ieWKWM | Greyy john (@greyyjohn) |
+| The Rowan Residence, photo 1 (rowan1) | 5WR0q562X8Q | Zuoranyi (@zuoranyi) |
+| The Rowan Residence, photo 2 (rowan2) | pMY1mpaaUAs | Julia (@beazy) |
+| The Rowan Residence, photo 3 (rowan3) | aX1TTOuq83M | Julia (@beazy) |
+| Verdan Heights, photo 1 (verdan1) | uEjkwlDlvm0 | Joylynn Goh (@joylynn_goh) |
+| Verdan Heights, photo 2 (verdan2) | 624RveWw8is | Filipe Nobre (@filipenobre) |
+| Verdan Heights, photo 3 (verdan3) | 77C9Np7HFzg | Dora Abruzzese (@doragrok99) |
+| Kora Courtyard, photo 1 (kora1) | yJlnlQ3Qm7k | Rajith Jayawardana (@rajith_mj) |
+| Kora Courtyard, photo 2 (kora2) | 91-cEibWbvk | Rajith Jayawardana (@rajith_mj) |
+| Kora Courtyard, photo 3 (kora3) | SQzxee2ZzOI | Leonardo Vargas (@leovamexican) |
+| Cove Residences, photo 1 (cove1) — shot in Miami Beach; used for a fictional listing, never captioned as a real place | pH-kG66mzlc | Zoshua Colah (@zoshuacolah) |
+| Cove Residences, photo 2 (cove2) | 9kPH5hA-d7U | MD SHAFAAT HOSSAIN (@sha99hossain) |
+| Cove Residences, photo 3 (cove3) | 97brBT5iXbg | Edwin Petrus (@ep_petrus) |
+| Atelier Apartment, photo 1 (atelier1) | gREquCUXQLI | deborah cortelazzi (@deborah_cortelazzi) |
+| Atelier Apartment, photo 2 (atelier2) | ABohRftG_Os | Julia (@beazy) |
+| Nørre Townhouse, photo 1 (norre1) | pnEtsdgBeBE | Peter Jan Rijpkema (@pjrpkm) |
+| Nørre Townhouse, photo 2 (norre2) | b6Bs19onFtY | Clay Banks (@claybanks) |
+| Tembusu Apartment, photo 1 (tanjong1) | AgK_XAqSbfk | Danilo Rios (@danrop) |
+| Tembusu Apartment, photo 2 (tanjong2) | t_7wkAVkRpY | Vincent Yap (@chonky_films) |
+| Location: Lisbon (locLisbon) | YDP6PMqHYDY | Freguesia de Estrela (@freguesiadeestrela) |
+| Location: Dubai (locDubai) | xVhRYQWwgZ0 | Dawid Tkocz (@dawidtkocz) |
+| Location: Copenhagen (locCopenhagen) | 1YxqfMFVdUI | Gianluigi Marin (@gianluigi_marin) |
+| Location: Barcelona (locBarcelona) | mGDQ41MA08M | Tomasz Zielonka (@tzielonka) |
+| Location: London (locLondon) | DrhYt-kAe9s | Bruno Martins (@brunus) |
+| Location: Singapore (locSingapore) | 8bGpUKWSbx8 | David Kubovsky (@davidkubovsky) |
+| Location: Dhaka (locDhaka) | Hzt9CEe8NN0 | Khalid Bin Siraj (@perksofdcity) |
+| Location: Abu Dhabi (locAbuDhabi) | Pw4qJtaIWVc | Jean Carlo Emer (@jeancarloemer) |
+| Architecture: Light (archLight) | oZhvfoMAD30 | Barney Goodman (@bgoodpic) |
+| Architecture: Materials (archMaterials) | uezooiynnt8 | Paolo Chiabrando (@chiabra) |
+| Architecture: Proportion (archProportion) | R-wQExeiGrc | Rubén García (@rubengargar) |
+| Architecture: Landscape (archLandscape) | d2hYqpR0YS0 | Alef Morais (@alef_visuals) |
+| Journal: Modern Living (journalModernLiving) | CCQi3pV95k0 | Clay Banks (@claybanks) |
+| Journal: Space Planning (journalSpacePlanning) | Yn8D5B8C-eY | Lucas Kepner (@lucaskphoto) |
+| Journal: Residential Design (journalResidentialDesign) | emnfe1YR6io | Alef Morais (@alef_visuals) |
+| Journal: Light (journalLight) | VzMdT1m8yHE | Jace & Afsoon (@jacegrandinetti) |
+| Journal: Landscape (journalLandscape) | Ia4vLxgS1LQ | Zac Gudakov (@zacgudakov) |
+| Journal: The way we live (journalWayWeLive) | KGshpkjF5D0 | Clay Banks (@claybanks) |
+| Final CTA (finalCta) | cUoXTLVFQ9M | Michael Brown (@vettexan) |
+| Sell with VESTORA (seller) — may be virtually staged | tPz3Lhh3z_4 | Brian Zajac (@brianzajac) |
+| Approach (approach) | Mb32AJpqd-g | Zhouxing Lu (@lorem_ipsuman) |
+
+| Asset | Source | License |
+|---|---|---|
+| Instrument Serif (400 regular and italic, latin) | [@fontsource/instrument-serif](https://fontsource.org/fonts/instrument-serif) 5.3.0 | SIL Open Font License 1.1 |
+| Manrope (variable) | [@fontsource-variable/manrope](https://fontsource.org/fonts/manrope) 5.3.0 | SIL Open Font License 1.1 |
+| Plan-mark logo and wordmark, line icons, schematic map, floor plans, blueprint patterns, favicon, OG image | Original work (the OG image is a screenshot of the page's own hero) | Original work |
+
+**VESTORA notes:**
+- **Content:** property, development, location, journal and FAQ copy is original, written for a fictional brand. Captions describe what each licensed photo shows.
+- **No real claims:** no real agency, agent, licence, address, transaction, valuation, testimonial, construction approval or completion date is named or implied. All prices are illustrative and in USD.
+- **Location photos:** Dubai shows the Jumeirah Lakes Towers / Marina area, Abu Dhabi a park lake and distant skyline, and Singapore a small road sign with no readable shop signage. The architecture "proportion" stair was shot at CaixaForum Barcelona, but no building is recognisable.
+- **Rowan, photo 3 (rowan3):** credited to Julia (@beazy), the account that posted it. The description also mentions @elvira.nisman.
+- **Repeat photographers (different photos):** Julia (@beazy) ×3, Clay Banks ×4, Rajith Jayawardana ×2, Alef Morais ×2.
+
+## lumora
+
+All 17 photos are from **Unsplash**. Each photo page was opened on **2026-12-06** and showed "Free to use under the Unsplash License" with a "Download free" button. The exception is community1, which shows a "Dual License" (Public Domain + Unsplash License) and is treated here as Unsplash License. None are Unsplash+ images. Every image was viewed, with zoomed crops where needed, to reject legible brand logos, product UI and readable text.
+
+Files are produced by `apps/lumora/scripts/build-images.sh` from `images.unsplash.com/<cdn id>`. Page URLs are `unsplash.com/photos/<photo id>`. The photos illustrate a **fictional learning platform**. The people shown are not LUMORA instructors or learners, and instructor portraits are paired with fictional names.
+
+| Used as (key) | Photo ID | CDN id | Photographer |
+|---|---|---|---|
+| About / philosophy (philosophy) | 6RTM8EsD1T8 | photo-1514369118554-e20d93546b30 | Kyle Gregory Devaras (@kyledevaras) |
+| About detail (philosophyDetail) | TIaRRl8wEWA | photo-1764044371712-18762769c257 | Jess Bailey (@jessbaileydesigns) |
+| Instructor portrait, Alex Morgan (instructorAlex) | BjnXKceifJA | photo-1770510067230-1059f0776b3a | Vincenzo De Simone (@foffoxx) |
+| Instructor portrait, Maya Reed (instructorMaya) | vvsGsK5-RLo | photo-1553605455-51e389af5d1e | Eugene Chystiakov (@eugenechystiakov) |
+| Instructor portrait, Jordan Lee (instructorJordan) | S3GrMiUhpNU | photo-1573497019418-b400bb3ab074 | Christina @ wocintechchat.com (@wocintechchat) |
+| Instructor portrait, Sam Rivera (instructorSam) | qF9e4EHGCVQ | photo-1758336011136-343678e4fc05 | litoon dev (@litoondev) |
+| Lesson video poster (lessonPoster) | wusOJ-2uY6w | photo-1576595580361-90a855b84b20 | Amélie Mourichon (@amayli) |
+| Community, class (community1) — Dual License | 8NDGA3RepNg | photo-1791298043001-d6488112d8da | Centre for Ageing Better (@ageing_better) |
+| Community, wireframe wall (community2) | QPRd_UC3nE4 | photo-1574556132185-5f4a6ffa80c6 | Álvaro Bernal (@abn) |
+| Journal: never stop learning (journalNeverStop) | zuLrqcc4Hu0 | photo-1758691031958-29541f3207a5 | Vitaly Gariev (@silverkblack) |
+| Journal: projects (journalProjects) | Q0F2oU26XG8 | photo-1775519686043-c177c2f12049 | Eric Stoynov (@ericstoynov) |
+| Journal: creative mindset (journalMindset) | gDULXIY8NOM | photo-1786920293479-d79ed344f7d9 | Anna Khromova (@anna_khromova) |
+| Journal: a new skill (journalNewSkill) | 9j4PH2hXJS8 | photo-1587403062064-b4cf160bde62 | Sofia Lupi (@sofia_lupi) |
+| Journal: technology (journalTechnology) | g5jpH62pwes | photo-1627398242454-45a1465c2479 | Gabriel Heinzer (@6heinz3r) |
+| Journal: practice (journalPractice) | _d2YajYba98 | photo-1628962691167-27b7db9997e0 | Oussama Abouchatir (@paradigmvisuals) |
+| Final CTA (finalCta) | -2vD8lIhdnw | photo-1516534775068-ba3e7458af70 | JESHOOTS.COM (@jeshoots) |
+| Learner stories (stories) | 333oj7zFsdg | photo-1550592704-6c76defa9985 | lilartsy (@lilartsy) |
+
+| Asset | Source | License |
+|---|---|---|
+| Sora (variable, latin) | [@fontsource-variable/sora](https://fontsource.org/fonts/sora) 5.3.0 | SIL Open Font License 1.1 |
+| Inter (variable) | [@fontsource-variable/inter](https://fontsource.org/fonts/inter) 5.3.0 | SIL Open Font License 1.1 |
+| LumenMark logo and wordmark, icon set, category glyphs, 17 course covers, path and project art, lesson visuals, favicon, OG image | Original work (the OG image is a screenshot of the page's own hero) | Original work |
+
+**LUMORA notes:**
+- **Content:** course, lesson, quiz, path, instructor, community, story, journal, plan and FAQ copy is original, written for a fictional brand. The disclosure sentence comes from the brief.
+- **No real claims:** no accreditation, certificate, employer, learner count, rating source, testimonial or contact detail is named or implied. Prices are illustrative and in USD.
+- **community1 (8NDGA3RepNg):** the background noticeboard has generic posters and a QR code, none legible at web sizes.
+- **journalProjects (Q0F2oU26XG8):** the source embeds a custom monitor ICC profile; the build converts it to sRGB.
+- **instructorJordan (S3GrMiUhpNU):** from the widely used #WOCinTech Chat series.
+- **Repeat photographers across the repo (different photos):** Vitaly Gariev and Centre for Ageing Better were used in earlier designs. No photographer repeats within LUMORA.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.
