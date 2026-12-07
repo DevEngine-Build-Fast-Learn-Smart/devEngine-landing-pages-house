@@ -1,0 +1,15 @@
+{
+  "slug": "glosse",
+  "title": "GLOSSÉ",
+  "description": "A fictional premium beauty e-commerce concept with thoughtful product discovery and a camera-free shade guide.",
+  "category": "E-commerce",
+  "tags": ["beauty", "skincare", "cosmetics", "editorial", "e-commerce"],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "status": "preview",
+  "order": 12
+}
