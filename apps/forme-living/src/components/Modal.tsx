@@ -1,0 +1,65 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+
+type ModalProps = {
+  open: boolean
+  onClose: () => void
+  labelledBy: string
+  className?: string
+  children: ReactNode
+}
+
+const EXIT_MS = 280
+const lockScroll = (locked: boolean) => {
+  document.documentElement.style.overflow = locked ? 'hidden' : ''
+}
+
+/** Accessible native <dialog> modal with smooth exit animation and focus restoration. */
+export function Modal({ open, onClose, labelledBy, className = '', children }: ModalProps) {
+  const ref = useRef<HTMLDialogElement>(null)
+  const [mounted, setMounted] = useState(open)
+  if (open && !mounted) setMounted(true)
+
+  useEffect(() => {
+    const dialog = ref.current
+    if (!dialog) return
+    if (open && !dialog.open) {
+      dialog.classList.remove('is-closing')
+      dialog.showModal()
+      lockScroll(true)
+      return
+    }
+    if (!open && dialog.open) {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      if (!reduced) dialog.classList.add('is-closing')
+      const timer = window.setTimeout(
+        () => {
+          dialog.classList.remove('is-closing')
+          dialog.close()
+          lockScroll(false)
+          setMounted(false)
+        },
+        reduced ? 0 : EXIT_MS,
+      )
+      return () => window.clearTimeout(timer)
+    }
+  }, [open])
+
+  useEffect(() => () => lockScroll(false), [])
+
+  return (
+    <dialog
+      ref={ref}
+      aria-labelledby={labelledBy}
+      className={`dialog ${className}`}
+      onCancel={(event) => {
+        event.preventDefault()
+        onClose()
+      }}
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onClose()
+      }}
+    >
+      {mounted && children}
+    </dialog>
+  )
+}

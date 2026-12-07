@@ -832,6 +832,25 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Collection order note:** #011 VOLTÉ, #012 GLOSSÉ, #013 FORME LIVING.
 - **GitHub Pages path:** `/<repo>/glosse/` (`dist-site/glosse/`).
 
+### 013 — FORME LIVING (built 2026-12-07)
+
+- **Design ID:** 013. **Project:** FORME LIVING. **Folder:** `apps/forme-living/` (`@devengine/forme-living`). **Category:** E-commerce / Architectural Furniture, Lighting, Storage & Interior Decor. Research is in `docs/research/forme-living.md`.
+- **Brand identity:** Tagline “Make Space for Better Living.” Warm minimalist architectural palette uniting Warm Limestone (`#F5F1EA`), Soft Ivory (`#FAF8F5`), Natural Sand (`#DDD6CB`), Surface (`#FDFCF9`), Charcoal Ink (`#1F2421`), Deep Forest (`#324B3F`), and Muted Clay/Terracotta (`#8E4C2E`).
+- **Typography:** Cormorant Garamond Variable for editorial display titles, DM Sans Variable for UI, and IBM Plex Mono for centimetre measurements and structured tabular specs.
+- **Catalogue (`src/data/catalog.ts`, `src/data/content.ts`):**
+  - 31 fictional sample pieces across 6 categories (`sofas-seating` 6, `tables` 5, `bedroom` 5, `lighting` 5, `storage` 5, `decor` 5), BDT (`৳`) sample pricing, finish swatches (`hex` + frame `accentHex`), configuration overrides, and strictly separated assembled vs. packaged carton sizes.
+  - 5 rooms (`living-room`, `dining-room`, `bedroom`, `home-office`, `reading-corner`), 6 collections, 6 interior styles, 8 tactile materials, 5 room sets, 6 lookbook studies, 6 design journal essays, and 9 FAQ items.
+- **Visual & spatial tooling:**
+  - `FurnitureArt.tsx`: 25 original studio SVG silhouettes dynamically morphing fills/strokes per active finish swatch (`transition: fill 0.36s`), subtle lamp glow aura (`lamp-aura`), supporting Elevation and Close-Up gallery views.
+  - **Architectural motion system (`styles/index.css`, `hooks/useReveal.ts`):** Above-the-fold hero staggered reveal + LCP-safe gentle frame settle (`hero-frame-settle`), progressive CSS `animation-timeline: scroll()` datum progress rail and `view()` interior parallax/window-open frames, below-the-fold IntersectionObserver staggered grid reveals (`[data-stagger]`), right-sliding `BagDrawer` (`dialog-drawer`), sliding nav underlines (`nav-underline`), tactile swatch/button lift (`swatch-chip`, `btn-lift`), accordion content fade, blueprint line-draw reveal, and active 2D planner selection pulse (`planner-selected-box`) — all safely disabled under `prefers-reduced-motion`.
+  - `DimensionDiagram.tsx`: orthographic SVG schematic separating assembled furniture sizes from packaged delivery cartons.
+  - `RoomFitChecker.tsx`: interactive PDP floor-fit checker with room width/depth inputs, walkway margin selector, 90° rotation and scale blueprint.
+  - `Planner.tsx` (`/room-planner`): interactive 2D pointer-drag room planner with templates, 10 cm nudge buttons, 90° rotation, live boundary/collision evaluation (`evaluatePlannerLayout`), localStorage persistence, and add-room-to-bag.
+- **Routes (`src/lib/router.ts`, hash-based):** `#/`, `#/shop`, `#/category/:slug`, `#/rooms`, `#/rooms/:slug`, `#/collections`, `#/collections/:slug`, `#/styles/:slug`, `#/materials`, `#/materials/:slug`, `#/product/:slug`, `#/lookbook`, `#/journal`, `#/journal/:slug`, `#/room-planner`, `#/compare`, `#/wishlist`, `#/search`, `#/cart`, `#/checkout`, `#/order-confirmation`, `#/about`.
+- **Persistent State (`lib/shop.tsx`):** `forme-living:*` localStorage persistence with inline finish/config editing in Bag Drawer & Cart, promo codes (`FORME10`, `HOME5`), `dhaka`/`outside` Bangladesh demo delivery tiers, up-to-3 product compare (`Show differences only`), and simulated Bangladesh checkout (`FRM-DEMO-...`).
+- **Known limitations:** Frontend demonstration only; sample pricing, stock, ratings, weights, and delivery tiers are illustrative content.
+- **GitHub Pages path:** `/<repo>/forme-living/` (`dist-site/forme-living/`).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

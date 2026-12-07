@@ -1,0 +1,22 @@
+{
+  "slug": "forme-living",
+  "title": "FORME LIVING",
+  "description": "A fictional contemporary furniture, lighting, and interior-lifestyle e-commerce concept — architectural room discovery, 30 sample pieces with orthographic dimension diagrams, an interactive Room Fit Checker, a 2D Room Planner, material discovery, comparison, lookbook, and simulated checkout.",
+  "category": "E-commerce / Furniture & Interiors",
+  "tags": [
+    "furniture",
+    "interiors",
+    "architecture",
+    "room planner",
+    "room fit",
+    "e-commerce"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "status": "preview",
+  "order": 13
+}

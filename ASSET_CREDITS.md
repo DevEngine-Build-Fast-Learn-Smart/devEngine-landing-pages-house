@@ -462,6 +462,21 @@ GLOSSÉ is a fictional beauty-store experience. All 9 editorial still lifes are 
 - The camera-free Shade Studio uses written shade code, depth and undertone information. It is not a professional match or clinical advice.
 - The hero and product images were created with blank, generic packaging; they do not imply an association with a real cosmetics brand and are not literal depictions of the fictional catalogue items.
 
+## forme-living
+
+FORME LIVING is a fictional architectural furniture and home-decor storefront concept. All 6 architectural interior scenes are original, unbranded DevEngine concept assets stored as masters in `apps/forme-living/scripts/masters/` and encoded into responsive AVIF + WebP renditions (`apps/forme-living/public/images/interiors/`) via `apps/forme-living/scripts/build-images.sh`. Every furniture elevation illustration (`FurnitureArt.tsx`), orthographic schematic (`DimensionDiagram.tsx`), icon, wordmark and favicon is original SVG/TypeScript/CSS work.
+
+| Asset | Source | License |
+|---|---|---|
+| 6 Architectural interior scenes (`hero-living.jpg`, `dining.jpg`, `bedroom.jpg`, `lighting.jpg`, `materials-study.jpg`, `office.jpg`) + `og-image.jpg` | Original unbranded DevEngine concept scenes generated for FORME LIVING and encoded to AVIF/WebP | Original work |
+| Cormorant Garamond Variable, DM Sans Variable, IBM Plex Mono | [Fontsource](https://fontsource.org/) packages 5.3.0 | SIL Open Font License 1.1 |
+| 25 SVG furniture studio elevations (`FurnitureArt.tsx`), dimension schematics (`DimensionDiagram.tsx`), 2D room planner blueprint, icons and favicon | Original SVG/TypeScript/CSS work | Original work |
+
+**FORME LIVING notes:**
+- All furniture names, material finish combinations, room sets, BDT (`৳`) sample prices, weights, assembly guidance, delivery windows, and ratings are illustrative demonstration data.
+- Both the PDP Room Fit Checker and `/room-planner` check floor bounding boxes only and explicitly instruct users to check doors, stairwells and lifts against the separately listed packaged carton dimensions.
+- The checkout is a frontend simulation only (`FRM-DEMO-...`); no real payment card or shipping service is invoked.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.
