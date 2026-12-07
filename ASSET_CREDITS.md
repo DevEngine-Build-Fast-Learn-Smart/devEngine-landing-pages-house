@@ -424,6 +424,44 @@ Files are produced by `apps/lumora/scripts/build-images.sh` from `images.unsplas
 - **instructorJordan (S3GrMiUhpNU):** from the widely used #WOCinTech Chat series.
 - **Repeat photographers across the repo (different photos):** Vitaly Gariev and Centre for Ageing Better were used in earlier designs. No photographer repeats within LUMORA.
 
+## volte
+
+VOLTÉ uses **four** Pexels Free License editorial photographs as lifestyle atmosphere in the "Shop by lifestyle" tiles. They are never presented as VOLTÉ products, and the page says so beneath the tiles. Each photo's Free designation was checked on 2026-12-06. Every product image in the catalogue, cards, product pages, comparison, bag and dialogs is an **original SVG illustration** (`apps/volte/src/components/DeviceArt.tsx`), not photography.
+
+Files are produced by `apps/volte/scripts/build-images.sh` (AVIF + WebP).
+
+| Used as (key) | Source | License |
+|---|---|---|
+| Home hero (`devices`, `images/hero/devices-*`) | Original image generated with the built-in image-generation tool for this DevEngine concept. Master: `apps/volte/scripts/masters/volte-hero.png` (not served) | Original DevEngine concept asset |
+| Lifestyle: Work smarter (`studio`) | Jakub Zerdzicki, [Pexels photo 36781594](https://www.pexels.com/photo/modern-workspace-with-laptop-and-headphones-36781594/) | Pexels Free License |
+| Lifestyle: Create more (`desk`) | Aykut Aktaş, [Pexels photo 10946066](https://www.pexels.com/photo/black-headphones-on-laptop-10946066/) | Pexels Free License |
+| Lifestyle: Play harder (`play`) | Matheus Bertelli, [Pexels photo 32755789](https://www.pexels.com/photo/orange-gaming-controller-on-desk-with-keyboard-32755789/) | Pexels Free License |
+| Lifestyle: Live connected (`watch`) | indra projects, [Pexels photo 18662969](https://www.pexels.com/photo/time-on-smartwatch-18662969/) | Pexels Free License |
+| Space Grotesk (variable) / Inter (variable) | `@fontsource-variable/space-grotesk` 5.3.0, `@fontsource-variable/inter` 5.3.0 | SIL Open Font License 1.1 |
+| Product illustrations (22 device forms with finish colours), line icons, wordmark, favicon, OG image | Original SVG, TypeScript and CSS created for VOLTÉ (the OG image is a screenshot of the page's own hero) | Original work |
+
+**VOLTÉ notes:**
+- **Hero:** the generated image shows fictional, unbranded device forms. Its phone and laptop follow common current industry shapes (a multi-lens camera block, a thin-bezel notebook) but carry no logos or brand marks. It must not be described as photography of a real product or brand.
+- **Product names:** all names are fictional. Two earlier names that matched real products ("AIRBOOK" and "NEST MINI") were renamed to FOLIO and DOME MINI on 2026-12-06.
+- **Removed:** three earlier editorial photos (Pexels 20024582, 18295021 and 35147278) and a planned set of stock "product" photos are not used and not shipped.
+- Do not bundle stock photographs unmodified in a paid design download without reviewing the Pexels licence and project policy (see the caveat below).
+
+## glosse
+
+GLOSSÉ is a fictional beauty-store experience. All 9 editorial still lifes are original, unbranded DevEngine concept assets stored as masters in `apps/glosse/scripts/masters/` and encoded into responsive AVIF + WebP renditions (`apps/glosse/public/images/{editorial,products}/`) via `apps/glosse/scripts/build-images.sh`. Every product vessel (`ProductArt.tsx`), icon, wordmark and favicon is original SVG/TypeScript/CSS work.
+
+| Asset | Source | License |
+|---|---|---|
+| Hero & 5 category still lifes (`hero.png`, `skincare.png`, `makeup.png`, `fragrance.png`, `body-hair.png`, `tools-accessories.png`) | Original unbranded DevEngine concept assets encoded to AVIF/WebP | Original work |
+| Cloud Veil jar, Texture macro study & Journal vanity flat lay (`cloud-veil-story.jpg`, `texture-study.jpg`, `journal-vanity.jpg`) | Original unbranded DevEngine concept assets generated with the image-generation tool and encoded to AVIF/WebP | Original work |
+| Cormorant Garamond Variable (roman + italic) / DM Sans Variable | [Fontsource](https://fontsource.org/) packages 5.3.0 | SIL Open Font License 1.1 |
+| 29 SVG product packaging vessels (`ProductArt.tsx`), wordmark, icons and favicon | Original SVG/TypeScript/CSS work | Original work |
+
+**GLOSSÉ notes:**
+- All products, formulas, shade names, prices, ratings, availability and editorial statements are illustrative content for a fictional demo.
+- The camera-free Shade Studio uses written shade code, depth and undertone information. It is not a professional match or clinical advice.
+- The hero and product images were created with blank, generic packaging; they do not imply an association with a real cosmetics brand and are not literal depictions of the fictional catalogue items.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.

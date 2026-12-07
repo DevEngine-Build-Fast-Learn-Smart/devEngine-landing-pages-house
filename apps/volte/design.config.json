@@ -1,0 +1,10 @@
+{
+  "slug": "volte",
+  "title": "VOLTÉ",
+  "description": "A fictional premium consumer-electronics store concept — 24 original products across six categories, each drawn as an original SVG illustration that changes with the selected finish. Includes catalogue search, filters and sorting, a two-step product finder, product pages with a view gallery and specifications, three-way comparison with a differences-only view, saved items, a bag with demo codes and a validated demonstration checkout. All products, prices and availability are illustrative.",
+  "category": "E-commerce / Consumer Electronics",
+  "tags": ["e-commerce", "electronics", "catalogue", "comparison", "product finder", "demo checkout"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 11,
+  "status": "preview"
+}

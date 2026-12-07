@@ -781,6 +781,57 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
   - **`.btn` labels must be allowed to wrap below ~22.5 rem**, or long CTA labels overflow at 320 px.
   - **Strip custom ICC profiles before encoding.** A source with a custom monitor profile can render posterised; convert to sRGB first.
 
+### 011 — VOLTÉ (built 2026-12-06, polished 2026-12-06)
+
+- **Design ID:** 011. **Project:** VOLTÉ. **Folder:** `apps/volte/` (`@devengine/volte`). **Category:** E-commerce / Consumer Electronics. Research and provenance are in `docs/research/volte.md`.
+- **History:** first built in a separate (Codex) session, then rebuilt in a polish pass at the owner's request. The polish replaced a single-line 32 KB `App.tsx` and 46 KB of single-line CSS with a modular, readable structure. The owner confirmed this session should finish VOLTÉ while the other session was paused.
+- **Concept:** an "editorial electronics atelier": obsidian hero and campaign, bright paper catalogue, one cobalt (`#2864FF`; text-safe `#1D4EE0`) and one lime (`#C8FF39`, on dark only), soft per-category tone stages. Space Grotesk Variable (display) + Inter Variable.
+- **Product imagery:** every product is an original SVG in `components/DeviceArt.tsx` (22 forms, repainted per finish, three gallery views). Stock "product photos" were rejected because they would show real, possibly branded devices as fictional VOLTÉ products.
+- **Photos:** the hero is an original generated image of unbranded devices (master in `scripts/masters/`, shipped as AVIF/WebP, 1.7 MB → 28 KB). Four Pexels editorial photos appear only in the lifestyle tiles, labelled as not showing VOLTÉ products.
+- **Catalogue:** 24 fictional products, four per category, BDT prices. "AIRBOOK" and "NEST MINI" matched real products and were renamed FOLIO and DOME MINI.
+- **Architecture:**
+  - `lib/router.ts`: hash routes (home, shop, category, search, product, compare, wishlist, cart, checkout, order-confirmation). In-page anchors don't reset the view; unknown slugs show a not-found state.
+  - `lib/shop.tsx`: `ShopProvider` with bag (keyed by product + finish), saved, comparison (max 3), demo code, single open dialog, toasts. localStorage keys `volte:cart` / `volte:wishlist` / `volte:compare`, validated against the catalogue on load.
+  - Views: `Home`, `Shop`, `Product`, `Lists` (compare, saved), `Bag` (bag, checkout, confirmation). Dialogs reuse the LUMORA native-`<dialog>` Modal and `useLatest`.
+- **Interactions:** two-step finder (category + budget), compare preview that loads ARC ONE vs ARC MINI, differences-only comparison, demo codes `VOLTE10` / `WELCOME5`, flat illustrative delivery BDT 590, and a validated checkout with a focused error summary. Placing the demo order clears the bag and shows a local reference.
+- **Fixes made in the polish:**
+  - Under reduced motion every section was invisible (`useReveal` returned early but the CSS still hid sections). Now content is visible by default and only below-the-fold elements are armed.
+  - The footer used a shortened licence text; it now uses the standard `LicenceNotice` (wording identical).
+  - Header icons and badges overlapped on desktop and mobile; overlays had no Escape or focus handling; detail-page thumbnails were non-functional; headings collided with paragraphs; `.image-cache/` was not git-ignored; the image script listed six uncredited sources; dead template files were removed.
+- **QA (2026-12-06, local Pages build):**
+  - Lighthouse mobile 100/100/100/100 (LCP 1.1 s, TBT 0 ms, CLS 0) and desktop 100/100/100/100 (LCP 0.3 s).
+  - Interactions plus axe: 54/54, with 0 axe violations on home (1440, 390), shop, product, compare, bag, checkout errors, confirmation, quick view, search and the mobile menu.
+  - Viewports: 20 checked (320–2560 plus two landscapes), no overflow or clipping.
+- **Reusable lessons:**
+  - **Reveal animations must default to visible.** Hide only elements the script has armed, never via a global `html.js` selector, or reduced-motion users get a blank page.
+  - **`type="search"` swallows the first Escape** (it clears the field) inside a `<dialog>`. Use `type="text"` with `inputMode="search"` for dialog search fields.
+  - **A wide grid card spanning two columns needs n+1 columns** for n cards in one row; use weighted columns (`1.7fr 1fr 1fr 1fr`) instead.
+  - **React Compiler lint** flags `Math.random()` and `location.hash = …` inside components, even in event handlers. Move them into module-level helpers.
+  - **Check for other agents** (e.g. a Codex session) editing the same app before rewriting files; compare modification times and ask the owner who owns the work.
+
+### 012 — GLOSSÉ (built 2026-12-06, completed & polished 2026-12-07)
+
+- **Design ID:** 012. **Project:** GLOSSÉ. **Folder:** `apps/glosse/` (`@devengine/glosse`). **Category:** E-commerce / Premium Beauty, Skincare, Cosmetics & Personal Care. Research is in `docs/research/glosse.md`.
+- **Brand identity:** Tagline “Your Ritual. Your Radiance.” Fictional luxury beauty destination balancing warm Porcelain (`#FAF8F5`), Warm White (`#FFFDFC`), Soft Cream (`#F1EBE4`), and Espresso (`#302422`) surfaces with controlled Rosewood (`#A65D68`, AA text `#8C4752`) and Dusty Rose (`#D8B6B4`) accents rather than an all-pink template.
+- **Typography:** Cormorant Garamond Variable (roman + italic) for editorial serif headlines; DM Sans Variable for UI and tabular BDT (`৳`) sample prices.
+- **Catalogue (`src/data/catalog.ts`, `src/data/content.ts`):**
+  - 29 fictional sample products across 5 categories (`skincare` 8, `makeup` 5, `fragrance` 6, `body-hair` 5, `tools-accessories` 5), including all 25 named products (`CLOUD VEIL`, `SKIN VEIL`, `SOFT SCULPT`, `GLOSS VEIL`, etc. — with legacy slug aliases preserved).
+  - 20 `SKIN VEIL` foundation shades and 12 `SOFT SCULPT` concealer shades grouped by depth (`fair`–`deep`) and undertone (`cool`, `neutral`, `warm`), plus blush, lip, mascara, stone and pouch colourways.
+  - 6 curated collections, 4 bundle builder sets, 6 scent profiles, 6 journal articles, educational ingredient glossary, 6-step beauty finder questions, and 8 site FAQ items.
+- **Visual & packaging system:**
+  - `ProductArt.tsx` renders 16 distinct SVG vessel kinds that dynamically update colour/fill when selecting shade swatches.
+  - 9 unbranded editorial still-life masters (`scripts/masters/`) encoded via `scripts/build-images.sh` into 1.9 MB total of responsive AVIF + WebP assets (`public/images/{editorial,products}/`).
+- **Routes (`src/lib/router.ts`, hash-based):** `#/`, `#/shop`, `#/category/:slug`, `#/product/:slug`, `#/collections`, `#/collections/:slug`, `#/beauty-finder`, `#/shade-finder`, `#/routine-builder`, `#/ingredients`, `#/journal`, `#/journal/:slug`, `#/rituals`, `#/search`, `#/wishlist`, `#/cart`, `#/checkout`, `#/order-confirmation`, `#/about`.
+- **Major features:**
+  - Mega-menus (hover + click, Escape & outside-click) + mobile navigation drawer.
+  - 18+ homepage editorial sections including Makeup Discovery studio, CLOUD VEIL story, Texture storytelling tabs, Shade preview matrix, Bundle builder, Journal, Studio notes, Newsletter and FAQ.
+  - `/shop` & `/category/:slug` with beauty-specific filters, 6 sorts, removable applied filter chips, mobile filter drawer, and recently viewed strip.
+  - Product detail gallery with thumbnails, prev/next, touch swipe, lightbox with zoom, category-adaptive formula ledger, and sticky scroll purchase bar.
+  - Persistent `glosse:*` state (`ShopProvider`): inline shade/size editing in Cart Drawer and Full Cart page, demo promo codes (`GLOSSE10`, `RITUAL5`), demonstration shipping estimates (`dhaka` / `outside`), wishlist preserving variants, validated Bangladesh checkout (`GLS-DEMO-...` local order reference).
+- **Known limitations:** Frontend demonstration only (no real accounts, inventory, payments, clinical testing, or verified formulas); sample prices in BDT (`৳`).
+- **Collection order note:** #011 VOLTÉ, #012 GLOSSÉ, #013 FORME LIVING.
+- **GitHub Pages path:** `/<repo>/glosse/` (`dist-site/glosse/`).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

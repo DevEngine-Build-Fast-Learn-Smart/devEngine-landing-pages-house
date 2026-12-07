@@ -22,6 +22,8 @@ Published with GitHub Pages from [DevEngine-Build-Fast-Learn-Smart/devEngine-lan
 | 008 | **PULSEFORM** | Fitness / Wellness | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/pulseform/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/pulseform/) |
 | 009 | **VESTORA** | Real Estate / Property Development | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/vestora/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/vestora/) |
 | 010 | **LUMORA** | EdTech / Online Learning | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/lumora/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/lumora/) |
+| 011 | **VOLTÉ** | E-commerce / Consumer Electronics | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/volte/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/volte/) |
+| 012 | **GLOSSÉ** | E-commerce / Premium Beauty | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/glosse/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/glosse/) |
 
 - **Catalog of all designs:** [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/)
 - **Purchase a design:** [devenginehq.com/landing-page-designs](https://www.devenginehq.com/landing-page-designs)
@@ -85,7 +87,7 @@ Locally, `pnpm preview:pages` uses the fallback path `/dev-engine-landing-pages/
 ## Repository layout
 
 ```text
-apps/                     deployable landing pages (10 designs)
+apps/                     deployable landing pages (11 designs)
 packages/eslint-config    shared ESLint flat config
 packages/typescript-config shared tsconfig presets
 templates/landing-page-starter  copyable starter (never deployed)
