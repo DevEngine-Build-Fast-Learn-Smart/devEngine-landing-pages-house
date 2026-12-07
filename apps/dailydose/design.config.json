@@ -1,0 +1,21 @@
+{
+  "slug": "dailydose",
+  "title": "DAILYDOSE",
+  "description": "Modern neighbourhood grocery, fresh produce, pantry and everyday essentials storefront with unit pricing, substitution controls, weekly baskets and shoppable recipes.",
+  "category": "E-commerce",
+  "tags": [
+    "grocery",
+    "fresh-produce",
+    "pantry",
+    "e-commerce",
+    "recipes"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "status": "preview",
+  "order": 14
+}

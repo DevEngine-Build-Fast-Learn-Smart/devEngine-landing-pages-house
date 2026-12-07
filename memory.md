@@ -851,6 +851,21 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Known limitations:** Frontend demonstration only; sample pricing, stock, ratings, weights, and delivery tiers are illustrative content.
 - **GitHub Pages path:** `/<repo>/forme-living/` (`dist-site/forme-living/`).
 
+### 014 — DAILYDOSE (built 2026-12-07)
+
+- **Design ID:** 014. **Project:** DAILYDOSE. **Folder:** `apps/dailydose/` (`@devengine/dailydose`). **Category:** E-commerce / Fresh Produce, Pantry & Everyday Grocery Essentials. Research is in `docs/research/dailydose.md`.
+- **Brand identity:** Tagline “Good Things, Every Day.” Clean bright retail grounds (`#FFFFFF`, Warm Cream `#FAF8F0`, Soft Surface `#F3F5EF`, Soft Mint `#E6F1E2`) anchored by Botanical Green (`#174D38`), Deep Forest (`#103C2D`), Fresh Leaf (`#6DAB4C`), Bright Lime (`#C8E76A`), Citrus (`#F5D66B`), and Tomato Coral (`#E67C62` / AA ink `#B9482E`).
+- **Typography:** Fraunces Variable for editorial display titles, Plus Jakarta Sans Variable & DM Sans Variable (`tabular-nums`) for clean UI hierarchy and numeric price alignment.
+- **Catalogue (`src/data/catalog.ts`, `src/data/content.ts`):**
+  - 51 distinct grocery and household products across 8 categories (`fruits` 6, `vegetables` 7, `dairy-eggs` 6, `bakery` 6, `meat-seafood` 6, `pantry-grains` 7, `snacks-beverages` 7, `household` 6), including normalized unit rates (`/ kg`, `/ L`, `/ 100 g`, `/ pc`) across pack/weight variants and inline card switching.
+  - 8 curated collections, 8 shoppable recipes with serving scaling (`1–12` serves) and honest unlinked pantry notes, 6 customizable weekly grocery baskets (`/weekly-shop`), persistent shopping list with starter templates (`/shopping-list`), 4 editorial food stories, and 9 FAQ items.
+- **Grocery-specific state & workflows (`lib/shop.tsx`, `lib/areas.ts`):**
+  - Manual Bangladesh Dhaka delivery zone selector (`Dhanmondi`, `Banani`, `Gulshan`, `Mohammadpur`, `Mirpur`, `Uttara` + unsupported zone check) and future-relative delivery time windows (`Morning`, `Afternoon`, `Evening`, `Late Evening`).
+  - Morphing card `Add` → inline `− N +` stepper synced with `dailydose:bag`; Save for Later, Wishlist, global order-level substitution default + per-item overrides + catalog substitute swap preview, promo codes (`DAILY10`, `FRESH5`), and non-transactional Bangladesh demo checkout (`bKash`, `Nagad`, `Card`, `Cash on Delivery` visual choices → `DD-DEMO-...` local confirmation).
+- **Routes (`src/lib/router.ts`, hash-based):** `#/`, `#/shop`, `#/category/:slug`, `#/product/:slug`, `#/collections/:slug`, `#/recipes`, `#/recipes/:slug`, `#/weekly-shop`, `#/shopping-list`, `#/wishlist`, `#/search`, `#/cart`, `#/checkout`, `#/order-confirmation`, `#/about`.
+- **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`.
+- **GitHub Pages path:** `/<repo>/dailydose/` (`dist-site/dailydose/`).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

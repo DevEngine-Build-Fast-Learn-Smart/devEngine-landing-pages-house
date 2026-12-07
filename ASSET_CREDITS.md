@@ -477,6 +477,70 @@ FORME LIVING is a fictional architectural furniture and home-decor storefront co
 - Both the PDP Room Fit Checker and `/room-planner` check floor bounding boxes only and explicitly instruct users to check doors, stairwells and lifts against the separately listed packaged carton dimensions.
 - The checkout is a frontend simulation only (`FRM-DEMO-...`); no real payment card or shipping service is invoked.
 
+## dailydose
+
+DAILYDOSE is a fictional modern neighbourhood grocery and everyday essentials storefront concept. All 6 editorial food & kitchen imagery masters (`hero-market.jpg`, `produce-spread.jpg`, plus 4 focused editorial crops `bakery-breakfast.jpg`, `pantry-bottles.jpg`, `fruit-harvest.jpg`, `greens-market.jpg`) are original, unbranded DevEngine concept assets stored in `apps/dailydose/scripts/masters/` and encoded into responsive AVIF + WebP sets (`apps/dailydose/public/images/editorial/`) via `apps/dailydose/scripts/build-images.sh`. All 51 individual grocery product cards, category thumbnails, PDPs, quick-view dialogs and basket drawers use real open-licensed photographs retrieved via Wikimedia Commons & Openverse on **2026-12-07** (every image was visually inspected via contact sheets to reject brand logos, watermarks and off-subject frames) and encoded locally to responsive AVIF + WebP (`apps/dailydose/public/images/products/`). Leaf mark, icons, wordmark and favicon are original SVG/TypeScript/CSS work.
+
+| Asset / Used as | Creator / Source | Link | License |
+|---|---|---|---|
+| Hero market basket & overhead produce spread + focused crops (`hero-market.jpg`, `produce-spread.jpg`, `bakery-breakfast.jpg`, `pantry-bottles.jpg`, `fruit-harvest.jpg`, `greens-market.jpg`) + `og-image.jpg` | Original unbranded DevEngine concept imagery | Local concept masters | Original work |
+| Plus Jakarta Sans Variable, Fraunces Variable, DM Sans Variable | [Fontsource](https://fontsource.org/) packages 5.3.0 | fontsource.org | SIL Open Font License 1.1 |
+| `products/fresh-bananas` | Unknown | [source](https://www.rawpixel.com/image/6041225/photo-image-public-domain-plant-fruit) | CC0 1.0 |
+| `products/red-apples` | & WDnet Studio Creation | [source](https://www.flickr.com/photos/194923002@N08/54015357813) | CC0 1.0 |
+| `products/green-apples` | Wikimedia Contributor | [source](https://commons.wikimedia.org/wiki/File:Granny_Smith_Apples.jpg) | CC BY-SA 3.0 |
+| `products/fresh-oranges` | kinkate | [source](https://stocksnap.io/photo/orange-fruit-B2XKJ5LYXZ) | CC0 1.0 |
+| `products/seasonal-mango` | Bhaskaranaidu | [source](https://commons.wikimedia.org/wiki/File:Mango_fruits.JPG) | CC BY-SA 3.0 |
+| `products/fresh-lemons` | Matt Bango | [source](https://stocksnap.io/photo/fruit-tree-WRLXCFSSOL) | CC0 1.0 |
+| `products/fresh-tomatoes` | The World is a Stage | [source](https://stocksnap.io/photo/tomato-fresh-9ISAFDQGUT) | CC0 1.0 |
+| `products/everyday-potatoes` | ZooFari | [source](https://commons.wikimedia.org/wiki/File:Russet_potato_cultivar_with_sprouts.jpg) | Public domain |
+| `products/red-onions` | Colin | [source](https://commons.wikimedia.org/wiki/File:Red_Onion_on_White.JPG) | CC BY-SA 3.0 |
+| `products/fresh-cucumber` | Unknown | [source](https://www.rawpixel.com/image/3304073/free-photo-image-animal-cc0-creative-commons) | CC0 1.0 |
+| `products/leafy-spinach` | Rasbak | [source](https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Breedblad_scherpzaad.jpg) | CC BY-SA 3.0 |
+| `products/fresh-carrots` | FOCA Stock | [source](https://stocksnap.io/photo/carrots-vegetable-KCSC4LAXLZ) | CC0 1.0 |
+| `products/green-chili` | HeraldDesa at English Wikipedia | [source](https://commons.wikimedia.org/wiki/File:Chili_green.jpg) | CC BY-SA 3.0 |
+| `products/pasteurized-milk` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Glass_of_milk_on_table.jpg) | CC BY-SA 4.0 |
+| `products/plain-yogurt` | No machine-readable author provided. Rainer Zenz assumed (based on copyright cla | [source](https://commons.wikimedia.org/wiki/File:Joghurt.jpg) | CC BY-SA 3.0 |
+| `products/salted-butter` | David Masters | [source](https://commons.wikimedia.org/wiki/File:Butter_curls.jpg) | CC BY 2.0 |
+| `products/processed-cheese` | J.P.Lon | [source](https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg) | CC BY-SA 3.0 |
+| `products/farm-eggs` | Unknown | [source](https://www.rawpixel.com/image/3286595/free-photo-image-egg-cooking) | CC0 1.0 |
+| `products/greek-style-yogurt` | Kliek | [source](https://commons.wikimedia.org/wiki/File:Hangop_bord.jpg) | CC BY-SA 3.0 |
+| `products/daily-loaf` | Evan Swigart from Chicago, USA | [source](https://commons.wikimedia.org/wiki/File:Homemade_White_Bread_with_Strawberry_Jam.jpg) | CC BY 2.0 |
+| `products/whole-grain-bread` | Unknown | [source](https://www.rawpixel.com/image/5922334/photo-image-public-domain-wood-food) | CC0 1.0 |
+| `products/butter-croissant` | Herry Wibisono (herryway) | [source](https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg) | CC0 |
+| `products/milk-buns` | Reptonix free Creative Commons licensed photos | [source](https://commons.wikimedia.org/wiki/File:Replica_bread_roll,_Walker_Art_Gallery.jpg) | CC BY 3.0 |
+| `products/breakfast-rolls` | Kobako | [source](https://commons.wikimedia.org/wiki/File:Kaisersemmel-.jpg) | CC BY-SA 2.5 |
+| `products/classic-toast` | Rainer Z ... | [source](https://commons.wikimedia.org/wiki/File:Toast-2.jpg) | CC BY-SA 3.0 |
+| `products/chicken-breast` | Dnor | [source](https://commons.wikimedia.org/wiki/File:Kycklingfil%C3%A9.jpg) | Public domain |
+| `products/whole-chicken` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Ayam_kampung_free_range_chicken_meat_Indonesia.JPG) | CC BY 3.0 |
+| `products/beef-cuts` | Openverse Contributor | [source](https://www.rawpixel.com/image/5927080/photo-image-public-domain-food-free) | CC0 1.0 |
+| `products/beef-mince` | Saloca | [source](https://commons.wikimedia.org/wiki/File:Ground_beef.JPG) | CC BY-SA 3.0 |
+| `products/rohu-fish` | Khalid Mahmood | [source](https://commons.wikimedia.org/wiki/File:Labeo_rohita.JPG) | CC BY-SA 4.0 |
+| `products/freshwater-prawns` | W.carter | [source](https://commons.wikimedia.org/wiki/File:A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg) | CC BY-SA 4.0 |
+| `products/aromatic-rice` | Biswarup Ganguly | [source](https://commons.wikimedia.org/wiki/File:Basmati_Rice_Kolkata_2011-02-11_1054.JPG) | CC BY 3.0 |
+| `products/everyday-rice` | Sanjay Acharya | [source](https://commons.wikimedia.org/wiki/File:WhiteRice.jpg) | CC BY-SA 3.0 |
+| `products/red-lentils` | Sanjay Acharya | [source](https://commons.wikimedia.org/wiki/File:Split_Red_Lentil.jpg) | CC BY-SA 4.0 |
+| `products/chickpeas` | Biswarup Ganguly | [source](https://commons.wikimedia.org/wiki/File:Cicer_arietinum_-_Kolkata_2003-10-31_00533.JPG) | CC BY 3.0 |
+| `products/all-purpose-flour` | Veganbaking.net from USA | [source](https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg) | CC BY-SA 2.0 |
+| `products/cooking-oil` | torange.biz | [source](https://commons.wikimedia.org/wiki/File:Sunflower_oil_and_sunflower.jpg) | CC BY 4.0 |
+| `products/white-sugar` | Douglas P Perkins | [source](https://commons.wikimedia.org/wiki/File:Bowl_of_white_sugar.jpg) | CC BY 3.0 |
+| `products/oat-bites` | Me | [source](https://commons.wikimedia.org/wiki/File:Food_oat_oats.JPG) | Public domain |
+| `products/mixed-nuts` | User:Melchoir | [source](https://commons.wikimedia.org/wiki/File:Mixed_nuts_spread.jpg) | CC BY-SA 3.0 |
+| `products/classic-biscuits` | Peter &amp; Maggie Bailey | [source](https://commons.wikimedia.org/wiki/File:Biscuits_perspective.jpg) | CC BY 2.0 |
+| `products/orange-juice` | WDnet Studio | [source](https://stocksnap.io/photo/lemon-juice-VWZSB0VCZ8) | CC0 1.0 |
+| `products/green-tea` | Douglas P Perkins | [source](https://commons.wikimedia.org/wiki/File:White_cup_with_green_tea_in_it_2.jpg) | CC BY 3.0 |
+| `products/ground-coffee` | Unknown | [source](https://www.rawpixel.com/image/5907776/photo-image-public-domain-black-coffee) | CC0 1.0 |
+| `products/mineral-water` | Candace McDaniel | [source](https://stocksnap.io/photo/water-glasses-TIPQRIT46G) | CC0 1.0 |
+| `products/dish-care` | Old Photo Profile | [source](https://commons.wikimedia.org/wiki/File:Stacks_of_blue_and_pink_washing_sponges_(4273918168).jpg) | CC BY 2.0 |
+| `products/laundry-fresh` | HanSangYoon | [source](https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg) | CC BY-SA 4.0 |
+| `products/soft-tissue` | Brandon Blinkenberg | [source](https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg) | CC BY 2.5 |
+| `products/hand-wash` | Malene Thyssen | [source](https://commons.wikimedia.org/wiki/File:Handmade_soap.jpg) | CC BY 2.5 |
+| `products/shampoo-daily` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Green_shampoo_bottle.jpg) | CC BY-SA 4.0 |
+| `products/clean-surfaces` | Alabama Extension | [source](https://www.flickr.com/photos/184594136@N08/51487544653) | CC0 1.0 |
+
+**DAILYDOSE notes:**
+- All product names, pack weights, normalized unit prices (`৳`), recipes, delivery zones (`Dhanmondi`, `Mirpur`, `Uttara`, `Banani`, `Gulshan`, `Mohammadpur`), time slots, substitution choices, and payment selections (`bKash`, `Nagad`, `Card`, `Cash on Delivery`) are non-transactional frontend demonstration content only.
+- Zero external retail affiliation or certified organic/nutrition/food-safety claims are implied.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.
