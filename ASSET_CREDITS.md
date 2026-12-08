@@ -541,6 +541,83 @@ DAILYDOSE is a fictional modern neighbourhood grocery and everyday essentials st
 - All product names, pack weights, normalized unit prices (`৳`), recipes, delivery zones (`Dhanmondi`, `Mirpur`, `Uttara`, `Banani`, `Gulshan`, `Mohammadpur`), time slots, substitution choices, and payment selections (`bKash`, `Nagad`, `Card`, `Cash on Delivery`) are non-transactional frontend demonstration content only.
 - Zero external retail affiliation or certified organic/nutrition/food-safety claims are implied.
 
+## paw-and-co
+
+PAW & CO. is a fictional contemporary pet lifestyle and everyday essentials storefront concept. **Every photograph** across the entire application (`10` editorial banners, collection headers, lifestyle story frames & journal scenes + all `54` individual dog and cat product images + `public/og-image.jpg`) uses real open-licensed photographs retrieved via Wikimedia Commons & Openverse on **2026-12-08** (every image was visually inspected via labeled contact sheets to reject logos, commercial brand packaging, watermarks, engravings, clinical vet rooms, and wrong species) and encoded locally to responsive AVIF + WebP (`apps/paw-and-co/public/images/{editorial,products}/`) via `apps/paw-and-co/scripts/build-images.sh`. Only the UI geometric collar-tag mark, lucide-compatible UI icons, schematic measurement lines in the Size Guide, and favicon are original SVG/CSS/TypeScript work.
+
+| Asset / Used as | Creator / Source | Link | License |
+|---|---|---|---|
+| Bricolage Grotesque Variable, Outfit Variable | [Fontsource](https://fontsource.org/) packages 5.3.1 | fontsource.org | SIL Open Font License 1.1 |
+| Arch collar emblem mark, UI icons, measurement schematic lines, favicon | Original DevEngine work | Local SVG/TypeScript/CSS | Original work |
+| `editorial/ed-hero-pets` (& `og-image.jpg`) | Shixart1985 | [source](https://commons.wikimedia.org/wiki/File:Woman_sits_on_a_chair_embracing_a_golden_retriever_inside_a_cozy_wooden_room.jpg) | CC BY 2.0 |
+| `editorial/ed-dogs-banner` | Jlantzy (Jamie Lantzy) | [source](https://commons.wikimedia.org/wiki/File:Dog_playing3.jpg) | CC BY 2.5 |
+| `editorial/ed-cats-banner` | Ian Livesey | [source](https://stocksnap.io/photo/house-cat-MIZQ6V1ZJU) | CC0 1.0 |
+| `editorial/ed-moments` | Shixart1985 | [source](https://commons.wikimedia.org/wiki/File:Woman_sits_on_floor_of_cozy_room_with_dog_in_her_lap.jpg) | CC BY 2.0 |
+| `editorial/ed-walking` | Matt Bango | [source](https://stocksnap.io/photo/walking-dog-GJJ6TGNARW) | CC0 1.0 |
+| `editorial/ed-home-space` | conall.. | [source](https://www.flickr.com/photos/16176711@N02/51868463067) | CC BY 2.0 |
+| `editorial/ed-playtime` | TamasCristina | [source](https://commons.wikimedia.org/wiki/File:Labrador_Retriever_with_orange_ball.jpg) | Public domain |
+| `editorial/ed-cat-corner` | mi2starsfan | [source](https://commons.wikimedia.org/wiki/File:Homemade_cat_tree.jpg) | CC BY-SA 2.0 |
+| `editorial/ed-grooming-moment` | Tikita-Lille | [source](https://commons.wikimedia.org/wiki/File:TIKITA-TOILETTAGE-2.jpg) | CC BY-SA 3.0 |
+| `editorial/ed-pet-travel` | Openverse Contributor | [source](https://www.rawpixel.com/image/3285092/free-photo-image-dog-happy-car) | CC0 1.0 |
+| `products/good-day-dog-food` | Ohiopetwatch | [source](https://commons.wikimedia.org/wiki/File:Large_Dog_food_bowl.jpg) | CC BY-SA 3.0 |
+| `products/tail-bowl-wet-dog` | cogdogblog | [source](https://www.flickr.com/photos/37996646802@N01/52830537727) | CC0 1.0 |
+| `products/daily-feast-chicken` | Alisha Vargas | [source](https://commons.wikimedia.org/wiki/File:Dog_Food_(1).jpg) | CC BY 2.0 |
+| `products/little-pup-kibble` | Daniel Piil | [source](https://commons.wikimedia.org/wiki/File:Eating_malamute_puppy.JPG) | CC BY-SA 3.0 |
+| `products/active-paws-adult` | Robdav69 | [source](https://commons.wikimedia.org/wiki/File:Catfood.jpg) | Public domain |
+| `products/slow-dinner-dog-pack` | Mk2010 | [source](https://commons.wikimedia.org/wiki/File:Vegetarian_mock_meat_(braised_mock_meat).JPG) | CC BY-SA 3.0 |
+| `products/purr-daily-cat-food` | Lim0103 | [source](https://commons.wikimedia.org/wiki/File:Aozi_Cat_Food.jpg) | CC0 |
+| `products/whisker-bowl-wet-cat` | cogdogblog | [source](https://www.flickr.com/photos/37996646802@N01/54375976654) | CC0 1.0 |
+| `products/little-purr-kitten` | Kevin Dooley | [source](https://commons.wikimedia.org/wiki/File:Kitten_eating_(3338962011).jpg) | CC BY 2.0 |
+| `products/happy-whiskers-chicken` | Doggo19292 | [source](https://commons.wikimedia.org/wiki/File:Cat_Food.jpg) | Public domain |
+| `products/soft-dinner-cat-pack` | dalecruse | [source](https://www.flickr.com/photos/91873384@N04/54259242478) | CC BY 2.0 |
+| `products/cat-club-everyday` | Wikimedia Contributor | [source](https://commons.wikimedia.org/wiki/File:Cat_eating_from_a_bowl.jpg) | CC BY 1.0 |
+| `products/bite-size-dog-treats` | Megan Marrs | [source](https://commons.wikimedia.org/wiki/File:Bone_Dog_Treats_(51049786016).jpg) | CC BY 2.0 |
+| `products/happy-chews-dog` | Shane Adams | [source](https://commons.wikimedia.org/wiki/File:Dog_with_rawhide_chew_toy.jpg) | CC BY 2.0 |
+| `products/crunch-club-snacks` | Deror Avi | [source](https://commons.wikimedia.org/wiki/File:Chatuchak_Weekend_Market_P1100759.JPG) | CC BY-SA 3.0 |
+| `products/purr-bites-cat` | Apricum | [source](https://commons.wikimedia.org/wiki/File:Black_cat_drinking_milk.jpg) | Public domain |
+| `products/tuna-tiny-cat` | Rubel Das | [source](https://commons.wikimedia.org/wiki/File:A_pile_of_sun-dried_anchovies.jpg) | CC0 |
+| `products/good-reward-mix` | Jacqui Brown | [source](https://commons.wikimedia.org/wiki/File:Dog_biscuits_(14345200038).jpg) | CC BY-SA 2.0 |
+| `products/fetch-club-ball` | alanshearman001 | [source](https://www.flickr.com/photos/195680760@N03/54341504186) | CC0 1.0 |
+| `products/tug-time-rope` | Openverse Contributor | [source](https://www.rawpixel.com/image/6033343/photo-image-public-domain-dog-free) | CC0 1.0 |
+| `products/play-loop-dog` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Czech_Shepherd_playing.jpg) | CC BY-SA 3.0 |
+| `products/cat-chase-wand` | Raould | [source](https://commons.wikimedia.org/wiki/File:ExhaustedNeko.jpg) | CC BY 3.0 |
+| `products/paw-puzzle-toy` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Chewy_Puppy.jpg) | CC BY-SA 3.0 |
+| `products/little-hunter-mouse` | Dcoetzee | [source](https://commons.wikimedia.org/wiki/File:Tabby_kitten_playing_with_lure.jpg) | Public domain |
+| `products/city-walk-leash` | Schizek | [source](https://commons.wikimedia.org/wiki/File:PPD-Leash-PinkGreenStripes.jpg) | Public domain |
+| `products/soft-step-collar` | Leilani Souza | [source](https://commons.wikimedia.org/wiki/File:083006_Romeo_collar_web.jpg) | CC BY-SA 3.0 |
+| `products/trail-buddy-harness` | Aaron Silvers | [source](https://commons.wikimedia.org/wiki/File:Boxer_beach_white.jpg) | CC BY-SA 2.0 |
+| `products/little-loop-cat-collar` | W.carter | [source](https://commons.wikimedia.org/wiki/File:Young_tabby_cat_keeping_watch.jpg) | CC0 |
+| `products/daily-tag-id` | Elf | [source](https://commons.wikimedia.org/wiki/File:QuickCollarNeck_wb.jpg) | CC BY-SA 3.0 |
+| `products/walk-kit-set` | Openverse Contributor | [source](https://www.rawpixel.com/image/3284952/free-photo-image-pet-harness-dog-animal) | CC0 1.0 |
+| `products/gentle-brush-dog` | BLW | [source](https://commons.wikimedia.org/wiki/File:SoftHorseBrush.jpg) | Public domain |
+| `products/soft-coat-comb` | John Leslie | [source](https://commons.wikimedia.org/wiki/File:1Really,_they%27re_letting_just_anyone_in_these_days....jpg) | CC BY 2.0 |
+| `products/clean-paws-wipes` | User:Mattes | [source](https://commons.wikimedia.org/wiki/File:Zusammengelegte_Handt%C3%BCcher.jpg) | Public domain |
+| `products/fresh-bath-shampoo` | Andrew Vargas | [source](https://commons.wikimedia.org/wiki/File:Washing_a_dog_in_a_bath_tub.jpg) | CC BY 2.0 |
+| `products/easy-trim-clipper` | Julián Monge-Nájera | [source](https://commons.wikimedia.org/wiki/File:Dog_paw_rotweiller.jpg) | CC BY-SA 4.0 |
+| `products/paw-care-kit` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:German-Shepherd-dog-rainbow-shake.jpg) | CC BY-SA 3.0 |
+| `products/cloud-nest-bed` | Tony Kakkar | [source](https://commons.wikimedia.org/wiki/File:Washable_Dog_Beds_(248152059).jpg) | CC0 |
+| `products/little-lounge-cat-bed` | Stelios M. Prezerakos | [source](https://commons.wikimedia.org/wiki/File:Bluna_the_Himmy_sleeping.jpg) | Public domain |
+| `products/soft-den-covered` | Ghost Presenter | [source](https://stocksnap.io/photo/cat-kitten-BY1YIGNS0Y) | CC0 1.0 |
+| `products/paw-rest-cushion` | Openverse Contributor | [source](https://www.rawpixel.com/image/3298593/free-photo-image-dog-pillow-animal-antelope) | CC0 1.0 |
+| `products/cat-corner-tree` | Jess | [source](https://commons.wikimedia.org/wiki/File:Homemade_scratching_post.jpg) | CC BY-SA 2.0 |
+| `products/cozy-place-blanket` | Openverse Contributor | [source](https://www.rawpixel.com/image/3305094/free-photo-image-bulldog-dog-pug) | CC0 1.0 |
+| `products/go-together-carrier` | Edgar González | [source](https://commons.wikimedia.org/wiki/File:Ruffit_Dog_Carrier.jpg) | CC BY-SA 4.0 |
+| `products/day-trip-bag` | ELTORO.VET | [source](https://commons.wikimedia.org/wiki/File:Small_Plaid_Dog_Carrier_Bag_with_Head_Opening.jpg) | CC0 |
+| `products/water-break-bottle` | Halberstadt, Ernst | [source](https://commons.wikimedia.org/wiki/File:Dog_drinking_from_water_fountain_-_DPLA_-_10a92847d022c6964d53b15fade7ac7e.jpg) | Public domain |
+| `products/walk-pack-kit` | Joshua Tree National Park | [source](https://commons.wikimedia.org/wiki/File:Visitor_visiting_with_dog_(51308676447).jpg) | Public domain |
+| `products/home-base-bowl` | ELTORO.VET | [source](https://commons.wikimedia.org/wiki/File:Dark_Gray_Slow_Feeder_Dog_Bowl_with_Labyrinth_Pattern.jpg) | CC0 |
+| `products/clean-routine-bags` | vastateparksstaff | [source](https://commons.wikimedia.org/wiki/File:Dog_walking_at_the_beach_along_the_Bayview_Trail_at_Mason_Neck_(14732270891).jpg) | CC BY 2.0 |
+| `products/pine-scoop-litter` | Ranjithkumar Murugesan | [source](https://commons.wikimedia.org/wiki/File:WOOD_PELLET.jpg) | CC0 |
+| `products/tidy-tray-litter` | Krzysiu "Jarzyna" Szymański | [source](https://commons.wikimedia.org/wiki/File:MTP_Cat_Show_2230098.JPG) | CC BY 3.0 |
+| `products/clean-scoop-tool` | ELTORO.VET | [source](https://commons.wikimedia.org/wiki/File:Blue_cat-shaped_litter_scoop_or_sifter_-_front_view.jpg) | CC0 |
+| `products/soft-mat-litter` | Tim Savage | [source](https://stocksnap.io/photo/cat-white-GUEDEPPBIW) | CC0 1.0 |
+| `products/clump-clay-litter` | Ugrashak | [source](https://commons.wikimedia.org/wiki/File:A_cat_using_an_automated_fully-plumbed_self_cleaning_litterbox.jpg) | CC BY-SA 4.0 |
+| `products/fresh-space-deodorizer` | Wikimedia Commons contributor | [source](https://commons.wikimedia.org/wiki/File:Domestic_cat_sleeping.JPG) | CC BY-SA 4.0 |
+
+**PAW & CO. notes:**
+- All product names, SKUs, BDT (`৳`) sample prices, ratings, review previews, pack weights, Dhaka delivery areas (`Dhanmondi`, `Banani`, `Gulshan`, `Mohammadpur`, `Mirpur`, `Uttara`), Pet Profiles (`pawco:pets`), Pet Finder recommendations, Size Guide charts, promo codes (`PAW10`, `HAPPY5`), and checkout methods (`bKash`, `Nagad`, `Card`, `Cash on Delivery`) are non-transactional frontend demonstration content only.
+- No veterinary diagnosis, therapeutic nutritional claim, indestructible toy guarantee, or airline cabin approval is stated or implied.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.

@@ -1,0 +1,22 @@
+{
+  "slug": "paw-and-co",
+  "title": "PAW & CO.",
+  "description": "Contemporary pet lifestyle and everyday essentials storefront for dogs and cats with real photography, size guides, local pet profiles and guided product discovery.",
+  "category": "E-commerce",
+  "tags": [
+    "pets",
+    "dogs",
+    "cats",
+    "e-commerce",
+    "lifestyle",
+    "pet-care"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "status": "preview",
+  "order": 15
+}

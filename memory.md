@@ -866,6 +866,23 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`.
 - **GitHub Pages path:** `/<repo>/dailydose/` (`dist-site/dailydose/`).
 
+### 015 — PAW & CO. (built 2026-12-08)
+
+- **Design ID:** 015. **Project:** PAW & CO. **Folder:** `apps/paw-and-co/` (`@devengine/paw-and-co`). **Category:** E-commerce / Pet Supplies & Lifestyle (Dogs & Cats). Research is in `docs/research/paw-and-co.md`.
+- **Brand identity:** Tagline “Everything for Their Happiest Days.” Sunlit oat gallery architecture (`#FAF6EE` Warm Milk, `#FFFFFF` Crisp Gallery White, `#EFE8DA` Oat Well, `#FCE2D4` Apricot, `#DCE2FC` Sky Periwinkle) paired with bold Forest-Espresso (`#17211C`) contrast blocks (Size-Fit Studio band & footer), Vermilion Coral (`#FF6B4A` / `#D94E32` / AA ink `#B8381E`), Sunlit Marigold (`#F8C948`), Cobalt Periwinkle (`#6779E5` / `#3544B0`), and Pistachio Meadow (`#5F8D54` / `#2E5826`).
+- **Typography & Layout Signature:** Self-hosted `Bricolage Grotesque Variable` display + `Outfit Variable` UI/numeric sans (`5.3.1`). Distinct 2-deck boutique header with inline pill search bar, 3-tile bento hero (`Everyday Essentials`, `Dog Store`, `Cat Store`), arch-framed visual aisle strip (`9` categories with Dog/Cat toggle), asymmetric species spotlight, dark contrast Size-Fit Studio (`Small`, `Medium`, `Large`, `One Size`), staggered capsule lookbook mosaic, and square gallery-padded `ProductCard`s. Note: `[data-reveal]` always renders at `opacity: 1` so sections never risk staying hidden on any browser.
+- **100% Real Photography:** 64 verified open-licensed photographs (`10` editorial banners/moments + `54` individual product frames, sourced from Wikimedia Commons & Openverse and visually verified via contact sheets to reject brand logos, watermarks, engravings, and off-subject photos), locally encoded into responsive AVIF & WebP (`480w`/`960w` editorial + `og-image.jpg`; `360w`/`720w` products).
+- **Catalogue (`src/data/catalog.ts`, `src/data/content.ts`):**
+  - 54 fictional pet products across 9 aisles (`dog-food` 6, `cat-food` 6, `treats` 6, `toys` 6, `accessories` 6, `grooming` 6, `beds-home` 6, `travel` 6, `cat-litter` 6), complete with pack-weight/size/color variants, centimeter dimensions, material notes, care tips, and honest non-medical disclosures.
+  - 7 curated collections (`good-dog-edit`, `happy-cat-edit`, `playful-days`, `cozy-home`, `daily-walk`, `little-care`, `essentials-edit`), 6 non-medical pet lifestyle journal stories, 4 fictional community pet stories, and 8 FAQs.
+- **Pet-specific workflows (`lib/shop.tsx`, `lib/filters.ts`, `views/PetTools.tsx`, `views/Commerce.tsx`):**
+  - Multi-pet local profile creator/switcher (`pawco:pets` localStorage; name, Dog/Cat, size band, general life stage, favorite category — zero medical fields) with one-click Home/Shop catalog filtering.
+  - Guided 5-step rule-based Pet Finder (`#/pet-finder`) querying live catalog metadata and Size Measurement Guide (`#/size-guide`) with neck/chest/bed/carrier instructions.
+  - Dhaka delivery zone estimator (`Dhanmondi`, `Banani`, `Gulshan`, `Mohammadpur`, `Mirpur`, `Uttara` + unsupported notice), promo codes (`PAW10`, `HAPPY5`), `Add` → inline `− Qty +` card morphing, variant editing inside quick-view/bag, Wishlist, Save for Later, and simulated checkout (`bKash`, `Nagad`, `Card`, `Cash on Delivery` visual choices → `PAW-DEMO-...` local confirmation).
+- **Routes (`src/lib/router.ts`, hash-based):** `#/`, `#/shop`, `#/dogs`, `#/cats`, `#/category/:slug`, `#/product/:slug`, `#/collections/:slug`, `#/pet-profile`, `#/pet-finder`, `#/size-guide`, `#/journal`, `#/journal/:slug`, `#/search`, `#/wishlist`, `#/cart`, `#/checkout`, `#/order-confirmation`, `#/about`.
+- **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`.
+- **GitHub Pages path:** `/<repo>/paw-and-co/` (`dist-site/paw-and-co/`).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

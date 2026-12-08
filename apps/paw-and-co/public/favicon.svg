@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PAW & CO. mark">
+  <rect width="64" height="64" rx="16" fill="#262C2A" />
+  <rect x="14" y="16" width="22" height="32" rx="11" fill="#EE8877" />
+  <circle cx="42" cy="24" r="7" fill="#F2D98E" />
+  <circle cx="42" cy="41" r="6" fill="#DCD2E9" />
+</svg>
