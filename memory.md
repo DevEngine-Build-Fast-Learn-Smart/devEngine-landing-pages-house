@@ -894,6 +894,107 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`, `#016 STRIDE`.
 - **GitHub Pages path:** `/<repo>/stride/` (`dist-site/stride/`).
 
+### 017 — ROAST & RITUAL (built 2026-12-09)
+
+- **Identity:**
+  - Design ID 017; project ROAST & RITUAL.
+  - Folder `apps/roast-and-ritual/` (`@devengine/roast-and-ritual`); slug `roast-and-ritual`.
+  - Category: E-commerce / Specialty Coffee (Compact One-Page).
+  - Research: `docs/research/roast-and-ritual.md` (uniqueness matrix, coffee-brand notes, motion notes, name check).
+- **Brand:**
+  - Tagline: "Make Every Sip Matter."
+  - Palette: espresso `#241812`, roasted `#39271E`, cream `#F7F1E8`, oat `#EDE3D5`, white `#FFFDF9`, dark surface `#19120F`, gold `#D4AB78` (on dark), copper ink `#8A5330` (text-safe copper on cream), muted text `#6B6058`.
+  - Fonts: DM Serif Display (uppercase display), Manrope Variable (UI) and IBM Plex Mono (labels and prices).
+  - Original bean-and-steam-ring mark.
+- **Page structure** (6 content sections, no routes):
+  1. Hero: "MAKE EVERY SIP MATTER."
+  2. Shop by Collection: 3 photo tiles with counts that filter the grid.
+  3. Shop grid: "FIND YOUR DAILY RITUAL."; 8 of 15 shown, then a "Show 7 more" button; collection chips and a live count.
+  4. Brew Your Way: "YOUR BREW. YOUR MOMENT."; four ARIA tabs with roast, grind and ratio guidance and suggested products. The explore action filters the grid by brew method.
+  5. Story: "GOOD COFFEE IS A FEELING."; three principles.
+  6. Newsletter and footer: "STAY A LITTLE LONGER."; FAQ (`details`), `<LicenceNotice />` and the © line.
+- **Catalogue:** 15 products in `src/data/catalog.ts`: 6 beans, 3 ground & instant, 6 brewing essentials.
+  - Each pack or size option carries its own price.
+  - Grinds per product: instant and gear have none; COLD BREW CLUB is coarse only.
+  - 4-step roast meter, always with a text label.
+  - Renamed after the name check: NIGHT SHIFT → LONG EVENING, DAILY GRIND → HOUSE GROUND.
+- **Shop state:** `src/lib/shop.tsx`.
+  - Bag lines are keyed by id + pack + grind. Prices are always read from the catalogue.
+  - The bag (`roast-ritual:bag:v1`) and wishlist (`roast-ritual:wishlist:v1`) are validated when loaded.
+  - A single dialog union drives quick view, search, wishlist, bag, checkout and menu.
+- **Checkout:** Bangladesh checkout with bKash / Nagad / Card / Cash on Delivery as demo selections. It validates fields, including the BD mobile format, and prevents duplicate submits. It returns an `RR-DEMO-…` reference with an honesty notice. No card, OTP or PIN fields.
+- **Motion:**
+  - CSS only, no library.
+  - The LCP-safe veil lifts off the hero photo, and the headline staggers in.
+  - Scroll-timeline drift and parallax as progressive enhancement (`@supports`).
+  - Staggered `[data-reveal]` (`--i`); the grid re-animates when a filter changes; the bag badge pulses.
+  - Drawers and dialogs have enter and exit animations.
+  - All of it is off under reduced motion.
+- **Lessons for later apps:**
+  - `Modal.tsx` scroll lock is now reference-counted. One dialog closing while the next opens (quick view → bag) must not unlock page scroll.
+  - Unlayered component CSS (`.icon-btn { display: inline-grid }`) overrides Tailwind utilities such as `lg:hidden`. Hide such elements with a component media query.
+  - An `sr-only` span inside a button adds a space to Chrome's accessible name. Use an `aria-label` that starts with the visible text instead.
+  - Check glassware for printed brand marks (Hario) at 100% crop, not only on thumbnails.
+- **Photography:** 36 Unsplash photos (Unsplash License), checked on contact sheets and credited in `ASSET_CREDITS.md#roast-and-ritual`. Alt text describes the photograph, not the fictional product.
+- **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`, `#016 STRIDE`, `#017 ROAST & RITUAL`.
+- **GitHub Pages path:** `/<repo>/roast-and-ritual/` (`dist-site/roast-and-ritual/`).
+
+### 018 — NOTEFORM (built 2026-12-09)
+
+- **Identity:**
+  - Design ID 018; project NOTEFORM.
+  - Folder `apps/noteform/` (`@devengine/noteform`); slug `noteform`.
+  - Category: E-commerce / Stationery (Compact One-Page).
+  - Research: `docs/research/noteform.md` (uniqueness matrix, stationery-brand notes, motion notes, name check).
+- **Brand:**
+  - Tagline: "Ideas Begin Here."
+  - Palette: paper `#FCFBF8`, warm paper `#F4F0E8`, ink `#26272C`, graphite `#4D4F56`; pastel sheets lavender `#CFC4E8`, violet `#E9E2F3`, butter `#F2DE94`, peach `#F0C6AE`, sage `#C6D0BA`; coral `#E79583` (decorative only) with text-safe coral ink `#A4473A`; muted text darkened to `#66655F` for AA (`#77766F` large/decorative only).
+  - Fonts: Fraunces Variable (display, italic accents), DM Sans Variable (UI) and IBM Plex Mono (labels, figures, prices).
+  - Original folded-sheet mark and `NOTEform` wordmark. Art direction: ruled paper (rules + coral margin line, folder tabs, tape, pinned "Fig." cards).
+- **Page structure** (6 content sections, no routes):
+  1. Hero: "Ideas begin here."; a ruled sheet peels away above the hero photo.
+  2. Shop by Collection: 4 folder-tabbed tiles with counts that filter the grid.
+  3. Featured: "Make room for ideas."; 8 of 14 shown, then "Show 6 more"; folder-tab filters and a live count.
+  4. Workspace: "Make space for what matters."; CTA filters to Desk Essentials.
+  5. Sets and principles: three curated sets (combined sample price, View set dialog, Add set) and three principles (`#about`).
+  6. Newsletter and footer: "Let ideas find you." (simulated); FAQ including a contact concept, `<LicenceNotice />` and the © line.
+- **Catalogue:** 14 products in `src/data/catalog.ts` (4 notebooks, 3 planners, 3 writing tools, 4 desk essentials).
+  - Option axes per product: format (Pocket/A6/A5/A4 etc., each priced), ruling, cover colour, planner layout, pen ink; `customizable` items get a cover personalisation preview (14 chars, allowed-character pattern).
+  - Renamed after the name check: FIELD NOTES → POCKET TRIO, COLOR STUDY → TONE STUDY, PAPER CLIP → CLIP FORM, STUDIO PEN → DRAFT PEN (replacements not searched).
+- **Shop state:** `src/lib/shop.tsx`.
+  - Bag lines are keyed by id + format + ruling + colour + layout + ink + cover text, so identical configurations merge; `replace()` powers "Edit" from the bag. Prices are always read from the catalogue.
+  - Bag (`noteform:bag:v1`) and wishlist (`noteform:wishlist:v1`) are validated on load.
+  - One dialog union drives quick view, set view, search, wishlist, bag, checkout and menu.
+- **Checkout:** Bangladesh demo checkout, bKash / Nagad / Card / Cash on Delivery as demo selections; validation incl. BD mobile format; duplicate-submit prevention; `NF-DEMO-…` reference with an honesty notice. No card, CVV, OTP or PIN fields.
+- **Motion:** CSS only. Masked headline lines, LCP-safe hero peel, staggered `[data-reveal]`, clip-path wipe on workspace photos, scroll-timeline drift (`@supports`), card photo swap on hover, ruling page flip, badge pulse, dialog/drawer enter and exit. All off under reduced motion. Note: `memory.md` has no dedicated animation-reference section; guidance came from §3, the reference list and earlier lessons.
+- **Lessons for later apps:**
+  - Check every frame at **full size** for small printed marks (pen barrels, planner tabs, notebook corners, gift boxes). Six NOTEFORM frames passed thumbnails but failed at full size.
+  - When a photo swap changes what is shown, change the product copy to match (WEEKFORM became a sewn planner; THE CREATIVE SET became clips + colour pencils).
+  - `vite preview` must run with the same `GITHUB_PAGES`/`GITHUB_REPOSITORY` env as the build, or every asset 404s under the base path.
+  - Playwright element screenshots of tall sections can show fixed/sticky elements mid-image and miss clip-path reveals; confirm with a viewport screenshot before "fixing" anything.
+- **Photography:** 38 Unsplash photos (Unsplash License), checked on contact sheets and at full size, credited in `ASSET_CREDITS.md#noteform`. Alt text describes the photograph, not the fictional product.
+- **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`, `#016 STRIDE`, `#017 ROAST & RITUAL`, `#018 NOTEFORM`.
+- **GitHub Pages path:** `/<repo>/noteform/` (`dist-site/noteform/`).
+
+### 019 — ROOTED (built 2026-12-09)
+
+- **App:** `apps/rooted`; Pages base `/<repo>/rooted/`. Status: preview, order 19. Category: "E-commerce / Indoor Plants (Compact One-Page)". It is the fourth compact one-page store.
+- **Brand:** "Bring Life Into Every Space."; a calm botanical boutique.
+  - Colour: Forest `#234735` / Deep `#173A2B` on Ivory `#F8F6EF` / Cream `#F1EDE2`, with sage/leaf accents and terracotta for pet warnings only.
+  - Type: Cormorant Garamond display, Manrope UI, DM Sans body. Inter was not added.
+  - Motif: "arches and a soil line" (arched media, a thin rule things grow from). Wordmark: an italic doubled "OO" on a soil line, plus a seed-and-roots mark.
+- **Structure (6 sections):** hero, collection tiles (filter the shop), featured shop with 8 cards and load-more, spaces (forest band; each idea tied to a light level), plant finder with RHS care primers, newsletter and footer. Overlays: quick view, search, wishlist, bag, checkout, menu.
+- **Engineering:** NOTEFORM's store layer is reused (native `<dialog>` Modal, `useLatest`, `ShopProvider`, drawers, checkout, `useReveal`).
+  - New `Config = { size, pot?, finish? }`, with pricing in pure helpers in `data/catalog.ts`. The ceramic-pot price is set per size; the finish appears only with a ceramic pot.
+  - `lib/finder.ts` is a deterministic finder: hard rules for verified light, care comfort and budget, plus a soft score.
+  - Storage keys `rooted:*`. Demo reference `RT-DEMO-…`. Delivery fee ৳120.
+- **Botanical-honesty rule (reuse for any plant/food/health brief):** care fields are only filled from cited sources (RHS plant pages and RHS houseplant guides); otherwise `null` → the UI shows "Not verified" / "Not rated", and the finder never recommends on unverified light. Pet safety comes only from the exact ASPCA entry; otherwise the brief's "Pet suitability not verified…" text is shown.
+- **Animation:** memory.md has no animation-reference list; the conventions here were followed (CSS-only, LCP-safe overlay, armed reveals, scroll-driven effects as enhancement, reduced motion). Motion is "grow from the soil line": a veil lift over the hero, an arch growing upward, a stem line-draw, clip-up reveals for the space photos, a finder step slide. There are no loops or particles.
+- **Photos:** 34 Unsplash images. Every download resolved to free `images.unsplash.com`. The page licence line was confirmed for only 1 of 34 because of an HTTP 429 rate limit — **re-check before commercial use** (see ASSET_CREDITS).
+- **Gotcha:** a `.line` class in the hero clashed with the reused bag `.line` styles and drew borders under the headline; the hero now uses `.hero__line`. Prefix section-specific classes when reusing the store CSS layer.
+- **Verified:** lint, typecheck and Pages build pass. Preview smoke test passes 34/34 with no console or network errors. It covers images, filters, quick-view pricing, size/pot/finish in the bag, edit line, subtotal, checkout validation, `RT-DEMO`, finder matching, wishlist persistence, search, Escape, 320 px overflow, the mobile menu and reduced motion. Widths 320–2560 px were checked by script. No Lighthouse run.
+- **Limits:** six species lack RHS light data; there was no name or trademark search; the nine references were studied as text only (Uiverse returned 403; Nicely Done is behind a login).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.

@@ -651,6 +651,165 @@ STRIDE is a fictional contemporary sneaker and athletic footwear one-page storef
 - All product models (`STRIDE STREET 01` through `STRIDE MOTION`), SKUs (`STR-01`–`STR-12`), BDT (`৳`) sample prices, UK/EU/CM conversion chart, promo codes (`STRIDE10`, `STEP5`), and Bangladesh checkout flow (`bKash`, `Nagad`, `Card`, `Cash on Delivery` → `STR-DEMO-...`) are non-transactional frontend illustrations.
 - Photographs depict representative real sneakers sourced under open licenses; zero brand partnership, manufacturing authorization, or athletic performance certification is implied.
 
+## roast-and-ritual
+
+ROAST & RITUAL is a fictional specialty coffee one-page storefront concept.
+- **Photography:** all 36 photographs (11 editorial, collection and brew-guide scenes, plus 25 product and gallery frames) are real coffee photographs from [Unsplash](https://unsplash.com), used under the [Unsplash License](https://unsplash.com/license).
+- **Retrieval:** retrieved on **2026-12-09**, cropped and encoded locally to AVIF + WebP by `apps/roast-and-ritual/scripts/build-images.sh` into `apps/roast-and-ritual/public/images/{editorial,collections,brew,products}/`, plus `public/og-image.jpg` from the hero.
+- **Checks:** every frame was checked on contact sheets for visible brand marks. Labelled bags, branded bottles and Hario-marked glassware were rejected or replaced.
+- **Representation:** the photos show coffee in general. They are not ROAST & RITUAL products or packaging, and no label was added to any third-party packaging.
+- **Original work:** only the bean-and-ring mark, the UI icons and the SVG favicon are original code.
+
+| Asset / Used as | Creator / Source | Link | License |
+|---|---|---|---|
+| DM Serif Display, Manrope Variable, IBM Plex Mono | [Fontsource](https://fontsource.org/) packages 5.3.x | fontsource.org | SIL Open Font License 1.1 |
+| Bean-and-ring mark, UI icons, favicon | Original DevEngine work | Local SVG/TypeScript/CSS | Original work |
+| `editorial/hero` | [Collin Merkel](https://unsplash.com/@collinmerkel1) | [photo](https://unsplash.com/photos/a-glass-of-liquid-on-a-table-qDPMMQyFt1U) | Unsplash License |
+| `editorial/hero-pour` | [Kevin Canlas](https://unsplash.com/@kvncnls) | [photo](https://unsplash.com/photos/white-and-brown-liquid-in-stainless-steel-cup-WbdkFHDFbTg) | Unsplash License |
+| `editorial/story` | [SnapbyThree MY](https://unsplash.com/@snapbythree) | [photo](https://unsplash.com/photos/person-holding-white-ceramic-cup-with-liquid-g6e641CiHFQ) | Unsplash License |
+| `editorial/story-latte` | [David Fanuel](https://unsplash.com/@davidfanuel) | [photo](https://unsplash.com/photos/person-holding-coffee-cup-FTkd671TBt8) | Unsplash License |
+| `collections/beans` | [Mike Kenneally](https://unsplash.com/@asthetik) | [photo](https://unsplash.com/photos/coffee-bean-lot-TD4DBagg2wE) | Unsplash License |
+| `collections/ground` | [Christina Rumpf](https://unsplash.com/@rumpf) | [photo](https://unsplash.com/photos/coffee-beans-and-ground-coffee-breakfast-LMzwJDu6hTE) | Unsplash License |
+| `collections/brewing` | [Deborah Diem](https://unsplash.com/@debidiem) | [photo](https://unsplash.com/photos/selective-focus-photography-of-teacup-Lvon9Yylb3I) | Unsplash License |
+| `brew/espresso` | [Tim St. Martin](https://unsplash.com/@timeighty5) | [photo](https://unsplash.com/photos/black-coffeemaker-IjnAc0vyqGs) | Unsplash License |
+| `brew/pour-over` | [Art Rachen](https://unsplash.com/@artrachen) | [photo](https://unsplash.com/photos/white-ceramic-mug-with-coffee-e_AuHXhwzSo) | Unsplash License |
+| `brew/french-press` | [Romario Roges](https://unsplash.com/@romariorogesfotografia) | [photo](https://unsplash.com/photos/a-person-pours-coffee-into-a-glass-mug-1kxTLX0qD7o) | Unsplash License |
+| `brew/cold-brew` | [pariwat pannium](https://unsplash.com/@pariwatt) | [photo](https://unsplash.com/photos/a-glass-filled-with-liquid-and-ice-on-top-of-a-table-rzX8bOle9xs) | Unsplash License |
+| `products/house-no-01` | [Nathan Dumlao](https://unsplash.com/@nate_dumlao) | [photo](https://unsplash.com/photos/brown-coffee-beans-ybn7jei_-i4) | Unsplash License |
+| `products/house-no-01-b` | [Kevin Butz](https://unsplash.com/@kevin_butz) | [photo](https://unsplash.com/photos/espresso-cups-on-espresso-maker-BBFRIGifYQ8) | Unsplash License |
+| `products/slow-morning` | [Nadia Valko](https://unsplash.com/@nadiavalko) | [photo](https://unsplash.com/photos/brown-coffee-beans-inside-white-sack-7QlJ79Cj43w) | Unsplash License |
+| `products/slow-morning-b` | [Alin Luna](https://unsplash.com/@alin_luna) | [photo](https://unsplash.com/photos/brown-coffee-beans-on-white-ceramic-bowl-lGl3spVIU0g) | Unsplash License |
+| `products/bright-side` | [NordWood Themes](https://unsplash.com/@nordwood) | [photo](https://unsplash.com/photos/brown-coffee-bean-lot-ivP3TYdLvw0) | Unsplash License |
+| `products/bright-side-b` | [Grace Ho](https://unsplash.com/@bygraceho) | [photo](https://unsplash.com/photos/clear-glass-pitcher-on-top-of-brown-wooden-surface-sfPxJa0yWa8) | Unsplash License |
+| `products/long-evening` | [Nathan Dumlao](https://unsplash.com/@nate_dumlao) | [photo](https://unsplash.com/photos/brown-coffee-beans-on-brown-wooden-surface-PDipEilB0b8) | Unsplash License |
+| `products/long-evening-b` | [Ceyda Çiftci](https://unsplash.com/@ceydaciftci) | [photo](https://unsplash.com/photos/black-ceramic-mug-with-brown-liquid-fr3Nttk364E) | Unsplash License |
+| `products/origin-no-04` | [Nathan Dumlao](https://unsplash.com/@nate_dumlao) | [photo](https://unsplash.com/photos/brown-coffee-beans-in-gray-ceramic-bowl-bx_JfZtQ-Hs) | Unsplash License |
+| `products/origin-no-04-b` | [Battlecreek Coffee Roasters](https://unsplash.com/@battlecreekcoffeeroasters) | [photo](https://unsplash.com/photos/coffee-bean-lot-mY4hAwxNA_0) | Unsplash License |
+| `products/easy-decaf` | [Clint Bustrillos](https://unsplash.com/@clintbustrillos) | [photo](https://unsplash.com/photos/clear-glass-jar-filled-with-coffee-bean-lot-XgVHdER_fG4) | Unsplash License |
+| `products/house-ground` | [Tamas Pap](https://unsplash.com/@tamasp) | [photo](https://unsplash.com/photos/brown-and-black-stones-in-close-up-photography-RJPrJQXlmng) | Unsplash License |
+| `products/house-ground-b` | [Zarak Khan](https://unsplash.com/@zarakvg) | [photo](https://unsplash.com/photos/portafilters-with-coffee-beans-and-grounds-69ilqMz0p1s) | Unsplash License |
+| `products/quick-ritual` | [Karyna Panchenko](https://unsplash.com/@karyna_panchenko) | [photo](https://unsplash.com/photos/a-close-up-of-a-glass-jar-filled-with-food-Ld4Ok5Ps5fg) | Unsplash License |
+| `products/quick-ritual-b` | [Mohamed Boudraa](https://unsplash.com/@boudraa2019) | [photo](https://unsplash.com/photos/white-ceramic-mug-on-white-ceramic-saucer-KefWaHs7DIM) | Unsplash License |
+| `products/cold-brew-club` | [Lindsay Martin](https://unsplash.com/@lindsaymartin) | [photo](https://unsplash.com/photos/person-pouring-milk-on-mason-jar-q_xo0LGelU4) | Unsplash License |
+| `products/cold-brew-club-b` | [Empreinte](https://unsplash.com/@ewafournier) | [photo](https://unsplash.com/photos/iced-coffee-with-milk-pouring-02O1bXB_fgk) | Unsplash License |
+| `products/pour-set` | [Brooke Cagle](https://unsplash.com/@brookecagle) | [photo](https://unsplash.com/photos/a-glass-and-a-glass-on-a-table-z0IWCTrTyYc) | Unsplash License |
+| `products/pour-set-b` | [Gerson Cifuentes](https://unsplash.com/@gtk1x) | [photo](https://unsplash.com/photos/person-pouring-water-on-white-ceramic-mug-irQsqR3vm8c) | Unsplash License |
+| `products/press-no-01` | [Oxa Roxa](https://unsplash.com/@oxaroxa) | [photo](https://unsplash.com/photos/clear-glass-mug-with-brown-liquid-k7B2UiFRhTk) | Unsplash License |
+| `products/press-no-01-b` | [Helena Lopes](https://unsplash.com/@helenalopesph) | [photo](https://unsplash.com/photos/person-pouring-tea-on-white-teacup-wEjtwvjpjxg) | Unsplash License |
+| `products/drip-form` | [Franz Pastera](https://unsplash.com/@metalmeme97) | [photo](https://unsplash.com/photos/a-coffee-pot-filled-with-liquid-on-top-of-a-wooden-table-RAulvQ6PJOs) | Unsplash License |
+| `products/filter-papers` | [Nathan Dumlao](https://unsplash.com/@nate_dumlao) | [photo](https://unsplash.com/photos/person-holding-clear-glass-mug-fiOBVNPokGY) | Unsplash License |
+| `products/stone-mug` | [Annie Spratt](https://unsplash.com/@anniespratt) | [photo](https://unsplash.com/photos/white-ceramic-mug-on-wooden-table-top-n42ogaQn32o) | Unsplash License |
+| `products/keep-jar` | [Denley Photography](https://unsplash.com/@denleyphotography) | [photo](https://unsplash.com/photos/a-cup-filled-with-coffee-beans-on-top-of-a-table-rq-8gS7Z_6o) | Unsplash License |
+
+**ROAST & RITUAL notes:**
+- **Fictional content:** all product names, tasting notes, roast levels, pack prices in BDT (৳), availability labels, the demo delivery fee and the checkout are fictional frontend demonstrations.
+- **No claims:** there are no origin, certification, freshness, roast-date, review, partnership or subscription claims.
+- **Commercial use:** the Unsplash commercial-distribution caveat below applies to this design too.
+
+## noteform
+
+NOTEFORM is a fictional premium stationery one-page storefront concept.
+- **Photography:** all 38 photographs (11 editorial, collection and set scenes, plus 27 product and gallery frames) are real stationery photographs from [Unsplash](https://unsplash.com), used under the [Unsplash License](https://unsplash.com/license). No AI-generated imagery is used.
+- **Retrieval:** retrieved on **2026-12-09**, cropped and encoded locally to AVIF + WebP by `apps/noteform/scripts/build-images.sh` into `apps/noteform/public/images/{editorial,collections,sets,products}/`, plus `public/og-image.jpg` from the hero.
+- **Checks:** every frame was checked on contact sheets and at full size for visible brand marks. Six frames were replaced after that check: a branded ring planner (both WEEKFORM frames), a pen with a printed maker's name (planners tile), and a flat lay and gift-set shots with printed notebook, pad and box logos (creative-desk set and both CREATIVE SET frames). Generic printed words ("notes", "to do list", "yearly planner") remain on some pages.
+- **Representation:** the photos show stationery in general. They are not NOTEFORM products, and the cover colours, rulings and personalisation shown in the UI are drawn in CSS, not photographed.
+- **Original work:** only the folded-sheet mark, the UI icons, the page-ruling and cover previews (CSS) and the SVG favicon are original code.
+
+| Asset / Used as | Creator / Source | Link | License |
+|---|---|---|---|
+| Fraunces Variable, DM Sans Variable, IBM Plex Mono | [Fontsource](https://fontsource.org/) packages 5.3.x | fontsource.org | SIL Open Font License 1.1 |
+| Folded-sheet mark, UI icons, ruling/cover previews, favicon | Original DevEngine work | Local SVG/TypeScript/CSS | Original work |
+| `editorial/hero` | [Joanna Kosinska](https://unsplash.com/@joannakosinska) | [photo](https://unsplash.com/photos/pink-covered-book-in-top-view-photography-I3adKpDNAjM) | Unsplash License |
+| `editorial/hero-lavender` | [Aggie Marder](https://unsplash.com/@aggiem08) | [photo](https://unsplash.com/photos/pink-and-white-love-card-beside-brown-pencil-ecyAsWngyZ4) | Unsplash License |
+| `editorial/hero-tools` | [Marissa Grootes](https://unsplash.com/@marissacristina) | [photo](https://unsplash.com/photos/brown-scissor-beside-clip-and-white-printer-paper-on-white-surface--CtAY9dnZb8) | Unsplash License |
+| `editorial/campaign-writing` | [Marcos Paulo Prado](https://unsplash.com/@marcospradobr) | [photo](https://unsplash.com/photos/woman-writing-in-notebook-with-pen-tcyW6Im5Uug) | Unsplash License |
+| `editorial/campaign-desk` | [Alexa Williams](https://unsplash.com/@glamorousplanning) | [photo](https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA) | Unsplash License |
+| `collections/notebooks` | [Beechmore Books](https://unsplash.com/@beechmorebooks) | [photo](https://unsplash.com/photos/blue-and-brown-leather-tablet-case-ajSG_cVll_k) | Unsplash License |
+| `collections/planners` | [Estée Janssens](https://unsplash.com/@esteejanssens) | [photo](https://unsplash.com/photos/white-ceramic-mug-with-coffee-on-top-of-a-planner-aQfhbxailCs) | Unsplash License |
+| `collections/writing` | [Dee](https://unsplash.com/@copperandwild) | [photo](https://unsplash.com/photos/multi-colored-pen-on-white-background-zUjyo6q5ZD4) | Unsplash License |
+| `collections/desk` | [Marissa Grootes](https://unsplash.com/@marissacristina) | [photo](https://unsplash.com/photos/silver-apple-keyboard-near-black-board-and-gray-scissors-staMgYWHM7s) | Unsplash License |
+| `sets/writer` | [Álvaro Serrano](https://unsplash.com/@alvaroserrano) | [photo](https://unsplash.com/photos/black-and-silver-fountain-pen-hjwKMkehBco) | Unsplash License |
+| `sets/creative-desk` | [Angèle Kamp](https://unsplash.com/@angelekamp) | [photo](https://unsplash.com/photos/scissors-near-pen-qPE-5Nn7xwU) | Unsplash License |
+| `sets/weekly-planning` | [Alexa Williams](https://unsplash.com/@glamorousplanning) | [photo](https://unsplash.com/photos/scissors-and-two-paper-clips-beside-opened-spiral-notebook-YwBX02K60A4) | Unsplash License |
+| `products/the-daily` | [Beechmore Books](https://unsplash.com/@beechmorebooks) | [photo](https://unsplash.com/photos/black-leather-tablet-computer-case-ZGMmMDu6P6s) | Unsplash License |
+| `products/the-daily-b` | [Daniel Álvasd](https://unsplash.com/@danielalvasd) | [photo](https://unsplash.com/photos/blue-click-pen-on-brown-wooden-table-NItozEcUPrw) | Unsplash License |
+| `products/dotform` | [Kelly Sikkema](https://unsplash.com/@kellysikkema) | [photo](https://unsplash.com/photos/white-and-gray-checked-board-q3blHqtnhog) | Unsplash License |
+| `products/dotform-b` | [Mostafa Agami](https://unsplash.com/@mostafaalagami) | [photo](https://unsplash.com/photos/white-printer-paper-on-brown-wooden-table-iP64CsG8CUY) | Unsplash License |
+| `products/still-pages` | [Barbara Maroń](https://unsplash.com/@bar_mar) | [photo](https://unsplash.com/photos/silver-and-gold-beaded-necklace-z5QtPqJGOZQ) | Unsplash License |
+| `products/still-pages-b` | [Barbara Maroń](https://unsplash.com/@bar_mar) | [photo](https://unsplash.com/photos/white-paper-on-white-surface-nBmmPYHWHrg) | Unsplash License |
+| `products/pocket-set` | [shen tony](https://unsplash.com/@lionpaper) | [photo](https://unsplash.com/photos/three-notebooks-sitting-next-to-each-other-on-a-table-V4t3tyU13TQ) | Unsplash License |
+| `products/weekform` | [Eric Rothermel](https://unsplash.com/@erothermel) | [photo](https://unsplash.com/photos/open-monthly-planner-on-wooden-desk-FoKO4DpXamQ) | Unsplash License |
+| `products/weekform-b` | [Jess Bailey](https://unsplash.com/@jessbaileydesigns) | [photo](https://unsplash.com/photos/white-and-black-yearly-planner-notebook-mexeVPlTB6k) | Unsplash License |
+| `products/dayline` | [Annie Spratt](https://unsplash.com/@anniespratt) | [photo](https://unsplash.com/photos/a-piece-of-paper-with-writing-on-it-vYWdjUQesms) | Unsplash License |
+| `products/desk-edit` | [charlesdeluvio](https://unsplash.com/@charlesdeluvio) | [photo](https://unsplash.com/photos/brown-wooden-blocks-on-white-surface-Wd3DG2ABwzE) | Unsplash License |
+| `products/desk-edit-b` | [Paper Textures](https://unsplash.com/@inthemakingstudio) | [photo](https://unsplash.com/photos/yellow-sticky-notes-on-white-wall-Vq1FQ_uNppw) | Unsplash License |
+| `products/inkline` | [Roma Kaiuk🇺🇦](https://unsplash.com/@roma_kaiuk) | [photo](https://unsplash.com/photos/black-pen-on-white-surface-oq02N_cu3UU) | Unsplash License |
+| `products/inkline-b` | [michael podger](https://unsplash.com/@jammypodger7470) | [photo](https://unsplash.com/photos/black-click-pen-DGNa4OkDnBM) | Unsplash License |
+| `products/studio-pen` | [Syed Hussaini](https://unsplash.com/@syhussaini) | [photo](https://unsplash.com/photos/blue-and-silver-click-pen-xvm9rEuWMko) | Unsplash License |
+| `products/studio-pen-b` | [Kelly Sikkema](https://unsplash.com/@kellysikkema) | [photo](https://unsplash.com/photos/grayscale-photo-of-fountain-pen-0LhR05rkGHg) | Unsplash License |
+| `products/color-study` | [Austin Park](https://unsplash.com/@aussiep) | [photo](https://unsplash.com/photos/assorted0color-pens-dmgdiiV0vZ8) | Unsplash License |
+| `products/color-study-b` | [Martin Woortman](https://unsplash.com/@martfoto1) | [photo](https://unsplash.com/photos/red-blue-and-yellow-striped-wall-FDkLVNW_Ccc) | Unsplash License |
+| `products/deskform` | [Eye Speak](https://unsplash.com/@eyespeak) | [photo](https://unsplash.com/photos/black-ceramic-mug-with-cigarette-butts-C85X_nQy3Ak) | Unsplash License |
+| `products/deskform-b` | [Odd Fellow](https://unsplash.com/@odd_fellow) | [photo](https://unsplash.com/photos/a-black-table-topped-with-white-cups-filled-with-pens-and-pencils-JVRohpb8uhg) | Unsplash License |
+| `products/soft-mat` | [Workperch](https://unsplash.com/@workperch) | [photo](https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-tRjfyx6KKKw) | Unsplash License |
+| `products/soft-mat-b` | [Workperch](https://unsplash.com/@workperch) | [photo](https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-AA7VMnBNMLk) | Unsplash License |
+| `products/paper-clip` | [Jess Bailey](https://unsplash.com/@jessbaileydesigns) | [photo](https://unsplash.com/photos/brown-paper-clips-on-white-surface-4DPWnBrjIPg) | Unsplash License |
+| `products/paper-clip-b` | [Patrick Ladner](https://unsplash.com/@typomedia) | [photo](https://unsplash.com/photos/a-group-of-scissors-vPU1dZPvncM) | Unsplash License |
+| `products/creative-set` | [OhTilly](https://unsplash.com/@ohtilly) | [photo](https://unsplash.com/photos/round-white-and-gold-colored-analog-watch-beside-paper-ribbon-AV4AOxdJH8I) | Unsplash License |
+| `products/creative-set-b` | [Lucas George Wendt](https://unsplash.com/@lucasgwendt) | [photo](https://unsplash.com/photos/red-yellow-and-blue-color-pencils-KcIeKLf0CFA) | Unsplash License |
+
+**NOTEFORM notes:**
+- **Fictional content:** all product names, specifications, prices in BDT (৳), set prices, badges, the demo delivery fee, the newsletter and the checkout are fictional frontend demonstrations.
+- **No claims:** there are no archival, acid-free, recycled, sustainability, origin, review or partnership claims. Paper weights are labelled as sample specifications.
+- **Commercial use:** the Unsplash commercial-distribution caveat below applies to this design too.
+
+## rooted
+
+ROOTED is a fictional indoor-plant one-page storefront concept (Design #019).
+- **Photography:** 34 real photographs from [Unsplash](https://unsplash.com): plants, planters, tools and interiors. No AI-generated imagery is used.
+- **Retrieval:** retrieved on **2026-12-09** via each photo's Unsplash download URL. Every one resolved to a free `images.unsplash.com/photo-…` file, not an Unsplash+ `plus.unsplash.com/premium_photo-…` file. Each was cropped and encoded locally to AVIF + WebP by `apps/rooted/scripts/build-images.sh` into `apps/rooted/public/images/{editorial,spaces,collections,products}/`, plus `public/og-image.jpg` from the hero.
+- **⚠️ Licence-line confirmation pending:** reading each photo page's licence line was rate-limited by Unsplash (HTTP 429). Only `nKyN0Lfy-1w` has been read directly ("Free to use under the Unsplash License"). Photographer names below marked "per search listing" come from search-result snippets; "not captured" means the name still has to be read from the page. Confirm both on every page before commercial redistribution.
+- **Checks:** product frames were matched to the stated species. A variegated Monstera cultivar and a mislabelled "aloe" were rejected. All chosen frames were checked at full size for brand marks; a branded soil bag and two desk photos with a computer logo were rejected.
+- **Representation:** photos show the species or product style, not ROOTED stock. Planter photos show the style in use; plants are not included with planters.
+- **Original work:** only the wordmark and seed-and-roots mark, the UI icons, the hero stem line drawing and the SVG favicon are original code.
+
+| Key | Output | Unsplash page | Photographer |
+|---|---|---|---|
+| hero | `editorial/hero` | [unsplash.com/photos/L1het7tq66A](https://unsplash.com/photos/L1het7tq66A) | feey (per search listing) |
+| heroNook | `editorial/hero-nook` | [unsplash.com/photos/_bpsG5lbCDg](https://unsplash.com/photos/_bpsG5lbCDg) | feey (per search listing) |
+| spaceLiving | `spaces/living` | [unsplash.com/photos/paydk0JcIOQ](https://unsplash.com/photos/paydk0JcIOQ) | not captured |
+| spaceWork | `spaces/work` | [unsplash.com/photos/t1kGWtSXj3c](https://unsplash.com/photos/t1kGWtSXj3c) | Annie Spratt (per search listing) |
+| spaceQuiet | `spaces/quiet` | [unsplash.com/photos/nH1ZL83VuLs](https://unsplash.com/photos/nH1ZL83VuLs) | David Kristianto (per search listing) |
+| colIndoor | `collections/indoor` | [unsplash.com/photos/kN-xa7kZKIw](https://unsplash.com/photos/kN-xa7kZKIw) | not captured |
+| colSmall | `collections/small` | [unsplash.com/photos/ygqrqAbWUoc](https://unsplash.com/photos/ygqrqAbWUoc) | Jackie Tsang (per search listing) |
+| colPlanters | `collections/planters` | [unsplash.com/photos/Ugf8v3hePXM](https://unsplash.com/photos/Ugf8v3hePXM) | not captured |
+| colCare | `collections/care` | [unsplash.com/photos/83EEDevoNls](https://unsplash.com/photos/83EEDevoNls) | Jane Palash (per search listing) |
+| pMonstera | `products/monstera` | [unsplash.com/photos/bwsTJMnhcwE](https://unsplash.com/photos/bwsTJMnhcwE) | feey (per search listing) |
+| pMonstera2 | `products/monstera-b` | [unsplash.com/photos/eY8M0Tztf-k](https://unsplash.com/photos/eY8M0Tztf-k) | not captured |
+| pSnake | `products/snake-plant` | [unsplash.com/photos/0pJCjF_fpbM](https://unsplash.com/photos/0pJCjF_fpbM) | feey (per search listing) |
+| pSnake2 | `products/snake-plant-b` | [unsplash.com/photos/9M9Pq1rd6yE](https://unsplash.com/photos/9M9Pq1rd6yE) | feey (per search listing) |
+| pZz | `products/zz-plant` | [unsplash.com/photos/1gwjE0c3PSQ](https://unsplash.com/photos/1gwjE0c3PSQ) | feey (per search listing) |
+| pZz2 | `products/zz-plant-b` | [unsplash.com/photos/cLaaxa4DSnc](https://unsplash.com/photos/cLaaxa4DSnc) | feey (per search listing) |
+| pPothos | `products/golden-pothos` | [unsplash.com/photos/5PFskYdiYFo](https://unsplash.com/photos/5PFskYdiYFo) | feey (per search listing) |
+| pPothos2 | `products/golden-pothos-b` | [unsplash.com/photos/Q0geXolSohI](https://unsplash.com/photos/Q0geXolSohI) | Taylor Heery (per search listing) |
+| pLily | `products/peace-lily` | [unsplash.com/photos/WIm09WwRuMM](https://unsplash.com/photos/WIm09WwRuMM) | feey (per search listing) |
+| pLily2 | `products/peace-lily-b` | [unsplash.com/photos/nt3eW1VW0aQ](https://unsplash.com/photos/nt3eW1VW0aQ) | Natalie Kinnear (per search listing) |
+| pSpider | `products/spider-plant` | [unsplash.com/photos/Mfpygdu4A0E](https://unsplash.com/photos/Mfpygdu4A0E) | Susan Wilkinson (per search listing) |
+| pSpider2 | `products/spider-plant-b` | [unsplash.com/photos/fGC91hqZ4P4](https://unsplash.com/photos/fGC91hqZ4P4) | feey (per search listing) |
+| pAloe | `products/aloe-vera` | [unsplash.com/photos/dgvFsLfIX9E](https://unsplash.com/photos/dgvFsLfIX9E) | feey (per search listing) |
+| pJade | `products/jade-plant` | [unsplash.com/photos/EnilRJsf2Ro](https://unsplash.com/photos/EnilRJsf2Ro) | Lucie Hošová (per search listing) |
+| pJade2 | `products/jade-plant-b` | [unsplash.com/photos/nKyN0Lfy-1w](https://unsplash.com/photos/nKyN0Lfy-1w) | Susan Wilkinson — **page checked: Unsplash License** |
+| pEche | `products/echeveria` | [unsplash.com/photos/D2SvRLMzmUQ](https://unsplash.com/photos/D2SvRLMzmUQ) | Arif Hidayat (per search listing) |
+| pEche2 | `products/echeveria-b` | [unsplash.com/photos/cB1UL_11g5E](https://unsplash.com/photos/cB1UL_11g5E) | Wander Fleur (per search listing) |
+| pHaw | `products/haworthia` | [unsplash.com/photos/tcgMBsW4zlU](https://unsplash.com/photos/tcgMBsW4zlU) | Kari Shea (per search listing) |
+| pTerra | `products/terra` | [unsplash.com/photos/Qtso7p2tOI4](https://unsplash.com/photos/Qtso7p2tOI4) | Zobia Shakar (per search listing) |
+| pTerra2 | `products/terra-b` | [unsplash.com/photos/gzu-etcMXKw](https://unsplash.com/photos/gzu-etcMXKw) | Noyo creatif (per search listing) |
+| pStone | `products/stoneform` | [unsplash.com/photos/XEZ-48x6zH0](https://unsplash.com/photos/XEZ-48x6zH0) | not captured |
+| pRoot | `products/root-pot` | [unsplash.com/photos/rSuVSsgF3Zc](https://unsplash.com/photos/rSuVSsgF3Zc) | Greg Rosenke (per search listing) |
+| pPour | `products/pour` | [unsplash.com/photos/nVtrZDmExNs](https://unsplash.com/photos/nVtrZDmExNs) | not captured |
+| pKit | `products/green-kit` | [unsplash.com/photos/hYbWJvCHVRo](https://unsplash.com/photos/hYbWJvCHVRo) | not captured |
+| pSoil | `products/soilform` | [unsplash.com/photos/9TL6y7jEo3M](https://unsplash.com/photos/9TL6y7jEo3M) | micheile henderson (per search listing) |
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.
