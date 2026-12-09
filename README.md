@@ -27,6 +27,7 @@ Published with GitHub Pages from [DevEngine-Build-Fast-Learn-Smart/devEngine-lan
 | 013 | **FORME LIVING** | Furniture / Interior E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/forme-living/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/forme-living/) |
 | 014 | **DAILYDOSE** | Grocery / Fresh Produce E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/dailydose/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/dailydose/) |
 | 015 | **PAW & CO.** | Pet Supplies / Pet Lifestyle E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/paw-and-co/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/paw-and-co/) |
+| 016 | **STRIDE** | Sneakers / Compact One-Page E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/stride/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/stride/) |
 
 - **Catalog of all designs:** [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/)
 - **Purchase a design:** [devenginehq.com/landing-page-designs](https://www.devenginehq.com/landing-page-designs)
@@ -90,7 +91,7 @@ Locally, `pnpm preview:pages` uses the fallback path `/dev-engine-landing-pages/
 ## Repository layout
 
 ```text
-apps/                     deployable landing pages (15 designs)
+apps/                     deployable landing pages (16 designs)
 packages/eslint-config    shared ESLint flat config
 packages/typescript-config shared tsconfig presets
 templates/landing-page-starter  copyable starter (never deployed)

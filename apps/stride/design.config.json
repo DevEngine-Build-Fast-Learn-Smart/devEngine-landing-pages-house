@@ -1,0 +1,21 @@
+{
+  "slug": "stride",
+  "title": "STRIDE",
+  "description": "Compact single-page sneaker and everyday footwear e-commerce landing page with real footwear photography, exposed UK sizing, color switches, slide-over shopping bag and Bangladesh simulated checkout.",
+  "category": "E-commerce",
+  "tags": [
+    "sneakers",
+    "footwear",
+    "streetwear",
+    "one-page",
+    "e-commerce"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "status": "preview",
+  "order": 16
+}

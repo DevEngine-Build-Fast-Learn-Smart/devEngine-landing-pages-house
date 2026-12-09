@@ -618,6 +618,39 @@ PAW & CO. is a fictional contemporary pet lifestyle and everyday essentials stor
 - All product names, SKUs, BDT (`৳`) sample prices, ratings, review previews, pack weights, Dhaka delivery areas (`Dhanmondi`, `Banani`, `Gulshan`, `Mohammadpur`, `Mirpur`, `Uttara`), Pet Profiles (`pawco:pets`), Pet Finder recommendations, Size Guide charts, promo codes (`PAW10`, `HAPPY5`), and checkout methods (`bKash`, `Nagad`, `Card`, `Cash on Delivery`) are non-transactional frontend demonstration content only.
 - No veterinary diagnosis, therapeutic nutritional claim, indestructible toy guarantee, or airline cabin approval is stated or implied.
 
+## stride
+
+STRIDE is a fictional contemporary sneaker and athletic footwear one-page storefront concept. All `20` photographs (`4` editorial scenes + `12` unique model primary shots + `4` distinct gallery/worn views + `public/og-image.jpg`) are open-licensed real footwear photographs retrieved via Wikimedia Commons & Openverse on **2026-12-09** (every image was visually inspected via labeled contact sheets to reject cartoon shoe vectors, retail price tags, watermarks, and worn museum specimens) and compiled locally to responsive AVIF + WebP (`apps/stride/public/images/{editorial,products}/`) via `apps/stride/scripts/build-images.sh`. Only the diagonal dual-bar stride mark, UI icons, and SVG favicon are original code.
+
+| Asset / Used as | Creator / Source | Link | License |
+|---|---|---|---|
+| Sora Variable, Inter Variable, IBM Plex Mono | [Fontsource](https://fontsource.org/) packages 5.3.0 | fontsource.org | SIL Open Font License 1.1 |
+| Diagonal stride emblem, UI icons, favicon | Original DevEngine work | Local SVG/TypeScript/CSS | Original work |
+| `editorial/ed-hero` (& `og-image.jpg`) | chuttersnap | [source](https://commons.wikimedia.org/wiki/File:Black_white_sneakers_logo_(Unsplash).jpg) | CC0 |
+| `editorial/ed-everyday` | Alexander Redl | [source](https://commons.wikimedia.org/wiki/File:Sprinting_in_Vienna_(Unsplash).jpg) | CC0 |
+| `editorial/ed-street-worn` | dan carlson | [source](https://commons.wikimedia.org/wiki/File:Dan_carlson_2016_(Unsplash).jpg) | CC0 |
+| `editorial/ed-detail-macro` | Openverse Contributor | [source](https://www.rawpixel.com/image/6111758/nike-casual-white-sneaker-may-24-2016) | CC0 1.0 |
+| `products/stride-street-01` | Ayo Ogunseinde | [source](https://commons.wikimedia.org/wiki/File:Houston_sneakers_(Unsplash).jpg) | CC0 |
+| `products/stride-daily` | Manki Kim | [source](https://commons.wikimedia.org/wiki/File:Simple_Sneakers_(Unsplash).jpg) | CC0 |
+| `products/stride-retro` | Tirza van Dijk | [source](https://commons.wikimedia.org/wiki/File:Laced_Converse_shoes_(Unsplash).jpg) | CC0 |
+| `products/stride-form` | Ajay Suresh | [source](https://commons.wikimedia.org/wiki/File:White_Sneakers_-_Coach_(49688016318).jpg) | CC BY 2.0 |
+| `products/stride-pace` | Imani Bahati | [source](https://commons.wikimedia.org/wiki/File:Imani-bahati-unpaired-gray-nike-running-shoe.jpg) | CC0 |
+| `products/stride-velocity` | Kristian Olsen | [source](https://commons.wikimedia.org/wiki/File:Aarhus,_Denmark_(Unsplash_t1sTHYjSN10).jpg) | CC0 |
+| `products/stride-aero` | Daniel Chen | [source](https://commons.wikimedia.org/wiki/File:Daniel_Chen_2017_(Unsplash).jpg) | CC0 |
+| `products/stride-flex` | Hassan Bouslim | [source](https://commons.wikimedia.org/wiki/File:Sneakers_and_sweatpants_on_purple_background.jpg) | CC0 |
+| `products/stride-train` | Ajay Suresh | [source](https://commons.wikimedia.org/wiki/File:Gym_Shoes_-_Nike_Metcon_(51080442242).jpg) | CC BY 2.0 |
+| `products/stride-court-01` | Onitsuka / Wikimedia Commons | [source](https://commons.wikimedia.org/wiki/File:Paar_sneakers,_Onitsuka,_Tiger,_objectnr_91283-1-2.JPG) | CC BY-SA 3.0 |
+| `products/stride-court-pro` | Eddy Lackmann | [source](https://commons.wikimedia.org/wiki/File:Kiel,_Germany_(Unsplash).jpg) | CC0 |
+| `products/stride-motion` | Викидим | [source](https://commons.wikimedia.org/wiki/File:Street_dance_sneakers_(Fuego).jpg) | CC BY 4.0 |
+| `products/alt-court-worn` | Hunter Johnson | [source](https://commons.wikimedia.org/wiki/File:Hunter_Johnson_2017_(Unsplash).jpg) | CC0 |
+| `products/alt-canvas-studio` | Mizael Contreras | [source](https://commons.wikimedia.org/wiki/File:Converse_Jack_Purcell_sneakers_on_white_canvas.jpg) | CC BY-SA 4.0 |
+| `products/alt-outfit-flatlay` | Toa Heftiba | [source](https://commons.wikimedia.org/wiki/File:Outfit_(Unsplash).jpg) | CC0 |
+| `products/alt-court-game` | Filip Mroz | [source](https://commons.wikimedia.org/wiki/File:Basketball_(Unsplash).jpg) | CC0 |
+
+**STRIDE notes:**
+- All product models (`STRIDE STREET 01` through `STRIDE MOTION`), SKUs (`STR-01`–`STR-12`), BDT (`৳`) sample prices, UK/EU/CM conversion chart, promo codes (`STRIDE10`, `STEP5`), and Bangladesh checkout flow (`bKash`, `Nagad`, `Card`, `Cash on Delivery` → `STR-DEMO-...`) are non-transactional frontend illustrations.
+- Photographs depict representative real sneakers sourced under open licenses; zero brand partnership, manufacturing authorization, or athletic performance certification is implied.
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.

@@ -883,6 +883,17 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`.
 - **GitHub Pages path:** `/<repo>/paw-and-co/` (`dist-site/paw-and-co/`).
 
+### 016 — STRIDE (built 2026-12-09)
+
+- **Design ID:** 016. **Project:** STRIDE. **Folder:** `apps/stride/` (`@devengine/stride`). **Category:** E-commerce / Sneakers & Footwear (First release in the compact one-page e-commerce collection). Research is in `docs/research/stride.md`.
+- **Brand identity:** Tagline “Every Step Makes a Statement.” Monochrome athletic contrast (`#111111` STRIDE Black, `#171717` Deep Charcoal, `#242424` Graphite, `#FFFFFF` Pure White, `#F6F5F1` Soft Off-White, `#F0EDE5` Pale Cream, `#DAD4C8` Muted Sand) anchored by `#FF5A24` Electric Orange (`#C2360C` AA ink on light grounds) and a diagonal dual-bar geometric emblem.
+- **Typography:** Self-hosted `Sora Variable` display headings, `Inter Variable` UI & body copy, and `IBM Plex Mono` for SKUs (`STR-01`–`STR-12`), UK/EU sizes, and BDT (`৳`) figures (`5.3.0`).
+- **One-Page Architecture (strictly 6 content sections + sticky nav + compact footer; zero extra page routes):** Hero Campaign (`EVERY STEP MAKES A STATEMENT.`), Shop by Collection (`Lifestyle` 4, `Running` 3, `Training` 2, `Court` 3), Featured Sneakers (`THE NEXT PAIR.` — `8` pairs shown initially w/ `"Show All 12 Pairs"` expansion & `New Drops Only` toggle), Editorial Sneaker Campaign (`BUILT FOR THE EVERYDAY.`), Why STRIDE (`4` principles), Newsletter (`STAY IN STEP.`) & dark compact Footer w/ FAQ & `<LicenceNotice />`.
+- **Overlay Shopping & Footwear UX:** All shopping flows stay on the single page via accessible `<dialog>` overlays: 2-column `QuickViewModal` (zoomable multi-photo gallery, interactive colorway swatches, exposed `UK 6`–`UK 11` buttons with crossed-out `disabled` unavailable sizes & mandatory selection validation), illustrative `SizeGuideModal` (`UK` / `EU` / `cm` chart + measurement steps), live `SearchOverlay`, `WishlistDrawer` (`stride:wishlist:v1`), deduplicated `CartDrawer` (`stride:bag:v1`, `STRIDE10` & `STEP5` demo promo codes), and Bangladesh `CheckoutModal` (`bKash`, `Nagad`, `Card`, `Cash on Delivery` w/ zero card/PIN/OTP fields → `STR-DEMO-...` confirmation).
+- **100% Real Photography:** 20 verified open-licensed sneaker photographs (`4` editorial scenes + `16` unique product & gallery angles sourced from Wikimedia Commons & Openverse and visually verified via contact sheets), encoded locally to high-sharpness Retina AVIF & WebP sets (`720w`/`1440w` editorial + `og-image.jpg`; `480w`/`960w` products).
+- **Collection order:** `#011 VOLTÉ`, `#012 GLOSSÉ`, `#013 FORME LIVING`, `#014 DAILYDOSE`, `#015 PAW & CO.`, `#016 STRIDE`.
+- **GitHub Pages path:** `/<repo>/stride/` (`dist-site/stride/`).
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.
