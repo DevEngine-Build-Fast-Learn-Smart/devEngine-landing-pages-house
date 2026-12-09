@@ -1,0 +1,22 @@
+{
+  "slug": "rooted",
+  "title": "ROOTED",
+  "description": "A fictional premium indoor-plant and planter storefront on one compact page \u2014 16 products across indoor plants, small plants and succulents, planters and care essentials, shown with real plant photography. Includes collection tiles that filter the grid, product cards with a hover photo swap, a quick view with plant size, pot configuration and pot finish whose price updates live, sourced care notes and transparent pet-safety notes, a five-step plant finder with deterministic matching, search, a saved wishlist, an editable bag and a validated demonstration checkout. All products, prices and availability are illustrative.",
+  "category": "E-commerce / Indoor Plants (Compact One-Page)",
+  "tags": [
+    "e-commerce",
+    "plants",
+    "one-page",
+    "plant finder",
+    "quick view",
+    "demo checkout"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "order": 19,
+  "status": "preview"
+}
