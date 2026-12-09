@@ -1,0 +1,10 @@
+{
+  "slug": "roast-and-ritual",
+  "title": "ROAST & RITUAL",
+  "description": "A fictional specialty coffee storefront concept on one compact page — 15 products across coffee beans, ground and instant coffee and brewing essentials, photographed with real (generic) coffee photography. Includes collection tiles that filter the grid, product cards with a text-labelled roast meter, a quick view with pack-size and grind selection whose price updates live, four tabbed brew guides with roast, grind and ratio guidance, search, a saved wishlist, a bag keyed by pack and grind and a validated demonstration checkout. All products, notes, prices and availability are illustrative.",
+  "category": "E-commerce / Specialty Coffee (Compact One-Page)",
+  "tags": ["e-commerce", "coffee", "one-page", "brew guides", "quick view", "demo checkout"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 17,
+  "status": "preview"
+}
