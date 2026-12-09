@@ -1,0 +1,10 @@
+{
+  "slug": "noteform",
+  "title": "NOTEFORM",
+  "description": "A fictional premium stationery storefront concept on one compact page — 14 products across notebooks, planners, writing tools and desk essentials, shown with real (generic) stationery photography. Includes collection tiles that filter the grid, product cards with a hover photo swap, a quick view with format, ruling, cover colour, planner layout and ink options whose price updates live, a live page-ruling preview, a cover personalisation preview kept in the bag, three curated sets, search, a saved wishlist, an editable bag and a validated demonstration checkout. All products, prices and availability are illustrative.",
+  "category": "E-commerce / Stationery (Compact One-Page)",
+  "tags": ["e-commerce", "stationery", "one-page", "personalisation", "quick view", "demo checkout"],
+  "technologies": ["Vite", "React", "TypeScript", "Tailwind CSS"],
+  "order": 18,
+  "status": "preview"
+}

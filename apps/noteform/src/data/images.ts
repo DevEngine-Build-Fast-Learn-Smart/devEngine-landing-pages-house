@@ -1,0 +1,46 @@
+/** Generated from scripts/build-images.sh output. All photographs: Unsplash (see ASSET_CREDITS.md).
+ *  Alt text describes the photograph itself — photos are illustrative, not the fictional NOTEFORM products. */
+export type ImageAsset = { src: string; widths: number[]; width: number; height: number; alt: string; focus?: string }
+
+export const images = {
+  hero: { src: 'images/editorial/hero', widths: [960, 1600, 2400], width: 2400, height: 1500, alt: 'A coral notebook open on a white desk beside pink roses, pencils and a small stack of journals' },
+  heroLav: { src: 'images/editorial/hero-lavender', widths: [640, 1024, 1600], width: 1600, height: 2000, alt: 'A lilac notebook printed with the word notes and a rose-gold pen on a cream surface' },
+  heroTools: { src: 'images/editorial/hero-tools', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'A blank notepad, a black ruler and gold scissors arranged on a white desk' },
+  campWrite: { src: 'images/editorial/campaign-writing', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'A woman writing in a small notebook held on her knee' },
+  campDesk: { src: 'images/editorial/campaign-desk', widths: [960, 1600, 2400], width: 2400, height: 1500, alt: 'A bright white desk with a laptop, pink notebooks, flowers and a brass lamp' },
+  colNotebooks: { src: 'images/collections/notebooks', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'Orange and navy hardcover notebooks on a pale surface' },
+  colPlanners: { src: 'images/collections/planners', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'A cup of coffee on a hand-lettered monthly planner spread' },
+  colPens: { src: 'images/collections/writing', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'A bunch of colourful felt-tip pens seen from above' },
+  colDesk: { src: 'images/collections/desk', widths: [640, 1024, 1600], width: 1600, height: 2133, alt: 'Gold scissors, a pen and a notepad in a tray beside a keyboard on a white desk' },
+  setWriter: { src: 'images/sets/writer', widths: [640, 1024, 1600], width: 1600, height: 1200, alt: 'A fountain pen resting on a page of handwriting' },
+  setDesk: { src: 'images/sets/creative-desk', widths: [640, 1024, 1600], width: 1600, height: 1200, alt: 'Gold scissors, a brush pen and a paintbrush on a white desk beside a brass terrarium with a cactus' },
+  setPlanning: { src: 'images/sets/weekly-planning', widths: [640, 1024, 1600], width: 1600, height: 1200, alt: 'An open spiral goals planner with gold paper clips and scissors' },
+  pDaily: { src: 'images/products/the-daily', widths: [480, 960], width: 960, height: 1200, alt: 'Hardcover notebooks in blue, grey, orange and charcoal with elastic closures' },
+  pDaily2: { src: 'images/products/the-daily-b', widths: [480, 960], width: 960, height: 1200, alt: 'An open lined notebook with a blue pen on a grey wooden table' },
+  pDot: { src: 'images/products/dotform', widths: [480, 960], width: 960, height: 1200, alt: 'A small open notebook with squared pages on a wooden table' },
+  pDot2: { src: 'images/products/dotform-b', widths: [480, 960], width: 960, height: 1200, alt: 'An open notebook with plain cream pages on a round wooden tray' },
+  pStill: { src: 'images/products/still-pages', widths: [480, 960], width: 960, height: 1200, alt: 'A plain linen-coloured journal with sprigs of lavender on white' },
+  pStill2: { src: 'images/products/still-pages-b', widths: [480, 960], width: 960, height: 1200, alt: 'An open journal surrounded by dried lavender and yellow flowers' },
+  pPocket: { src: 'images/products/pocket-set', widths: [480, 960], width: 960, height: 1200, alt: 'A small open lined notebook in front of red and mustard notebooks' },
+  pWeek: { src: 'images/products/weekform', widths: [480, 960], width: 960, height: 1200, alt: 'An open monthly planner on a wooden desk' },
+  pWeek2: { src: 'images/products/weekform-b', widths: [480, 960], width: 960, height: 1200, alt: 'A yearly planner page beside a rose-gold pen on a white surface' },
+  pDay: { src: 'images/products/dayline', widths: [480, 960], width: 960, height: 1200, alt: 'A pale blue to-do list pad on a dark wooden desk' },
+  pEdit: { src: 'images/products/desk-edit', widths: [480, 960], width: 960, height: 1200, alt: 'A cube of pale yellow lined sticky notes' },
+  pEdit2: { src: 'images/products/desk-edit-b', widths: [480, 960], width: 960, height: 1200, alt: 'Two sticky notes, one orange and one yellow, on a grey surface' },
+  pInk: { src: 'images/products/inkline', widths: [480, 960], width: 960, height: 1200, alt: 'A slim black ballpoint pen on a sheet of white paper' },
+  pInk2: { src: 'images/products/inkline-b', widths: [480, 960], width: 960, height: 1200, alt: 'The tip of a dark rollerball pen in close-up' },
+  pStudio: { src: 'images/products/studio-pen', widths: [480, 960], width: 960, height: 1200, alt: 'A navy and silver pen on a bright yellow background' },
+  pStudio2: { src: 'images/products/studio-pen-b', widths: [480, 960], width: 960, height: 1200, alt: 'A fountain pen nib on a pale grey surface' },
+  pColor: { src: 'images/products/color-study', widths: [480, 960], width: 960, height: 1200, alt: 'White markers with pastel caps and a fineliner on white' },
+  pColor2: { src: 'images/products/color-study-b', widths: [480, 960], width: 960, height: 1200, alt: 'A row of bright felt-tip pens in rainbow colours' },
+  pOrg: { src: 'images/products/deskform', widths: [480, 960], width: 960, height: 1200, alt: 'A dark pen cup holding orange pencils on kraft paper' },
+  pOrg2: { src: 'images/products/deskform-b', widths: [480, 960], width: 960, height: 1200, alt: 'Three white cups holding brushes, pens and a ruler on a dark shelf' },
+  pMat: { src: 'images/products/soft-mat', widths: [480, 960], width: 960, height: 1200, alt: 'A blush-pink desk mat under a keyboard and trackpad, with a laptop on a wooden stand' },
+  pMat2: { src: 'images/products/soft-mat-b', widths: [480, 960], width: 960, height: 1200, alt: 'A tan desk mat under a keyboard and trackpad on a wooden desk' },
+  pClip: { src: 'images/products/paper-clip', widths: [480, 960], width: 960, height: 1200, alt: 'Rose-gold paper clips scattered on a pale surface' },
+  pClip2: { src: 'images/products/paper-clip-b', widths: [480, 960], width: 960, height: 1200, alt: 'A pile of silver paper clips in black and white' },
+  pSet: { src: 'images/products/creative-set', widths: [480, 960], width: 960, height: 1200, alt: 'Pastel binder clips, a paper bow and macaron-shaped trinkets on a white desk' },
+  pSet2: { src: 'images/products/creative-set-b', widths: [480, 960], width: 960, height: 1200, alt: 'Close-up of sharpened colour pencils fanned out in a rainbow' },
+} satisfies Record<string, ImageAsset>
+
+export type ImageKey = keyof typeof images
