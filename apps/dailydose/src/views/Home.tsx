@@ -93,7 +93,14 @@ export function Home() {
               </div>
 
               <h1 className="hero-stagger-2 font-display text-[clamp(2.5rem,5.4vw,4.5rem)] font-bold leading-[1.01] tracking-[-0.025em] text-ink">
-                {site.tagline}
+                {site.tagline.includes(', ') ? (
+                  <>
+                    {site.tagline.split(', ')[0]},{' '}
+                    <span className="hero-accent">{site.tagline.split(', ').slice(1).join(', ')}</span>
+                  </>
+                ) : (
+                  site.tagline
+                )}
               </h1>
 
               <p className="hero-stagger-3 max-w-lg text-[1.02rem] leading-relaxed text-muted">
@@ -115,6 +122,21 @@ export function Home() {
                   <span>Explore fresh picks</span>
                 </a>
               </div>
+
+              <dl className="hero-stagger-3 hero-proof">
+                <div>
+                  <dt>Essentials</dt>
+                  <dd>51</dd>
+                </div>
+                <div>
+                  <dt>Shoppable recipes</dt>
+                  <dd>8</dd>
+                </div>
+                <div>
+                  <dt>Delivery slots</dt>
+                  <dd>3</dd>
+                </div>
+              </dl>
             </div>
 
             <div className="hero-frame-settle hero-product-stage relative">
@@ -241,24 +263,23 @@ export function Home() {
                 <a
                   key={cat.slug}
                   href={link(`/category/${cat.slug}`)}
-                  className="category-tile card-elevated group relative flex min-h-44 items-end overflow-hidden rounded-3xl border border-line bg-soft-surface/65 p-5 hover:border-botanical/60"
+                  className="category-tile card-elevated group relative flex min-h-60 items-end overflow-hidden rounded-3xl p-5"
                 >
-                  <div className="category-tile-copy relative z-10 min-w-0">
-                    <span className="inline-flex items-center gap-1 rounded-full border border-pure-white/70 bg-pure-white/90 px-2.5 py-1 text-[0.64rem] font-bold uppercase tracking-[0.07em] text-botanical shadow-xs backdrop-blur-sm">
-                      {items.length} items
-                    </span>
-                    <h3 className="mt-3 font-display text-[1.45rem] font-bold leading-snug text-ink transition-colors group-hover:text-botanical">
-                      {cat.name}
-                    </h3>
-                    <p className="mt-1 line-clamp-1 text-[0.78rem] text-muted">{cat.tone}</p>
-                  </div>
-                  <div className="category-tile-media absolute inset-y-0 right-0 w-[48%] overflow-hidden">
+                  <div className="category-tile-media absolute inset-0 overflow-hidden">
                     <Picture
                       image={photo}
-                      sizes="96px"
-                      className="block h-full w-full [&_img]:h-full [&_img]:w-full [&_img]:object-cover [&_img]:transition-transform [&_img]:duration-700 group-hover:[&_img]:scale-[1.12]"
+                      sizes="(min-width: 1024px) 300px, (min-width: 640px) 46vw, 92vw"
+                      className="block h-full w-full [&_img]:h-full [&_img]:w-full [&_img]:object-cover [&_img]:transition-transform [&_img]:duration-700 group-hover:[&_img]:scale-[1.08]"
                     />
                   </div>
+                  <div className="category-tile-copy relative z-10 min-w-0">
+                    <span className="category-count">{items.length} items</span>
+                    <h3 className="mt-2.5 font-display text-[1.5rem] font-bold leading-tight text-pure-white">{cat.name}</h3>
+                    <p className="mt-1 line-clamp-1 text-[0.8rem] text-pure-white/85">{cat.tone}</p>
+                  </div>
+                  <span className="category-arrow" aria-hidden="true">
+                    <Icon.ArrowRight size={16} />
+                  </span>
                 </a>
               )
             })}
