@@ -1,21 +1,11 @@
 import { useState } from 'react'
 import { categories } from '../data/catalog.ts'
 import { collections } from '../data/content.ts'
-import { editorialImage, productPhoto } from '../data/images.ts'
 import { site } from '../data/site.ts'
 import { link } from '../lib/router.ts'
 import { useShop } from '../lib/shop.tsx'
 import { LicenceNotice } from './LicenceNotice.tsx'
-import { Picture } from './Picture.tsx'
-
-const CAT_PLAY_FRAMES = [
-  { kind: 'prod', slug: 'little-hunter-mouse', alt: 'Tabby kitten mid-pounce reaching toward hanging lure', delay: '-1.5s' },
-  { kind: 'prod', slug: 'soft-den-covered', alt: 'Playful kittens peeking out of cozy blanket cave', delay: '-5.5s' },
-  { kind: 'prod', slug: 'cat-chase-wand', alt: 'Playful indoor cat swatting wand after chase', delay: '-9.5s' },
-  { kind: 'prod', slug: 'little-loop-cat-collar', alt: 'Curious tabby cat watching movement carefully', delay: '-13.5s' },
-  { kind: 'ed', slug: 'ed-cat-corner', alt: 'Domestic cat perched beside sunlit climbing tree', delay: '-17.5s' },
-  { kind: 'ed', slug: 'ed-cats-banner', alt: 'Relaxed house cat basking in warm window light', delay: '-21.5s' },
-] as const
+import { PlayScene } from './PlayScene.tsx'
 
 export function Footer() {
   const { notify } = useShop()
@@ -188,47 +178,8 @@ export function Footer() {
         <p>Fictional e-commerce demonstration preview (`pawco:*` local state only).</p>
       </div>
 
-      {/* Pure Non-Interactive Big Looping Cat Play Finale (Zero buttons or tap prompts) */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none relative select-none overflow-hidden border-t border-white/10 bg-[#0E1512] py-10 md:py-14"
-      >
-        <div className="aura-orb-1 absolute -left-24 -top-16 h-[420px] w-[420px] rounded-full bg-lilac/22 blur-3xl" />
-        <div className="aura-orb-2 absolute -bottom-24 -right-24 h-[460px] w-[460px] rounded-full bg-coral/18 blur-3xl" />
-
-        <div className="shell relative z-10">
-          <div className="relative h-[360px] w-full overflow-hidden rounded-[38px] border border-white/15 bg-[#141D18] shadow-2xl sm:h-[460px] lg:h-[520px]">
-            {CAT_PLAY_FRAMES.map((frame) => {
-              const img =
-                frame.kind === 'ed'
-                  ? editorialImage(frame.slug, frame.alt)
-                  : productPhoto(frame.slug, frame.alt)
-              return (
-                <div
-                  key={frame.slug}
-                  className="cat-cinema-frame absolute inset-0"
-                  style={{ animationDelay: frame.delay }}
-                >
-                  <Picture
-                    image={img}
-                    priority
-                    decorative
-                    sizes="1280px"
-                    className="block h-full w-full [&_img]:h-full [&_img]:w-full [&_img]:object-cover"
-                  />
-                </div>
-              )
-            })}
-
-            {/* Soft Edge Vignette + Orbiting Light Lure & Sunbeam Dust Motes */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0E1512]/80 via-transparent to-[#0E1512]/25" />
-            <div className="cat-cinema-lure absolute right-[18%] top-[24%] h-14 w-14 rounded-full bg-butter/45 blur-md" />
-            <div className="mote-float-1 absolute left-[14%] bottom-[24%] h-5 w-5 rounded-full bg-butter/60 blur-[1px]" />
-            <div className="mote-float-2 absolute left-[48%] top-[20%] h-4 w-4 rounded-full bg-coral/55 blur-[1px]" />
-            <div className="mote-float-3 absolute right-[28%] bottom-[30%] h-6 w-6 rounded-full bg-lavender/60 blur-[1px]" />
-          </div>
-        </div>
-      </div>
+      {/* Original looping finale: a cartoon dog and cat chase a ball of yarn (decorative). */}
+      <PlayScene />
     </footer>
   )
 }

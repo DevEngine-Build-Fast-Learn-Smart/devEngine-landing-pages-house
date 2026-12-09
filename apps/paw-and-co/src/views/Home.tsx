@@ -636,7 +636,7 @@ export function Home() {
               <a
                 key={col.slug}
                 href={link(`/collections/${col.slug}`)}
-                className={`card-elevated group overflow-hidden rounded-[26px] border border-deep-ink/12 bg-soft-ivory ${
+                className={`card-elevated group flex flex-col overflow-hidden rounded-[26px] border border-deep-ink/12 bg-soft-ivory ${
                   idx % 2 === 1 ? 'lg:translate-y-4' : ''
                 }`}
               >
@@ -647,10 +647,13 @@ export function Home() {
                     className="block h-full w-full [&_img]:h-full [&_img]:w-full [&_img]:object-cover [&_img]:transition-transform [&_img]:duration-500 group-hover:[&_img]:scale-105"
                   />
                 </div>
-                <div className={`p-4 ${col.accentBg}`}>
+                <div className={`flex flex-1 flex-col p-4 ${col.accentBg}`}>
                   <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.08em] text-muted">{col.petScope}</p>
                   <h3 className="mt-1 font-display text-[1.12rem] font-extrabold text-deep-ink">{col.name}</h3>
                   <p className="mt-1 line-clamp-2 text-[0.78rem] text-muted">{col.tagline}</p>
+                  <span className="collection-cta mt-auto pt-3">
+                    Explore collection <span aria-hidden="true">→</span>
+                  </span>
                 </div>
               </a>
             ))}
