@@ -1,0 +1,23 @@
+{
+  "slug": "solaire",
+  "title": "SOLAIRE",
+  "description": "A fictional contemporary sunglasses and eyewear storefront on one compact page: 14 frames across six silhouettes (aviator, rectangle, round, cat-eye, oversized, minimal), shown with real eyewear photography. Includes a style strip that filters the collection, sort options, product cards with colour previews, a quick view with frame colour and lens tint selectors and illustrative measurements, a three-question frame finder with deterministic results and a fit guide, search, a saved wishlist, an editable bag and a validated demonstration checkout. All products, prices and specifications are illustrative.",
+  "category": "E-commerce / Eyewear (Compact One-Page)",
+  "tags": [
+    "e-commerce",
+    "eyewear",
+    "sunglasses",
+    "one-page",
+    "frame finder",
+    "quick view",
+    "demo checkout"
+  ],
+  "technologies": [
+    "Vite",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "order": 20,
+  "status": "preview"
+}
