@@ -810,6 +810,43 @@ ROOTED is a fictional indoor-plant one-page storefront concept (Design #019).
 | pKit | `products/green-kit` | [unsplash.com/photos/hYbWJvCHVRo](https://unsplash.com/photos/hYbWJvCHVRo) | not captured |
 | pSoil | `products/soilform` | [unsplash.com/photos/9TL6y7jEo3M](https://unsplash.com/photos/9TL6y7jEo3M) | micheile henderson (per search listing) |
 
+## solaire
+
+SOLAIRE is a fictional contemporary-eyewear one-page storefront concept (Design #020).
+- **Photography:** 23 real photographs from [Unsplash](https://unsplash.com): 1 hero, 1 editorial, 1 finder, 6 style slices and 14 products. No AI-generated imagery is used.
+- **Retrieval:** retrieved on **2026-12-10** via each photo's Unsplash download URL. Every one resolved to a free `images.unsplash.com/photo-…` file, not an Unsplash+ `plus.unsplash.com/premium_photo-…` file. Each was cropped and encoded locally to AVIF + WebP by `apps/solaire/scripts/build-images.sh` into `apps/solaire/public/images/{editorial,styles,products}/`, plus `public/og-image.jpg` from the hero.
+- **Licence check:** every photo page below was opened on 2026-12-10, and each showed "Free to use under the Unsplash License". Photographer names and handles were read from those pages.
+- **Brand checks:** every frame was inspected at full size. Eleven candidates were rejected, for printed brand names or logos on temples, lenses or boxes, an eyewear retailer's brand account as uploader, a recognisable designer frame shape, or an unresolved ID (details in `docs/research/solaire.md` §8). `styles/oversized` and `products/sol-13` show tiny spec text inside a temple that is illegible at every rendered size.
+- **Representation:** photos show a frame style, not SOLAIRE stock or the exact sample product.
+- **Original work:** only the wordmark and half-sun mark, the UI icons, the frame colour-preview glyph, the fit-guide diagram and the SVG favicon are original code.
+- **Fonts:** DM Serif Display and Inter (SIL Open Font License), bundled via Fontsource.
+
+| Key | Output | Unsplash page | Photographer | Licence |
+|---|---|---|---|---|
+| hero | `editorial/hero` | [unsplash.com/photos/6qzw-entUOw](https://unsplash.com/photos/6qzw-entUOw) | Amy Humphries (@amyjoyhumphries) | Page checked: Unsplash License |
+| editorial | `editorial/point-of-view` | [unsplash.com/photos/vBAMzEPogwY](https://unsplash.com/photos/vBAMzEPogwY) | mehdi pezhvak (@mehdipezhvak) | Page checked: Unsplash License |
+| finder | `editorial/finder` | [unsplash.com/photos/hdtztd5wfxc](https://unsplash.com/photos/hdtztd5wfxc) | Azamat Zhanisov (@bonteque) | Page checked: Unsplash License |
+| sAviator | `styles/aviator` | [unsplash.com/photos/tPGpqziXB5Q](https://unsplash.com/photos/tPGpqziXB5Q) | Venti Views (@ventiviews) | Page checked: Unsplash License |
+| sRectangle | `styles/rectangle` | [unsplash.com/photos/pqBX9H1WkSk](https://unsplash.com/photos/pqBX9H1WkSk) | Dwayne joe (@spliff_dj_joe) | Page checked: Unsplash License |
+| sRound | `styles/round` | [unsplash.com/photos/V2yNAEKumh8](https://unsplash.com/photos/V2yNAEKumh8) | Jesper Andersson (@njesper) | Page checked: Unsplash License |
+| sCatEye | `styles/cat-eye` | [unsplash.com/photos/c-iuqzssYbg](https://unsplash.com/photos/c-iuqzssYbg) | Chalo Garcia (@photosbychalo) | Page checked: Unsplash License |
+| sOversized | `styles/oversized` | [unsplash.com/photos/C3AOzQv3rSs](https://unsplash.com/photos/C3AOzQv3rSs) | suphaphit tha (@aiir) | Page checked: Unsplash License |
+| sMinimal | `styles/minimal` | [unsplash.com/photos/mQRGSo-42Y8](https://unsplash.com/photos/mQRGSo-42Y8) | Tim Bernhard (@bernhardvisuals) | Page checked: Unsplash License |
+| p01 | `products/sol-01` | [unsplash.com/photos/MivM1hirbUI](https://unsplash.com/photos/MivM1hirbUI) | Habib Dadkhah (@habibdadkhah) | Page checked: Unsplash License |
+| p02 | `products/sol-02` | [unsplash.com/photos/Qr8kA7yNLrc](https://unsplash.com/photos/Qr8kA7yNLrc) | Alberico Bartoccini (@morbo) | Page checked: Unsplash License |
+| p03 | `products/sol-03` | [unsplash.com/photos/ktMik7QgR0I](https://unsplash.com/photos/ktMik7QgR0I) | Nicolas Ladino Silva (@nicolasladinosilva) | Page checked: Unsplash License |
+| p04 | `products/sol-04` | [unsplash.com/photos/21ecGakSkaE](https://unsplash.com/photos/21ecGakSkaE) | Tatiana Zhukova (@tatiana19) | Page checked: Unsplash License |
+| p05 | `products/sol-05` | [unsplash.com/photos/Yjj6-OhnRYI](https://unsplash.com/photos/Yjj6-OhnRYI) | Mina Rad (@miinrad) | Page checked: Unsplash License |
+| p06 | `products/sol-06` | [unsplash.com/photos/mhO8LJIUTnM](https://unsplash.com/photos/mhO8LJIUTnM) | Laura Chouette (@laurachouette) | Page checked: Unsplash License |
+| p07 | `products/sol-07` | [unsplash.com/photos/awqe8QNzKC8](https://unsplash.com/photos/awqe8QNzKC8) | Joel Mott (@joelmott) | Page checked: Unsplash License |
+| p08 | `products/sol-08` | [unsplash.com/photos/4LIOtp6YdeI](https://unsplash.com/photos/4LIOtp6YdeI) | Ranmali Kirinde (@ranmali_k) | Page checked: Unsplash License |
+| p09 | `products/sol-09` | [unsplash.com/photos/dtOTQYmTEs0](https://unsplash.com/photos/dtOTQYmTEs0) | Sebastian Coman Travel (@sebcomantravel) | Page checked: Unsplash License |
+| p10 | `products/sol-10` | [unsplash.com/photos/O5336jYvxCQ](https://unsplash.com/photos/O5336jYvxCQ) | Angelina (@bebachka) | Page checked: Unsplash License |
+| p11 | `products/sol-11` | [unsplash.com/photos/w1ELNajqfwk](https://unsplash.com/photos/w1ELNajqfwk) | Viktor Forgacs (@sonance) | Page checked: Unsplash License |
+| p12 | `products/sol-12` | [unsplash.com/photos/FlP6C5pkMKs](https://unsplash.com/photos/FlP6C5pkMKs) | Annie Williams (@annietheby) | Page checked: Unsplash License |
+| p13 | `products/sol-13` | [unsplash.com/photos/7zVkSRYgQ4k](https://unsplash.com/photos/7zVkSRYgQ4k) | Kate Laine (@kikimora33) | Page checked: Unsplash License |
+| p14 | `products/sol-14` | [unsplash.com/photos/SfrDl6UOifk](https://unsplash.com/photos/SfrDl6UOifk) | Old Youth (@oldyouth) | Page checked: Unsplash License |
+
 ### ⚠️ Commercial-distribution caveat (forma-atelier)
 
 The Unsplash License and Pexels License allow free commercial use. However, both **prohibit selling the photos without significant modification**, and Unsplash also prohibits compiling photos into a similar or competing service.

@@ -31,6 +31,7 @@ Published with GitHub Pages from [DevEngine-Build-Fast-Learn-Smart/devEngine-lan
 | 017 | **ROAST & RITUAL** | Specialty Coffee / Compact One-Page E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/roast-and-ritual/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/roast-and-ritual/) |
 | 018 | **NOTEFORM** | Stationery / Compact One-Page E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/noteform/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/noteform/) |
 | 019 | **ROOTED** | Indoor Plants / Compact One-Page E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/rooted/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/rooted/) |
+| 020 | **SOLAIRE** | Eyewear / Compact One-Page E-commerce | [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/solaire/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/solaire/) |
 
 - **Catalog of all designs:** [https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/](https://devengine-build-fast-learn-smart.github.io/devEngine-landing-pages-house/)
 - **Purchase a design:** [devenginehq.com/landing-page-designs](https://www.devenginehq.com/landing-page-designs)
@@ -94,7 +95,7 @@ Locally, `pnpm preview:pages` uses the fallback path `/dev-engine-landing-pages/
 ## Repository layout
 
 ```text
-apps/                     deployable landing pages (19 designs)
+apps/                     deployable landing pages (20 designs)
 packages/eslint-config    shared ESLint flat config
 packages/typescript-config shared tsconfig presets
 templates/landing-page-starter  copyable starter (never deployed)

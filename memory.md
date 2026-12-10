@@ -995,6 +995,36 @@ The foundation exists. Extend it rather than re-creating it. Details are in `doc
 - **Verified:** lint, typecheck and Pages build pass. Preview smoke test passes 34/34 with no console or network errors. It covers images, filters, quick-view pricing, size/pot/finish in the bag, edit line, subtotal, checkout validation, `RT-DEMO`, finder matching, wishlist persistence, search, Escape, 320 px overflow, the mobile menu and reduced motion. Widths 320–2560 px were checked by script. No Lighthouse run.
 - **Limits:** six species lack RHS light data; there was no name or trademark search; the nine references were studied as text only (Uiverse returned 403; Nicely Done is behind a login).
 
+### 020 — SOLAIRE (built 2026-12-10)
+
+- **App:** `apps/solaire`; Pages base `/<repo>/solaire/`. Status: preview, order 20. Category: "E-commerce / Eyewear (Compact One-Page)". It is the fifth compact one-page store.
+- **Brand:** "See the World Differently."; a quiet, sunlit editorial eyewear shop.
+  - Colour: Warm Ivory `#F8F6F0` / Natural White `#FFFDF9` grounds, Deep Black `#171717` / Soft Charcoal `#343331` ink, Sand `#E9E1D5` / Soft Grey `#E5E2DC` card grounds, Warm Taupe `#A79B8A`. Champagne Gold `#C5A879` and Muted Bronze `#8F7456` are used sparingly.
+  - Type: DM Serif Display (mixed case with italic accents, unlike ROAST & RITUAL's uppercase) plus Inter Variable.
+  - Motif: "solar horizon / lens aperture": an iris-open hero, a circle-reveal editorial, a round finder lens with a gold ring, a horizon rule. Deliberately **no arches**, so it does not echo ROOTED. Wordmark: "SOLAIRE" with a gold "A", plus a half-sun-on-horizon mark.
+- **Structure (6 sections):** hero, shop-by-style slice accordion (filters the collection), collection SOL 01–14 with filters and sort, editorial, frame finder with a fit guide, newsletter and footer. Overlays: quick view, search, wishlist, bag, checkout, menu.
+- **Engineering:** ROOTED's store layer is reused.
+  - `Config = { frame, tint }`; bag line key `id|frame|tint`.
+  - `lib/finder.ts` is deterministic: style +3, finish +2 (presets that frame colour), look +1, ties in catalogue order, top 3.
+  - Storage keys `solaire:*`. Demo reference `SL-DEMO-…`. Illustrative shipping ৳150. Checkout fields: name, email, contact number, address; no payment fields.
+- **Eyewear-honesty rule (reuse for any optical/health-adjacent brief):**
+  - No UV, UV400, polarisation, impact, prescription or medical claims, and no protection badges. Tints are described as colour only, and the quick-view specs and FAQ say so.
+  - The finder is never called AI and never asks for a face photo, camera or try-on.
+  - Measurements are labelled illustrative. The fit guide explains how to read `52 □ 20 — 145` as an example only.
+- **Animation:** memory.md has no animation-reference list; the conventions were followed (CSS-only, LCP-safe overlay, armed reveals, `view()` drift as enhancement, reduced motion). The hero iris is a radial mask on an overlay driven by `@property --ap`, so the photo is painted from the first frame.
+- **Photos:** 23 Unsplash images. Every final photo page was read (via web-fetch sub-agents) and showed "Free to use under the Unsplash License". All resolved to free `images.unsplash.com`. Direct `curl` of Unsplash photo pages is blocked in this environment, so use a web-fetch agent; the `/download` redirect gives the image ID.
+- **Brand-check lessons for eyewear photos:**
+  - Sunglasses photos very often carry brand names on temples, lenses or cases. Inspect every candidate at 100% crop; eleven were rejected.
+  - Also check the **uploader**: one candidate came from an eyewear retailer's brand account.
+  - Avoid frames whose shape reads as a recognisable designer model.
+- **Gotchas:**
+  - **IntersectionObserver and clip-path:** `clip-path: circle(0%)` on the element the IntersectionObserver watches makes Chrome report it as not intersecting, so the reveal and the lazy image never fire. Observe the section and clip a child.
+  - **`.icon-btn` vs `.hide-sm`:** `.icon-btn { display: inline-grid }` later in the cascade overrode `.hide-sm`. Use `.icon-btn.hide-sm` in the media rule.
+  - **Headline line spans:** h1 lines in separate spans need a `{' '}` between them, or the accessible name runs words together ("WorldDifferently").
+  - **SVG diagram labels:** keep them clear of the shapes; check at real size.
+- **Verified:** lint, typecheck and Pages build pass. Preview smoke test passes 60/60 with no console errors and no external requests. It covers SEO, claims, not-AI wording, filters and sort, quick-view config into the bag, edit, checkout validation and the exact demo message, no card fields, wishlist, search, Escape, the finder and restart, the fit guide, newsletter, contact, licence, images, 320 px, the mobile menu and quick view, and reduced motion. Widths 320–2560 px were checked by script. No Lighthouse run.
+- **Limits:** there was no name or trademark search for "SOLAIRE"; the nine references were studied as text only (Uiverse returned 403; Nicely Done is behind a login); there was no manual screen-reader pass.
+
 ### Standing rule — DevEngine licence notice (confirmed by the owner, 2026-12-05)
 
 - **Every** DevEngine landing page must show the standard DevEngine licence notice and the line "© <year> DevEngine. All Rights Reserved." in its footer.
